@@ -6,8 +6,8 @@ and past signals.
 
 ## The rules it uses
 1. **Top (T):** a candle high with no higher high in the 50 candles before it.
-2. **First retracement (R1):** the first turning low after the top, at most 15 candles after it
-   (its low is lower than the candle before, and the next 2 candles make no lower low).
+2. **First retracement (R1):** the lowest low in the 15 candles after the top. The next 3 candles must not
+   go below it (price has bounced), and no candle may go above the top.
 3. **Fib 1** from the top, with its **0.618 level on R1**. Its **level 0 is the target**:
    `target = T − (T − R1) ÷ 0.382`
 4. Price falls into the **target area** (a low within 3% above the target) without going above the top.

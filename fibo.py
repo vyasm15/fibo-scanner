@@ -2,7 +2,7 @@
 Fibo short setup (rules from the TCS weekly study).
 
   T   Top: a candle high with no higher high in the 50 candles before it.
-  R1  First retracement low after T: the first turning low, at most 15 candles after T.
+  R1  First retracement low: the lowest low in the 15 candles after T; the next 3 candles must not go below it.
   Fib 1 from T, with its 0.618 level on R1  ->  its 0 level is the TARGET:
           target = T - (T - R1) / 0.382
   Price must fall into the target area (low within TARGET_TOL % above the target) without
@@ -22,14 +22,15 @@ import numpy as np
 
 # ---------------------------------------------------------------- settings
 #   top_lookback : no higher high in this many candles before the top (your rule: 50)
-#   r1_max       : first retracement low at most this many candles after the top (your rule: 15)
+#   r1_max       : R1 = lowest low in this many candles after the top (your rule: 15)
+#   r1_bounce    : candles after R1 that must not go below it (your rule: 3)
 #   l2_confirm   : candles after L2 without a lower low before L2 counts
 #   max_wait     : candles after L2 to wait for the short price
 SETTINGS = {
-    "15m": dict(top_lookback=50, r1_max=15, l2_confirm=2, max_wait=60),
-    "1H":  dict(top_lookback=50, r1_max=15, l2_confirm=2, max_wait=60),
-    "D":   dict(top_lookback=50, r1_max=15, l2_confirm=2, max_wait=60),
-    "W":   dict(top_lookback=50, r1_max=15, l2_confirm=2, max_wait=40),
+    "15m": dict(top_lookback=50, r1_max=15, r1_bounce=3, l2_confirm=2, max_wait=60),
+    "1H":  dict(top_lookback=50, r1_max=15, r1_bounce=3, l2_confirm=2, max_wait=60),
+    "D":   dict(top_lookback=50, r1_max=15, r1_bounce=3, l2_confirm=2, max_wait=60),
+    "W":   dict(top_lookback=50, r1_max=15, r1_bounce=3, l2_confirm=2, max_wait=40),
 }
 TARGET_TOL = 0.03    # target area: low within 3% above the target counts as reaching it
 DEEP_TOL = 0.10      # if price falls more than 10% below the target, the setup is dropped
@@ -83,17 +84,13 @@ def find_setups(df, symbol, tf, cfg):
         if not is_top(H, ti, cfg["top_lookback"]):
             continue
         T = H[ti]
-        # R1: first turning low after the top (lower than the candle before, next 2 candles no lower low)
-        r1i = None
-        for r in range(ti + 1, min(n - 2, ti + cfg["r1_max"] + 1)):
-            if H[r] > T:
-                break
-            if L[r] < L[r - 1] and L[r + 1] > L[r] and L[r + 2] > L[r]:
-                r1i = r
-                break
-        if r1i is None:
+        # R1: lowest low in the r1_max candles after the top; the next r1_bounce candles must not go below it
+        end = min(n, ti + cfg["r1_max"] + 1)
+        if H[ti + 1:end].max() > T:              # top broken inside the window
             continue
-        if H[ti + 1:r1i + 3].max() > T:
+        r1i = ti + 1 + int(np.argmin(L[ti + 1:end]))
+        nb = cfg["r1_bounce"]
+        if r1i + nb >= n or L[r1i + 1:r1i + nb + 1].min() < L[r1i] or H[ti + 1:r1i + nb + 1].max() > T:
             continue
         R1 = L[r1i]
         target = fib1_levels(T, R1)[0.0]
@@ -125,7 +122,7 @@ def find_setups(df, symbol, tf, cfg):
                     break
                 j += 1
                 continue
-            confirmed = j - l2i >= cfg["l2_confirm"] and L[l2i + 1:l2i + cfg["l2_confirm"] + 1].min() > L[l2i]
+            confirmed = j - l2i >= cfg["l2_confirm"] and L[l2i + 1:l2i + cfg["l2_confirm"] + 1].min() >= L[l2i]
             if confirmed:
                 sp = short_price(T, L[l2i])
                 if H[j] >= sp * (1 - TOUCH_TOL):
@@ -145,7 +142,7 @@ def find_setups(df, symbol, tf, cfg):
         if not done:
             s.l2_i, s.l2 = l2i, L[l2i]
             s.short = short_price(T, L[l2i])
-            ok = n - 1 - l2i >= cfg["l2_confirm"] and L[l2i + 1:].min() > L[l2i]
+            ok = n - 1 - l2i >= cfg["l2_confirm"] and L[l2i + 1:].min() >= L[l2i]
             s.status = "BOUNCING" if ok else "IN TARGET"
             s.reason = ("bouncing from the target area, waiting for fib 2 0.618" if ok
                         else "in the target area, low not confirmed yet")
