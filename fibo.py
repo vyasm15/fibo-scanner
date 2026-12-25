@@ -178,11 +178,11 @@ def plot_setup(df, s, path):
         ax.fill_between([s.t_i, hi], f2[0.5], f2[0.618], color="#d6336c", alpha=0.15)
         ax.hlines(f2[0.618], s.t_i, hi, color="#d6336c", lw=2, label=f"fib 2 0.618 = SHORT {f2[0.618]:.2f}")
         ax.hlines(f2[0.5], s.t_i, hi, color="#5a9e3a", lw=2, label=f"fib 2 0.5 = L2 {f2[0.5]:.2f}")
-        ax.annotate("L2", (s.l2_i, s.l2), xytext=(s.l2_i, s.l2 * 0.97), fontsize=11, fontweight="bold", color="red", ha="center")
-    ax.annotate("Top", (s.t_i, s.t), xytext=(s.t_i, s.t * 1.02), fontsize=11, fontweight="bold", color="red", ha="center")
-    ax.annotate("R1", (s.r1_i, s.r1), xytext=(s.r1_i, s.r1 * 0.97), fontsize=11, fontweight="bold", color="red", ha="center")
+        ax.annotate("L2", (s.l2_i, s.l2), xytext=(0, -14), textcoords="offset points", fontsize=11, fontweight="bold", color="red", ha="center")
+    ax.annotate("Top", (s.t_i, s.t), xytext=(0, 6), textcoords="offset points", fontsize=11, fontweight="bold", color="red", ha="center")
+    ax.annotate("R1", (s.r1_i, s.r1), xytext=(0, -14), textcoords="offset points", fontsize=11, fontweight="bold", color="red", ha="center")
     if s.sig_i >= 0:
-        ax.annotate("SHORT", (s.sig_i, s.short), xytext=(s.sig_i, s.t * 0.99), arrowprops=dict(arrowstyle="->"),
+        ax.annotate("SHORT", (s.sig_i, s.short), xytext=(0, 40), textcoords="offset points", arrowprops=dict(arrowstyle="->"),
                     fontsize=11, fontweight="bold", ha="center")
     ax.set_yscale("log")
     ax.yaxis.set_major_formatter(ScalarFormatter())
