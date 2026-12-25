@@ -1,6 +1,6 @@
 {
  "tf": "W",
- "updated": "2026-12-25 14:44 IST",
+ "updated": "2026-12-25 14:48 IST",
  "scanned": 494,
  "signals": [],
  "watching": [
@@ -28,6 +28,31 @@
    "to_short_pct": 10.68,
    "to_target_pct": -11.99,
    "chart": "charts/W_UBL_2025-02-03_w.png"
+  },
+  {
+   "symbol": "IGL",
+   "tf": "W",
+   "status": "BOUNCING",
+   "reason": "bouncing from the target area, waiting for fib 2 0.618",
+   "top": [
+    "2021-09-13 00:00",
+    301.02
+   ],
+   "r1": [
+    "2021-10-25 00:00",
+    227.0
+   ],
+   "target": 107.24,
+   "fib1_50": 204.13,
+   "last_close": 145.64,
+   "l2": [
+    "2026-11-02 00:00",
+    125.63
+   ],
+   "short": 167.02,
+   "to_short_pct": 14.68,
+   "to_target_pct": -26.36,
+   "chart": "charts/W_IGL_2021-09-13_w.png"
   },
   {
    "symbol": "EIDPARRY",
@@ -80,6 +105,31 @@
    "chart": "charts/W_CROMPTON_2024-09-02_w.png"
   },
   {
+   "symbol": "IRCTC",
+   "tf": "W",
+   "status": "IN TARGET",
+   "reason": "in the target area, low not confirmed yet",
+   "top": [
+    "2024-05-20 00:00",
+    1138.9
+   ],
+   "r1": [
+    "2024-06-03 00:00",
+    845.3
+   ],
+   "target": 370.31,
+   "fib1_50": 754.61,
+   "last_close": 437.85,
+   "l2": [
+    "2026-12-14 00:00",
+    431.8
+   ],
+   "short": 598.68,
+   "to_short_pct": 36.73,
+   "to_target_pct": -15.42,
+   "chart": "charts/W_IRCTC_2024-05-20_w.png"
+  },
+  {
    "symbol": "LALPATHLAB",
    "tf": "W",
    "status": "FALLING",
@@ -114,24 +164,6 @@
    "fib1_50": 1256.78,
    "last_close": 1325.4,
    "to_target_pct": -13.72
-  },
-  {
-   "symbol": "IRCTC",
-   "tf": "W",
-   "status": "FALLING",
-   "reason": "heading to the target",
-   "top": [
-    "2024-05-20 00:00",
-    1138.9
-   ],
-   "r1": [
-    "2024-06-03 00:00",
-    845.3
-   ],
-   "target": 370.31,
-   "fib1_50": 754.61,
-   "last_close": 437.85,
-   "to_target_pct": -15.42
   },
   {
    "symbol": "INDIAMART",
@@ -224,24 +256,6 @@
    "to_target_pct": -22.65
   },
   {
-   "symbol": "LEMONTREE",
-   "tf": "W",
-   "status": "FALLING",
-   "reason": "heading to the target",
-   "top": [
-    "2025-09-08 00:00",
-    180.68
-   ],
-   "r1": [
-    "2025-11-24 00:00",
-    147.2
-   ],
-   "target": 93.04,
-   "fib1_50": 136.86,
-   "last_close": 122.78,
-   "to_target_pct": -24.23
-  },
-  {
    "symbol": "ENGINERSIN",
    "tf": "W",
    "status": "FALLING",
@@ -258,24 +272,6 @@
    "fib1_50": 275.68,
    "last_close": 303.4,
    "to_target_pct": -24.95
-  },
-  {
-   "symbol": "IGL",
-   "tf": "W",
-   "status": "FALLING",
-   "reason": "heading to the target",
-   "top": [
-    "2021-09-13 00:00",
-    301.02
-   ],
-   "r1": [
-    "2021-10-25 00:00",
-    227.0
-   ],
-   "target": 107.24,
-   "fib1_50": 204.13,
-   "last_close": 145.64,
-   "to_target_pct": -26.36
   },
   {
    "symbol": "BAJAJFINSV",
@@ -620,24 +616,6 @@
    "to_target_pct": -34.35
   },
   {
-   "symbol": "DEVYANI",
-   "tf": "W",
-   "status": "FALLING",
-   "reason": "heading to the target",
-   "top": [
-    "2023-09-11 00:00",
-    227.5
-   ],
-   "r1": [
-    "2023-11-27 00:00",
-    172.6
-   ],
-   "target": 83.78,
-   "fib1_50": 155.64,
-   "last_close": 127.92,
-   "to_target_pct": -34.5
-  },
-  {
    "symbol": "TATAPOWER",
    "tf": "W",
    "status": "FALLING",
@@ -764,24 +742,6 @@
    "to_target_pct": -38.25
   },
   {
-   "symbol": "MPHASIS",
-   "tf": "W",
-   "status": "FALLING",
-   "reason": "heading to the target",
-   "top": [
-    "2021-10-18 00:00",
-    3659.75
-   ],
-   "r1": [
-    "2021-11-29 00:00",
-    2825.0
-   ],
-   "target": 1474.54,
-   "fib1_50": 2567.15,
-   "last_close": 2394.6,
-   "to_target_pct": -38.42
-  },
-  {
    "symbol": "BHARTIHEXA",
    "tf": "W",
    "status": "FALLING",
@@ -888,24 +848,6 @@
    "fib1_50": 26607.33,
    "last_close": 27120.0,
    "to_target_pct": -40.21
-  },
-  {
-   "symbol": "IDFCFIRSTB",
-   "tf": "W",
-   "status": "FALLING",
-   "reason": "heading to the target",
-   "top": [
-    "2023-09-04 00:00",
-    100.7
-   ],
-   "r1": [
-    "2023-10-30 00:00",
-    80.8
-   ],
-   "target": 48.61,
-   "fib1_50": 74.65,
-   "last_close": 81.47,
-   "to_target_pct": -40.34
   },
   {
    "symbol": "SUNTV",
@@ -2096,24 +2038,6 @@
    "to_target_pct": -55.64
   },
   {
-   "symbol": "COHANCE",
-   "tf": "W",
-   "status": "FALLING",
-   "reason": "heading to the target",
-   "top": [
-    "2024-12-02 00:00",
-    1360.0
-   ],
-   "r1": [
-    "2025-01-27 00:00",
-    935.0
-   ],
-   "target": 247.43,
-   "fib1_50": 803.72,
-   "last_close": 565.05,
-   "to_target_pct": -56.21
-  },
-  {
    "symbol": "ABCAPITAL",
    "tf": "W",
    "status": "FALLING",
@@ -2600,24 +2524,6 @@
    "to_target_pct": -60.05
   },
   {
-   "symbol": "PVRINOX",
-   "tf": "W",
-   "status": "FALLING",
-   "reason": "heading to the target",
-   "top": [
-    "2022-08-01 00:00",
-    2214.85
-   ],
-   "r1": [
-    "2022-09-26 00:00",
-    1630.0
-   ],
-   "target": 683.83,
-   "fib1_50": 1449.34,
-   "last_close": 1712.7,
-   "to_target_pct": -60.07
-  },
-  {
    "symbol": "KPRMILL",
    "tf": "W",
    "status": "FALLING",
@@ -2904,24 +2810,6 @@
    "fib1_50": 1022.11,
    "last_close": 1318.1,
    "to_target_pct": -62.73
-  },
-  {
-   "symbol": "BIOCON",
-   "tf": "W",
-   "status": "FALLING",
-   "reason": "heading to the target",
-   "top": [
-    "2020-12-21 00:00",
-    487.75
-   ],
-   "r1": [
-    "2021-02-01 00:00",
-    363.25
-   ],
-   "target": 161.83,
-   "fib1_50": 324.79,
-   "last_close": 435.0,
-   "to_target_pct": -62.8
   },
   {
    "symbol": "RITES",
@@ -4022,24 +3910,6 @@
    "to_target_pct": -76.28
   },
   {
-   "symbol": "INDUSTOWER",
-   "tf": "W",
-   "status": "FALLING",
-   "reason": "heading to the target",
-   "top": [
-    "2015-08-03 00:00",
-    499.65
-   ],
-   "r1": [
-    "2015-09-28 00:00",
-    341.35
-   ],
-   "target": 85.25,
-   "fib1_50": 292.45,
-   "last_close": 368.7,
-   "to_target_pct": -76.88
-  },
-  {
    "symbol": "MANKIND",
    "tf": "W",
    "status": "FALLING",
@@ -4182,24 +4052,6 @@
    "fib1_50": 132.76,
    "last_close": 110.08,
    "to_target_pct": -80.81
-  },
-  {
-   "symbol": "INDUSINDBK",
-   "tf": "W",
-   "status": "FALLING",
-   "reason": "heading to the target",
-   "top": [
-    "2018-07-30 00:00",
-    2038.0
-   ],
-   "r1": [
-    "2018-10-29 00:00",
-    1333.15
-   ],
-   "target": 192.84,
-   "fib1_50": 1115.42,
-   "last_close": 1015.45,
-   "to_target_pct": -81.01
   },
   {
    "symbol": "NIACL",
@@ -5334,24 +5186,6 @@
    "fib1_50": 1028.26,
    "last_close": 1556.6,
    "to_target_pct": -128.33
-  },
-  {
-   "symbol": "RPOWER",
-   "tf": "W",
-   "status": "FALLING",
-   "reason": "heading to the target",
-   "top": [
-    "2014-06-09 00:00",
-    113.3
-   ],
-   "r1": [
-    "2014-09-22 00:00",
-    68.25
-   ],
-   "target": -4.63,
-   "fib1_50": 54.33,
-   "last_close": 15.93,
-   "to_target_pct": -129.08
   },
   {
    "symbol": "ABREL",

@@ -1,5 +1,89 @@
 [
  {
+  "symbol": "NAVA",
+  "tf": "1H",
+  "status": "SHORT",
+  "reason": "bounced from the target area to fib 2 0.618",
+  "top": [
+   "2026-12-09 09:15",
+   556.7
+  ],
+  "r1": [
+   "2026-12-11 09:15",
+   535.1
+  ],
+  "target": 500.16,
+  "fib1_50": 528.43,
+  "last_close": 522.6,
+  "l2": [
+   "2026-12-23 09:15",
+   505.1
+  ],
+  "short": 517.28,
+  "to_short_pct": -1.02,
+  "signal_date": "2026-12-24 13:15",
+  "bars_ago": 2,
+  "top_above_pct": 7.62,
+  "chart": "charts/1H_NAVA_2026-12-09.png",
+  "found": "2026-12-25 14:47"
+ },
+ {
+  "symbol": "NAVA",
+  "tf": "15m",
+  "status": "SHORT",
+  "reason": "bounced from the target area to fib 2 0.618",
+  "top": [
+   "2026-11-20 14:45",
+   571.25
+  ],
+  "r1": [
+   "2026-11-23 11:15",
+   546.35
+  ],
+  "target": 506.07,
+  "fib1_50": 538.66,
+  "last_close": 522.6,
+  "l2": [
+   "2026-12-23 09:15",
+   505.1
+  ],
+  "short": 520.71,
+  "to_short_pct": -0.36,
+  "signal_date": "2026-12-24 14:30",
+  "bars_ago": 3,
+  "top_above_pct": 9.71,
+  "chart": "charts/15m_NAVA_2026-11-20.png",
+  "found": "2026-12-25 14:46"
+ },
+ {
+  "symbol": "BALRAMCHIN",
+  "tf": "15m",
+  "status": "SHORT",
+  "reason": "bounced from the target area to fib 2 0.618",
+  "top": [
+   "2026-12-04 10:45",
+   734.2
+  ],
+  "r1": [
+   "2026-12-04 14:30",
+   694.5
+  ],
+  "target": 630.27,
+  "fib1_50": 682.24,
+  "last_close": 643.0,
+  "l2": [
+   "2026-12-23 09:15",
+   628.15
+  ],
+  "short": 653.18,
+  "to_short_pct": 1.58,
+  "signal_date": "2026-12-24 14:45",
+  "bars_ago": 2,
+  "top_above_pct": 12.4,
+  "chart": "charts/15m_BALRAMCHIN_2026-12-04.png",
+  "found": "2026-12-25 14:46"
+ },
+ {
   "symbol": "NESTLEIND",
   "tf": "1H",
   "status": "SHORT",
