@@ -1,6 +1,6 @@
 {
  "tf": "1H",
- "updated": "2026-12-25 16:15 IST",
+ "updated": "2026-12-25 17:15 IST",
  "scanned": 499,
  "signals": [
   {
@@ -6729,6 +6729,24 @@
    "to_target_pct": -15.81
   },
   {
+   "symbol": "NUVOCO",
+   "tf": "1H",
+   "status": "FALLING",
+   "reason": "heading to the target",
+   "top": [
+    "2026-07-16 09:15",
+    383.25
+   ],
+   "r1": [
+    "2026-07-17 09:15",
+    342.3
+   ],
+   "target": 276.05,
+   "fib1_50": 329.65,
+   "last_close": 328.2,
+   "to_target_pct": -15.89
+  },
+  {
    "symbol": "SWANCORP",
    "tf": "1H",
    "status": "FALLING",
@@ -7467,24 +7485,6 @@
    "to_target_pct": -22.98
   },
   {
-   "symbol": "NUVOCO",
-   "tf": "1H",
-   "status": "FALLING",
-   "reason": "heading to the target",
-   "top": [
-    "2026-07-15 11:15",
-    398.0
-   ],
-   "r1": [
-    "2026-07-17 09:15",
-    342.3
-   ],
-   "target": 252.19,
-   "fib1_50": 325.09,
-   "last_close": 328.2,
-   "to_target_pct": -23.16
-  },
-  {
    "symbol": "IRCON",
    "tf": "1H",
    "status": "FALLING",
@@ -7555,6 +7555,24 @@
    "fib1_50": 1114.18,
    "last_close": 1044.1,
    "to_target_pct": -25.36
+  },
+  {
+   "symbol": "CEATLTD",
+   "tf": "1H",
+   "status": "FALLING",
+   "reason": "heading to the target",
+   "top": [
+    "2026-07-10 10:15",
+    3986.0
+   ],
+   "r1": [
+    "2026-07-17 09:15",
+    3471.2
+   ],
+   "target": 2638.36,
+   "fib1_50": 3312.18,
+   "last_close": 3540.0,
+   "to_target_pct": -25.47
   },
   {
    "symbol": "PAGEIND",
@@ -7663,6 +7681,24 @@
    "fib1_50": 620.77,
    "last_close": 637.9,
    "to_target_pct": -35.48
+  },
+  {
+   "symbol": "ICICIGI",
+   "tf": "1H",
+   "status": "FALLING",
+   "reason": "heading to the target",
+   "top": [
+    "2026-07-10 14:15",
+    1837.2
+   ],
+   "r1": [
+    "2026-07-16 09:15",
+    1545.5
+   ],
+   "target": 1073.59,
+   "fib1_50": 1455.39,
+   "last_close": 1668.0,
+   "to_target_pct": -35.64
   },
   {
    "symbol": "CUMMINSIND",
