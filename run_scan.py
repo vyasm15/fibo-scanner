@@ -158,6 +158,7 @@ def telegram(text, photo=None):
 
 
 TG_LOG = []
+SEEN = []   # signals already added to history (separate from Telegram 'sent')
 
 
 def tg_note(msg):
@@ -185,6 +186,8 @@ def telegram_check():
         ids = sorted({str(u.get("message", u.get("my_chat_member", {})).get("chat", {}).get("id")) for u in ups} - {"None"})
         tg_note(f"getUpdates: {len(ups)} recent updates; people who messaged the bot: {len(ids)}"
                 + (f"; chat id matches one of them: {chat in ids}" if chat else ""))
+        if not chat and ids:
+            tg_note(f"chat id found: {ids[-1]}  -> add it as the TELEGRAM_CHAT_ID secret")
         if chat:
             j = requests.post(base + "/sendMessage", data={"chat_id": chat, "text": "PitchFan test: Telegram is connected."}, timeout=20).json()
             tg_note("test message: SENT" if j.get("ok") else f"test message: FAILED -> {j.get('description')}")
@@ -264,9 +267,11 @@ def scan_tf(tf, syms, sent, history, prices=None):
                     ok = telegram(f"<b>FIBO SHORT</b>\n<b>{sym}</b> · {TF_NAME[tf]}\n"
                                   f"Short price {money(s.short)} (fib 2 0.618) · candle {row['signal_date']}\n"
                                   f"Top {money(s.t)} · L2 {money(s.l2)} · target was {money(s.target)}", chart)
-                    if ok is not False:  # delivered, or Telegram not configured
+                    if ok is True:   # only count it as sent when Telegram accepted it
                         sent.append(key)
-                        history.insert(0, {**row, "found": dt.datetime.now(IST).strftime("%Y-%m-%d %H:%M")})
+                if key not in SEEN:
+                    SEEN.append(key)
+                    history.insert(0, {**row, "found": dt.datetime.now(IST).strftime("%Y-%m-%d %H:%M")})
             else:
                 row["_s"] = s
                 watching.append(row)
@@ -308,11 +313,13 @@ def main():
     syms = symbols()
     sent = load_json(f"{DATA}/sent.json", [])
     history = load_json(f"{DATA}/history.json", [])
+    SEEN.extend(load_json(f"{DATA}/seen.json", None) or list(sent))   # first time: everything already in history
     want = auto_tfs() if args.tf.strip().lower() == "auto" else args.tf.split(",")
     norm = {t.lower(): t for t in TF_ORDER}
     for tf in [norm[t.strip().lower()] for t in want if t.strip().lower() in norm]:
         scan_tf(tf, syms, sent, history)
     save_json(f"{DATA}/sent.json", sent[-3000:])
+    save_json(f"{DATA}/seen.json", SEEN[-3000:])
     save_json(f"{DATA}/history.json", history[:300])
     save_tg_log()
 
