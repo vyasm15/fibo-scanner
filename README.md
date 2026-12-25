@@ -1,0 +1,40 @@
+# Fibo short signals
+
+Scans Nifty 500 for the fibo short setup (from the TCS weekly study) on 15-minute, hourly, daily and weekly
+candles. New SHORT signals go to Telegram with a chart, and a phone page lists signals, setups on the way
+and past signals.
+
+## The rules it uses
+1. **Top (T):** a candle high with no higher high in the 50 candles before it.
+2. **First retracement (R1):** the first turning low after the top, at most 15 candles after it
+   (its low is lower than the candle before, and the next 2 candles make no lower low).
+3. **Fib 1** from the top, with its **0.618 level on R1**. Its **level 0 is the target**:
+   `target = T − (T − R1) ÷ 0.382`
+4. Price falls into the **target area** (a low within 3% above the target) without going above the top.
+5. **L2:** the low made in the target area, confirmed by 2 candles without a lower low.
+   If price makes a lower low later, L2 moves down. If it falls more than 10% below the target, the setup is dropped.
+6. **Fib 2** from the top, with its **0.5 level on L2**. Its **0.618 level is the short price**:
+   `short = T − 0.764 × (T − L2)`
+7. **SHORT signal:** the first candle after L2 whose high reaches the short price (within 0.2%).
+   If price goes above the top first, or nothing happens within 60 candles (40 weekly), the setup is dropped.
+
+Fib levels are plain price levels, as TradingView calculates them. Only finished candles are used.
+Settings are at the top of `fibo.py`.
+
+On the phone page, **Watching** shows setups on the way:
+- **To target**: top and R1 found, price is falling towards the target.
+- **In target**: price reached the target area, the low is not confirmed yet.
+- **Bouncing**: L2 confirmed, waiting for price to reach the short price.
+
+## Schedule (weekdays)
+- Every 15 minutes from 09:33 to 15:48 IST: 15-minute and hourly candles.
+- After 15:40 IST (and again at 16:40): daily and weekly candles.
+GitHub sometimes starts scheduled runs 5–30 minutes late.
+
+## One-time setup
+1. **Settings → Secrets and variables → Actions:** add `TELEGRAM_TOKEN` (and `TELEGRAM_CHAT_ID` once known).
+   You can use the same bot and values as the pitchfan repository.
+2. **Settings → Pages:** Deploy from a branch, **main**, folder **/ (root)**.
+3. Open `https://YOUR-USERNAME.github.io/fibo-scanner/` and add it to your home screen.
+
+This tool finds the pattern only. It is not investment advice; check each chart before trading.

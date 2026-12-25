@@ -1,0 +1,39 @@
+name: fibo-scan
+on:
+  schedule:
+    - cron: '3,18,33,48 4-9 * * 1-5'   # 09:33 to 15:18 IST: 15-min and hourly candles
+    - cron: '3,18 10 * * 1-5'          # 15:33 and 15:48 IST: last candles, then daily + weekly
+    - cron: '10 11 * * 1-5'            # 16:40 IST: daily + weekly again in case a run was late
+  workflow_dispatch:
+    inputs:
+      tf:
+        description: 'Timeframes: auto, or a list like 15m,1H,D,W'
+        default: 'auto'
+permissions:
+  contents: write
+concurrency:
+  group: scan
+jobs:
+  scan:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+          cache: pip
+      - run: pip install -r requirements.txt
+      - run: python run_scan.py --tf "$TF"
+        env:
+          TF: ${{ inputs.tf || 'auto' }}
+          TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+      - name: Save results
+        run: |
+          git config user.name "fibo-bot"
+          git config user.email "fibo-bot@users.noreply.github.com"
+          git add -A data charts symbols.txt
+          git commit -m "scan $(date -u +%F_%H%M)" || exit 0
+          git pull --rebase
+          git push
