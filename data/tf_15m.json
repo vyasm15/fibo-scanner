@@ -1,7 +1,7 @@
 {
  "tf": "15m",
- "updated": "2026-12-25 14:12 IST",
- "scanned": 499,
+ "updated": "2026-12-25 14:23 IST",
+ "scanned": 498,
  "signals": [
   {
    "symbol": "CYIENT",
@@ -2045,24 +2045,6 @@
    "fib1_50": 1648.43,
    "last_close": 1661.8,
    "to_target_pct": -3.37
-  },
-  {
-   "symbol": "BSE",
-   "tf": "15m",
-   "status": "FALLING",
-   "reason": "heading to the target",
-   "top": [
-    "2026-12-21 09:15",
-    4385.6
-   ],
-   "r1": [
-    "2026-12-21 10:15",
-    4277.0
-   ],
-   "target": 4101.31,
-   "fib1_50": 4243.45,
-   "last_close": 4246.0,
-   "to_target_pct": -3.41
   },
   {
    "symbol": "POWERGRID",

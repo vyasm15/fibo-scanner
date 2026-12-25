@@ -1,3 +1,5 @@
-2026-12-25 14:13 IST
-token: MISSING
+2026-12-25 14:23 IST
+token: set, length 46, format OK
 chat id: MISSING
+getMe: OK, bot @vyasm15bot
+getUpdates: 2 recent updates; people who messaged the bot: 1
