@@ -5,7 +5,7 @@ Fibo short setup (rules from the TCS weekly study).
   R1  First retracement low: the lowest low in the 15 candles after T; the next 3 candles must not go below it.
   Fib 1 from T, with its 0.618 level on R1  ->  its 0 level is the TARGET:
           target = T - (T - R1) / 0.382
-  Price must fall into the target area (low within TARGET_TOL % above the target) without
+  Price must fall into the target area (low within 10% of the fib 1 range above the target) without
   going above T.
   L2  The low made in the target area (lowest low after the target is reached), confirmed by
       2 candles without a lower low. If price makes a lower low later, L2 moves down.
@@ -32,9 +32,9 @@ SETTINGS = {
     "D":   dict(top_lookback=50, r1_max=15, r1_bounce=3, l2_confirm=2, max_wait=60),
     "W":   dict(top_lookback=50, r1_max=15, r1_bounce=3, l2_confirm=2, max_wait=40),
 }
-TARGET_TOL = 0.03    # target area: low within 3% above the target counts as reaching it
-DEEP_TOL = 0.10      # if price falls more than 10% below the target, the setup is dropped
-TOUCH_TOL = 0.002    # high within 0.2% of the short price counts as reaching it
+TARGET_ZONE = 0.10   # target area: low within 10% of the fib 1 range above the target (about fib 1 level 0.1)
+DEEP_ZONE = 0.10     # if price falls more than 10% of the fib 1 range below the target, the setup is dropped
+TOUCH_ZONE = 0.02    # high within 2% of the top-to-L2 range below the short price counts as reaching it
 
 
 @dataclass
@@ -94,6 +94,8 @@ def find_setups(df, symbol, tf, cfg):
             continue
         R1 = L[r1i]
         target = fib1_levels(T, R1)[0.0]
+        rng = T - target
+        zone_top, zone_bottom = target + TARGET_ZONE * rng, target - DEEP_ZONE * rng
         s = FiboSetup(symbol, tf, "FALLING", "heading to the target", ti, T, r1i, R1, target)
         j = r1i + 1
         # fall to the target area without going above the top
@@ -101,7 +103,7 @@ def find_setups(df, symbol, tf, cfg):
             if H[j] > T:
                 s = None
                 break
-            if L[j] <= target * (1 + TARGET_TOL):
+            if L[j] <= zone_top:
                 s.g_i = j
                 break
             j += 1
@@ -117,7 +119,7 @@ def find_setups(df, symbol, tf, cfg):
         while j < n:
             if L[j] < L[l2i]:
                 l2i = j
-                if L[l2i] < target * (1 - DEEP_TOL):
+                if L[l2i] < zone_bottom:
                     s, done = None, True
                     break
                 j += 1
@@ -125,7 +127,7 @@ def find_setups(df, symbol, tf, cfg):
             confirmed = j - l2i >= cfg["l2_confirm"] and L[l2i + 1:l2i + cfg["l2_confirm"] + 1].min() >= L[l2i]
             if confirmed:
                 sp = short_price(T, L[l2i])
-                if H[j] >= sp * (1 - TOUCH_TOL):
+                if H[j] >= sp - TOUCH_ZONE * (T - L[l2i]):
                     s.status, s.reason = "SHORT", "bounced from the target area to fib 2 0.618"
                     s.l2_i, s.l2, s.short, s.sig_i = l2i, L[l2i], sp, j
                     done = True

@@ -10,12 +10,13 @@ and past signals.
    go below it (price has bounced), and no candle may go above the top.
 3. **Fib 1** from the top, with its **0.618 level on R1**. Its **level 0 is the target**:
    `target = T − (T − R1) ÷ 0.382`
-4. Price falls into the **target area** (a low within 3% above the target) without going above the top.
+4. Price falls into the **target area** (a low within 10% of the fib 1 range above the target, about fib 1's 0.1 line)
+   without going above the top.
 5. **L2:** the low made in the target area, confirmed by 2 candles without a lower low.
-   If price makes a lower low later, L2 moves down. If it falls more than 10% below the target, the setup is dropped.
+   If price makes a lower low later, L2 moves down. If it falls more than 10% of the fib 1 range below the target, the setup is dropped.
 6. **Fib 2** from the top, with its **0.5 level on L2**. Its **0.618 level is the short price**:
    `short = T − 0.764 × (T − L2)`
-7. **SHORT signal:** the first candle after L2 whose high reaches the short price (within 0.2%).
+7. **SHORT signal:** the first candle after L2 whose high reaches the short price (within 2% of the top-to-L2 range).
    If price goes above the top first, or nothing happens within 60 candles (40 weekly), the setup is dropped.
 
 Fib levels are plain price levels, as TradingView calculates them. Only finished candles are used.
