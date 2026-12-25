@@ -1,7 +1,7 @@
 {
  "tf": "15m",
- "updated": "2026-12-25 14:46 IST",
- "scanned": 499,
+ "updated": "2026-12-25 14:54 IST",
+ "scanned": 498,
  "signals": [
   {
    "symbol": "BALRAMCHIN",
@@ -2396,24 +2396,6 @@
    "fib1_50": 198.21,
    "last_close": 196.59,
    "to_target_pct": -2.36
-  },
-  {
-   "symbol": "DMART",
-   "tf": "15m",
-   "status": "FALLING",
-   "reason": "heading to the target",
-   "top": [
-    "2026-12-14 09:15",
-    3608.1
-   ],
-   "r1": [
-    "2026-12-14 12:45",
-    3509.0
-   ],
-   "target": 3348.68,
-   "fib1_50": 3478.39,
-   "last_close": 3430.0,
-   "to_target_pct": -2.37
   },
   {
    "symbol": "NATIONALUM",
