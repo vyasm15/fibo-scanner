@@ -1,7 +1,7 @@
 {
  "tf": "15m",
- "updated": "2026-12-25 14:57 IST",
- "scanned": 498,
+ "updated": "2026-12-25 15:00 IST",
+ "scanned": 499,
  "signals": [
   {
    "symbol": "BALRAMCHIN",
@@ -2432,6 +2432,24 @@
    "fib1_50": 298.79,
    "last_close": 291.25,
    "to_target_pct": -2.38
+  },
+  {
+   "symbol": "GROWW",
+   "tf": "15m",
+   "status": "FALLING",
+   "reason": "heading to the target",
+   "top": [
+    "2026-12-24 09:15",
+    243.46
+   ],
+   "r1": [
+    "2026-12-24 12:45",
+    239.86
+   ],
+   "target": 234.04,
+   "fib1_50": 238.75,
+   "last_close": 239.82,
+   "to_target_pct": -2.41
   },
   {
    "symbol": "INTELLECT",
