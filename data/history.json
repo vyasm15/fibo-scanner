@@ -1,0 +1,758 @@
+[
+ {
+  "symbol": "RADICO",
+  "tf": "D",
+  "status": "SHORT",
+  "reason": "bounced from the target area to fib 2 0.618",
+  "top": [
+   "2026-11-30 00:00",
+   4808.6
+  ],
+  "r1": [
+   "2026-12-01 00:00",
+   4551.2
+  ],
+  "target": 4134.78,
+  "fib1_50": 4471.69,
+  "last_close": 4235.0,
+  "l2": [
+   "2026-12-21 00:00",
+   4201.0
+  ],
+  "short": 4344.39,
+  "to_short_pct": 2.58,
+  "signal_date": "2026-12-24 00:00",
+  "bars_ago": 0,
+  "top_above_pct": 10.69,
+  "chart": "charts/D_RADICO_2026-11-30.png",
+  "found": "2026-12-25 14:13"
+ },
+ {
+  "symbol": "PNBHOUSING",
+  "tf": "D",
+  "status": "SHORT",
+  "reason": "bounced from the target area to fib 2 0.618",
+  "top": [
+   "2026-11-25 00:00",
+   1226.3
+  ],
+  "r1": [
+   "2026-11-27 00:00",
+   1162.0
+  ],
+  "target": 1057.98,
+  "fib1_50": 1142.14,
+  "last_close": 1087.0,
+  "l2": [
+   "2026-12-22 00:00",
+   1056.1
+  ],
+  "short": 1096.27,
+  "to_short_pct": 0.85,
+  "signal_date": "2026-12-24 00:00",
+  "bars_ago": 0,
+  "top_above_pct": 11.86,
+  "chart": "charts/D_PNBHOUSING_2026-11-25.png",
+  "found": "2026-12-25 14:13"
+ },
+ {
+  "symbol": "MMTC",
+  "tf": "D",
+  "status": "SHORT",
+  "reason": "bounced from the target area to fib 2 0.618",
+  "top": [
+   "2026-06-17 00:00",
+   78.35
+  ],
+  "r1": [
+   "2026-06-29 00:00",
+   66.4
+  ],
+  "target": 47.07,
+  "fib1_50": 62.71,
+  "last_close": 51.33,
+  "l2": [
+   "2026-12-22 00:00",
+   47.6
+  ],
+  "short": 54.86,
+  "to_short_pct": 6.87,
+  "signal_date": "2026-12-24 00:00",
+  "bars_ago": 0,
+  "top_above_pct": 42.83,
+  "chart": "charts/D_MMTC_2026-06-17.png",
+  "found": "2026-12-25 14:13"
+ },
+ {
+  "symbol": "IREDA",
+  "tf": "D",
+  "status": "SHORT",
+  "reason": "bounced from the target area to fib 2 0.618",
+  "top": [
+   "2026-11-19 00:00",
+   133.6
+  ],
+  "r1": [
+   "2026-11-26 00:00",
+   123.16
+  ],
+  "target": 106.27,
+  "fib1_50": 119.94,
+  "last_close": 115.05,
+  "l2": [
+   "2026-12-22 00:00",
+   108.86
+  ],
+  "short": 114.7,
+  "to_short_pct": -0.31,
+  "signal_date": "2026-12-24 00:00",
+  "bars_ago": 0,
+  "top_above_pct": 16.48,
+  "chart": "charts/D_IREDA_2026-11-19.png",
+  "found": "2026-12-25 14:13"
+ },
+ {
+  "symbol": "CGCL",
+  "tf": "D",
+  "status": "SHORT",
+  "reason": "bounced from the target area to fib 2 0.618",
+  "top": [
+   "2026-09-07 00:00",
+   287.45
+  ],
+  "r1": [
+   "2026-09-16 00:00",
+   248.65
+  ],
+  "target": 185.88,
+  "fib1_50": 236.66,
+  "last_close": 216.1,
+  "l2": [
+   "2026-12-22 00:00",
+   190.68
+  ],
+  "short": 213.52,
+  "to_short_pct": -1.19,
+  "signal_date": "2026-12-24 00:00",
+  "bars_ago": 0,
+  "top_above_pct": 34.63,
+  "chart": "charts/D_CGCL_2026-09-07.png",
+  "found": "2026-12-25 14:13"
+ },
+ {
+  "symbol": "TIMKEN",
+  "tf": "1H",
+  "status": "SHORT",
+  "reason": "bounced from the target area to fib 2 0.618",
+  "top": [
+   "2026-12-24 09:15",
+   3169.0
+  ],
+  "r1": [
+   "2026-12-24 10:15",
+   3134.9
+  ],
+  "target": 3079.73,
+  "fib1_50": 3124.37,
+  "last_close": 3151.0,
+  "l2": [
+   "2026-12-24 11:15",
+   3135.9
+  ],
+  "short": 3143.71,
+  "to_short_pct": -0.23,
+  "signal_date": "2026-12-24 13:15",
+  "bars_ago": 2,
+  "top_above_pct": 0.8,
+  "chart": "charts/1H_TIMKEN_2026-12-24.png",
+  "found": "2026-12-25 14:12"
+ },
+ {
+  "symbol": "TATACOMM",
+  "tf": "1H",
+  "status": "SHORT",
+  "reason": "bounced from the target area to fib 2 0.618",
+  "top": [
+   "2026-12-15 09:15",
+   1906.0
+  ],
+  "r1": [
+   "2026-12-15 14:15",
+   1810.3
+  ],
+  "target": 1655.48,
+  "fib1_50": 1780.74,
+  "last_close": 1715.2,
+  "l2": [
+   "2026-12-23 10:15",
+   1671.3
+  ],
+  "short": 1726.69,
+  "to_short_pct": 0.67,
+  "signal_date": "2026-12-24 15:15",
+  "bars_ago": 0,
+  "top_above_pct": 10.38,
+  "chart": "charts/1H_TATACOMM_2026-12-15.png",
+  "found": "2026-12-25 14:12"
+ },
+ {
+  "symbol": "J&KBANK",
+  "tf": "1H",
+  "status": "SHORT",
+  "reason": "bounced from the target area to fib 2 0.618",
+  "top": [
+   "2026-11-30 09:15",
+   169.95
+  ],
+  "r1": [
+   "2026-11-30 15:15",
+   154.0
+  ],
+  "target": 128.2,
+  "fib1_50": 149.07,
+  "last_close": 137.68,
+  "l2": [
+   "2026-12-24 10:15",
+   129.19
+  ],
+  "short": 138.81,
+  "to_short_pct": 0.82,
+  "signal_date": "2026-12-24 13:15",
+  "bars_ago": 2,
+  "top_above_pct": 22.43,
+  "chart": "charts/1H_J&KBANK_2026-11-30.png",
+  "found": "2026-12-25 14:12"
+ },
+ {
+  "symbol": "EXIDEIND",
+  "tf": "1H",
+  "status": "SHORT",
+  "reason": "bounced from the target area to fib 2 0.618",
+  "top": [
+   "2026-12-24 10:15",
+   411.6
+  ],
+  "r1": [
+   "2026-12-24 12:15",
+   406.95
+  ],
+  "target": 399.43,
+  "fib1_50": 405.51,
+  "last_close": 409.05,
+  "l2": [
+   "2026-12-24 13:15",
+   407.05
+  ],
+  "short": 408.12,
+  "to_short_pct": -0.23,
+  "signal_date": "2026-12-24 15:15",
+  "bars_ago": 0,
+  "top_above_pct": 0.85,
+  "chart": "charts/1H_EXIDEIND_2026-12-24.png",
+  "found": "2026-12-25 14:12"
+ },
+ {
+  "symbol": "BIOCON",
+  "tf": "1H",
+  "status": "SHORT",
+  "reason": "bounced from the target area to fib 2 0.618",
+  "top": [
+   "2026-12-22 09:15",
+   437.1
+  ],
+  "r1": [
+   "2026-12-22 12:15",
+   428.6
+  ],
+  "target": 414.85,
+  "fib1_50": 425.97,
+  "last_close": 421.0,
+  "l2": [
+   "2026-12-24 12:15",
+   418.5
+  ],
+  "short": 422.89,
+  "to_short_pct": 0.45,
+  "signal_date": "2026-12-24 14:15",
+  "bars_ago": 1,
+  "top_above_pct": 3.36,
+  "chart": "charts/1H_BIOCON_2026-12-22.png",
+  "found": "2026-12-25 14:12"
+ },
+ {
+  "symbol": "ECLERX",
+  "tf": "15m",
+  "status": "SHORT",
+  "reason": "bounced from the target area to fib 2 0.618",
+  "top": [
+   "2026-12-23 13:45",
+   1694.7
+  ],
+  "r1": [
+   "2026-12-24 09:15",
+   1643.7
+  ],
+  "target": 1561.19,
+  "fib1_50": 1627.95,
+  "last_close": 1630.5,
+  "l2": [
+   "2026-12-24 14:00",
+   1606.3
+  ],
+  "short": 1627.16,
+  "to_short_pct": -0.2,
+  "signal_date": "2026-12-24 14:45",
+  "bars_ago": 2,
+  "top_above_pct": 4.15,
+  "chart": "charts/15m_ECLERX_2026-12-23.png",
+  "found": "2026-12-25 14:12"
+ },
+ {
+  "symbol": "UNIONBANK",
+  "tf": "15m",
+  "status": "SHORT",
+  "reason": "bounced from the target area to fib 2 0.618",
+  "top": [
+   "2026-12-24 11:45",
+   197.94
+  ],
+  "r1": [
+   "2026-12-24 14:00",
+   195.08
+  ],
+  "target": 190.45,
+  "fib1_50": 194.2,
+  "last_close": 196.0,
+  "l2": [
+   "2026-12-24 14:45",
+   195.25
+  ],
+  "short": 195.88,
+  "to_short_pct": -0.06,
+  "signal_date": "2026-12-24 15:15",
+  "bars_ago": 0,
+  "top_above_pct": 1.05,
+  "chart": "charts/15m_UNIONBANK_2026-12-24.png",
+  "found": "2026-12-25 14:12"
+ },
+ {
+  "symbol": "TORNTPHARM",
+  "tf": "15m",
+  "status": "SHORT",
+  "reason": "bounced from the target area to fib 2 0.618",
+  "top": [
+   "2026-12-24 13:15",
+   5156.5
+  ],
+  "r1": [
+   "2026-12-24 14:00",
+   5115.0
+  ],
+  "target": 5047.86,
+  "fib1_50": 5102.18,
+  "last_close": 5108.5,
+  "l2": [
+   "2026-12-24 14:15",
+   5120.0
+  ],
+  "short": 5128.61,
+  "to_short_pct": 0.39,
+  "signal_date": "2026-12-24 14:45",
+  "bars_ago": 2,
+  "top_above_pct": 0.54,
+  "chart": "charts/15m_TORNTPHARM_2026-12-24.png",
+  "found": "2026-12-25 14:12"
+ },
+ {
+  "symbol": "TATACONSUM",
+  "tf": "15m",
+  "status": "SHORT",
+  "reason": "bounced from the target area to fib 2 0.618",
+  "top": [
+   "2026-12-23 14:30",
+   1156.7
+  ],
+  "r1": [
+   "2026-12-24 09:30",
+   1145.9
+  ],
+  "target": 1128.43,
+  "fib1_50": 1142.56,
+  "last_close": 1145.0,
+  "l2": [
+   "2026-12-24 14:00",
+   1129.6
+  ],
+  "short": 1136.0,
+  "to_short_pct": -0.79,
+  "signal_date": "2026-12-24 14:30",
+  "bars_ago": 3,
+  "top_above_pct": 1.82,
+  "chart": "charts/15m_TATACONSUM_2026-12-23.png",
+  "found": "2026-12-25 14:12"
+ },
+ {
+  "symbol": "SBIN",
+  "tf": "15m",
+  "status": "SHORT",
+  "reason": "bounced from the target area to fib 2 0.618",
+  "top": [
+   "2026-12-24 12:45",
+   1096.0
+  ],
+  "r1": [
+   "2026-12-24 13:30",
+   1089.2
+  ],
+  "target": 1078.2,
+  "fib1_50": 1087.1,
+  "last_close": 1091.8,
+  "l2": [
+   "2026-12-24 14:00",
+   1089.6
+  ],
+  "short": 1091.11,
+  "to_short_pct": -0.06,
+  "signal_date": "2026-12-24 14:30",
+  "bars_ago": 3,
+  "top_above_pct": 0.45,
+  "chart": "charts/15m_SBIN_2026-12-24.png",
+  "found": "2026-12-25 14:12"
+ },
+ {
+  "symbol": "PIDILITIND",
+  "tf": "15m",
+  "status": "SHORT",
+  "reason": "bounced from the target area to fib 2 0.618",
+  "top": [
+   "2026-12-24 09:15",
+   1606.4
+  ],
+  "r1": [
+   "2026-12-24 12:30",
+   1585.5
+  ],
+  "target": 1551.69,
+  "fib1_50": 1579.04,
+  "last_close": 1582.0,
+  "l2": [
+   "2026-12-24 14:00",
+   1585.1
+  ],
+  "short": 1590.13,
+  "to_short_pct": 0.51,
+  "signal_date": "2026-12-24 14:30",
+  "bars_ago": 3,
+  "top_above_pct": 1.02,
+  "chart": "charts/15m_PIDILITIND_2026-12-24.png",
+  "found": "2026-12-25 14:12"
+ },
+ {
+  "symbol": "MUTHOOTFIN",
+  "tf": "15m",
+  "status": "SHORT",
+  "reason": "bounced from the target area to fib 2 0.618",
+  "top": [
+   "2026-12-24 11:15",
+   2531.9
+  ],
+  "r1": [
+   "2026-12-24 12:30",
+   2496.0
+  ],
+  "target": 2437.92,
+  "fib1_50": 2484.91,
+  "last_close": 2479.0,
+  "l2": [
+   "2026-12-24 14:45",
+   2471.7
+  ],
+  "short": 2485.91,
+  "to_short_pct": 0.28,
+  "signal_date": "2026-12-24 15:15",
+  "bars_ago": 0,
+  "top_above_pct": 1.85,
+  "chart": "charts/15m_MUTHOOTFIN_2026-12-24.png",
+  "found": "2026-12-25 14:12"
+ },
+ {
+  "symbol": "JINDALSAW",
+  "tf": "15m",
+  "status": "SHORT",
+  "reason": "bounced from the target area to fib 2 0.618",
+  "top": [
+   "2026-12-24 12:30",
+   231.51
+  ],
+  "r1": [
+   "2026-12-24 13:30",
+   228.01
+  ],
+  "target": 222.35,
+  "fib1_50": 226.93,
+  "last_close": 228.98,
+  "l2": [
+   "2026-12-24 14:15",
+   227.81
+  ],
+  "short": 228.68,
+  "to_short_pct": -0.13,
+  "signal_date": "2026-12-24 14:45",
+  "bars_ago": 2,
+  "top_above_pct": 1.24,
+  "chart": "charts/15m_JINDALSAW_2026-12-24.png",
+  "found": "2026-12-25 14:12"
+ },
+ {
+  "symbol": "HOMEFIRST",
+  "tf": "15m",
+  "status": "SHORT",
+  "reason": "bounced from the target area to fib 2 0.618",
+  "top": [
+   "2026-12-24 13:00",
+   972.9
+  ],
+  "r1": [
+   "2026-12-24 13:15",
+   954.6
+  ],
+  "target": 924.99,
+  "fib1_50": 948.95,
+  "last_close": 965.0,
+  "l2": [
+   "2026-12-24 14:30",
+   952.0
+  ],
+  "short": 956.93,
+  "to_short_pct": -0.84,
+  "signal_date": "2026-12-24 15:00",
+  "bars_ago": 1,
+  "top_above_pct": 1.67,
+  "chart": "charts/15m_HOMEFIRST_2026-12-24.png",
+  "found": "2026-12-25 14:12"
+ },
+ {
+  "symbol": "HBLENGINE",
+  "tf": "15m",
+  "status": "SHORT",
+  "reason": "bounced from the target area to fib 2 0.618",
+  "top": [
+   "2026-12-24 12:30",
+   732.65
+  ],
+  "r1": [
+   "2026-12-24 14:00",
+   725.0
+  ],
+  "target": 712.62,
+  "fib1_50": 722.64,
+  "last_close": 727.0,
+  "l2": [
+   "2026-12-24 14:15",
+   726.5
+  ],
+  "short": 727.95,
+  "to_short_pct": 0.13,
+  "signal_date": "2026-12-24 14:45",
+  "bars_ago": 2,
+  "top_above_pct": 0.65,
+  "chart": "charts/15m_HBLENGINE_2026-12-24.png",
+  "found": "2026-12-25 14:12"
+ },
+ {
+  "symbol": "GRAVITA",
+  "tf": "15m",
+  "status": "SHORT",
+  "reason": "bounced from the target area to fib 2 0.618",
+  "top": [
+   "2026-12-24 13:15",
+   1390.8
+  ],
+  "r1": [
+   "2026-12-24 13:30",
+   1371.8
+  ],
+  "target": 1341.06,
+  "fib1_50": 1365.93,
+  "last_close": 1370.6,
+  "l2": [
+   "2026-12-24 14:00",
+   1374.6
+  ],
+  "short": 1378.42,
+  "to_short_pct": 0.57,
+  "signal_date": "2026-12-24 14:30",
+  "bars_ago": 3,
+  "top_above_pct": 0.9,
+  "chart": "charts/15m_GRAVITA_2026-12-24.png",
+  "found": "2026-12-25 14:12"
+ },
+ {
+  "symbol": "CYIENT",
+  "tf": "15m",
+  "status": "SHORT",
+  "reason": "bounced from the target area to fib 2 0.618",
+  "top": [
+   "2026-12-23 11:30",
+   1542.8
+  ],
+  "r1": [
+   "2026-12-23 11:45",
+   1502.2
+  ],
+  "target": 1436.52,
+  "fib1_50": 1489.66,
+  "last_close": 1470.0,
+  "l2": [
+   "2026-12-24 14:45",
+   1449.1
+  ],
+  "short": 1471.21,
+  "to_short_pct": 0.08,
+  "signal_date": "2026-12-24 15:15",
+  "bars_ago": 0,
+  "top_above_pct": 4.87,
+  "chart": "charts/15m_CYIENT_2026-12-23.png",
+  "found": "2026-12-25 14:12"
+ },
+ {
+  "symbol": "CHOLAFIN",
+  "tf": "15m",
+  "status": "SHORT",
+  "reason": "bounced from the target area to fib 2 0.618",
+  "top": [
+   "2026-12-24 12:00",
+   1764.9
+  ],
+  "r1": [
+   "2026-12-24 12:45",
+   1747.8
+  ],
+  "target": 1720.14,
+  "fib1_50": 1742.52,
+  "last_close": 1749.8,
+  "l2": [
+   "2026-12-24 14:00",
+   1743.8
+  ],
+  "short": 1748.78,
+  "to_short_pct": -0.06,
+  "signal_date": "2026-12-24 14:30",
+  "bars_ago": 3,
+  "top_above_pct": 0.92,
+  "chart": "charts/15m_CHOLAFIN_2026-12-24.png",
+  "found": "2026-12-25 14:12"
+ },
+ {
+  "symbol": "CANBK",
+  "tf": "15m",
+  "status": "SHORT",
+  "reason": "bounced from the target area to fib 2 0.618",
+  "top": [
+   "2026-12-24 09:15",
+   124.7
+  ],
+  "r1": [
+   "2026-12-24 12:15",
+   123.5
+  ],
+  "target": 121.56,
+  "fib1_50": 123.13,
+  "last_close": 123.4,
+  "l2": [
+   "2026-12-24 14:00",
+   123.1
+  ],
+  "short": 123.48,
+  "to_short_pct": 0.06,
+  "signal_date": "2026-12-24 14:30",
+  "bars_ago": 3,
+  "top_above_pct": 0.99,
+  "chart": "charts/15m_CANBK_2026-12-24.png",
+  "found": "2026-12-25 14:12"
+ },
+ {
+  "symbol": "CIEINDIA",
+  "tf": "15m",
+  "status": "SHORT",
+  "reason": "bounced from the target area to fib 2 0.618",
+  "top": [
+   "2026-12-24 12:15",
+   385.0
+  ],
+  "r1": [
+   "2026-12-24 13:30",
+   382.0
+  ],
+  "target": 377.15,
+  "fib1_50": 381.07,
+  "last_close": 383.8,
+  "l2": [
+   "2026-12-24 14:30",
+   382.0
+  ],
+  "short": 382.71,
+  "to_short_pct": -0.28,
+  "signal_date": "2026-12-24 15:00",
+  "bars_ago": 1,
+  "top_above_pct": 0.6,
+  "chart": "charts/15m_CIEINDIA_2026-12-24.png",
+  "found": "2026-12-25 14:12"
+ },
+ {
+  "symbol": "BAJAJHFL",
+  "tf": "15m",
+  "status": "SHORT",
+  "reason": "bounced from the target area to fib 2 0.618",
+  "top": [
+   "2026-12-24 10:00",
+   78.37
+  ],
+  "r1": [
+   "2026-12-24 13:15",
+   77.95
+  ],
+  "target": 77.27,
+  "fib1_50": 77.82,
+  "last_close": 78.02,
+  "l2": [
+   "2026-12-24 14:30",
+   77.96
+  ],
+  "short": 78.06,
+  "to_short_pct": 0.05,
+  "signal_date": "2026-12-24 15:00",
+  "bars_ago": 1,
+  "top_above_pct": 0.4,
+  "chart": "charts/15m_BAJAJHFL_2026-12-24.png",
+  "found": "2026-12-25 14:12"
+ },
+ {
+  "symbol": "AAVAS",
+  "tf": "15m",
+  "status": "SHORT",
+  "reason": "bounced from the target area to fib 2 0.618",
+  "top": [
+   "2026-12-24 12:45",
+   1121.7
+  ],
+  "r1": [
+   "2026-12-24 13:30",
+   1112.2
+  ],
+  "target": 1096.83,
+  "fib1_50": 1109.27,
+  "last_close": 1110.0,
+  "l2": [
+   "2026-12-24 14:00",
+   1113.3
+  ],
+  "short": 1115.28,
+  "to_short_pct": 0.48,
+  "signal_date": "2026-12-24 14:30",
+  "bars_ago": 3,
+  "top_above_pct": 0.58,
+  "chart": "charts/15m_AAVAS_2026-12-24.png",
+  "found": "2026-12-25 14:12"
+ }
+]
