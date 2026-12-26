@@ -5,8 +5,8 @@ Fibo short setup (rules from the TCS weekly study).
   R1  First retracement low: the lowest low in the 15 candles after T; the next 3 candles must not go below it.
   Fib 1 from T, with its 0.618 level on R1  ->  its 0 level is the TARGET:
           target = T - (T - R1) / 0.382
-  Price must fall into the target area (low within 10% of the fib 1 range above the target) without
-  going above T.
+  Price must fall into the target band (the end point of fib 1's dotted line, +- target_pct % of that
+  price: weekly 2, daily 1.5, hourly 1, 15 min 0.5) without going above T. Below the band = dropped.
   L2  The low made in the target area (lowest low after the target is reached), confirmed by
       2 candles without a lower low. If price makes a lower low later, L2 moves down.
   Fib 2 from T, with its 0.5 level on L2  ->  its 0.618 level is the SHORT price:
@@ -26,14 +26,13 @@ import numpy as np
 #   r1_bounce    : candles after R1 that must not go below it (your rule: 3)
 #   l2_confirm   : candles after L2 without a lower low before L2 counts
 #   max_wait     : candles after L2 to wait for the short price
+#   target_pct   : target band = fib 1 end point (level 0) +- this % of that price (your rule)
 SETTINGS = {
-    "15m": dict(top_lookback=50, r1_max=15, r1_bounce=3, l2_confirm=2, max_wait=60),
-    "1H":  dict(top_lookback=50, r1_max=15, r1_bounce=3, l2_confirm=2, max_wait=60),
-    "D":   dict(top_lookback=50, r1_max=15, r1_bounce=3, l2_confirm=2, max_wait=60),
-    "W":   dict(top_lookback=50, r1_max=15, r1_bounce=3, l2_confirm=2, max_wait=40),
+    "15m": dict(top_lookback=50, r1_max=15, r1_bounce=3, l2_confirm=2, max_wait=60, target_pct=0.5),
+    "1H":  dict(top_lookback=50, r1_max=15, r1_bounce=3, l2_confirm=2, max_wait=60, target_pct=1.0),
+    "D":   dict(top_lookback=50, r1_max=15, r1_bounce=3, l2_confirm=2, max_wait=60, target_pct=1.5),
+    "W":   dict(top_lookback=50, r1_max=15, r1_bounce=3, l2_confirm=2, max_wait=40, target_pct=2.0),
 }
-TARGET_ZONE = 0.10   # target area: low within 10% of the fib 1 range above the target (about fib 1 level 0.1)
-DEEP_ZONE = 0.10     # if price falls more than 10% of the fib 1 range below the target, the setup is dropped
 TOUCH_ZONE = 0.02    # high within 2% of the top-to-L2 range below the short price counts as reaching it
 
 
@@ -94,8 +93,8 @@ def find_setups(df, symbol, tf, cfg):
             continue
         R1 = L[r1i]
         target = fib1_levels(T, R1)[0.0]
-        rng = T - target
-        zone_top, zone_bottom = target + TARGET_ZONE * rng, target - DEEP_ZONE * rng
+        band = target * cfg["target_pct"] / 100.0
+        zone_top, zone_bottom = target + band, target - band
         s = FiboSetup(symbol, tf, "FALLING", "heading to the target", ti, T, r1i, R1, target)
         j = r1i + 1
         # fall to the target area without going above the top
