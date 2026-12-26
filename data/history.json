@@ -1,6 +1,34 @@
 [
  {
   "symbol": "NAVA",
+  "tf": "15m",
+  "status": "SHORT",
+  "reason": "bounced from the target area to fib 2 0.618",
+  "top": [
+   "2026-11-12 12:15",
+   596.95
+  ],
+  "r1": [
+   "2026-11-12 13:30",
+   562.4
+  ],
+  "target": 506.51,
+  "fib1_50": 551.73,
+  "last_close": 522.6,
+  "l2": [
+   "2026-12-23 09:15",
+   505.1
+  ],
+  "short": 526.78,
+  "to_short_pct": 0.8,
+  "signal_date": "2026-12-24 15:00",
+  "bars_ago": 1,
+  "top_above_pct": 13.32,
+  "chart": "charts/15m_NAVA_2026-11-12.png",
+  "found": "2026-12-26 12:06"
+ },
+ {
+  "symbol": "NAVA",
   "tf": "1H",
   "status": "SHORT",
   "reason": "bounced from the target area to fib 2 0.618",
