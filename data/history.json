@@ -1,5 +1,89 @@
 [
  {
+  "symbol": "VOLTAS",
+  "tf": "1H",
+  "status": "SHORT",
+  "reason": "bounced from the target area to fib 2 0.618",
+  "top": [
+   "2026-12-09 09:15",
+   1259.0
+  ],
+  "r1": [
+   "2026-12-11 09:15",
+   1209.1
+  ],
+  "target": 1128.37,
+  "fib1_50": 1193.69,
+  "last_close": 1141.7,
+  "l2": [
+   "2026-12-28 09:15",
+   1117.3
+  ],
+  "short": 1150.74,
+  "to_short_pct": 0.79,
+  "signal_date": "2026-12-28 11:15",
+  "bars_ago": 0,
+  "top_above_pct": 9.41,
+  "chart": "charts/1H_VOLTAS_2026-12-09.png",
+  "found": "2026-12-28 12:37"
+ },
+ {
+  "symbol": "NATIONALUM",
+  "tf": "15m",
+  "status": "SHORT",
+  "reason": "bounced from the target area to fib 2 0.618",
+  "top": [
+   "2026-12-21 09:30",
+   308.9
+  ],
+  "r1": [
+   "2026-12-21 12:45",
+   300.35
+  ],
+  "target": 286.52,
+  "fib1_50": 297.71,
+  "last_close": 291.3,
+  "l2": [
+   "2026-12-28 10:00",
+   285.45
+  ],
+  "short": 290.98,
+  "to_short_pct": -0.11,
+  "signal_date": "2026-12-28 12:00",
+  "bars_ago": 1,
+  "top_above_pct": 6.16,
+  "chart": "charts/15m_NATIONALUM_2026-12-21.png",
+  "found": "2026-12-28 12:36"
+ },
+ {
+  "symbol": "NATIONALUM",
+  "tf": "15m",
+  "status": "SHORT",
+  "reason": "bounced from the target area to fib 2 0.618",
+  "top": [
+   "2026-11-30 15:15",
+   313.25
+  ],
+  "r1": [
+   "2026-12-01 11:45",
+   302.2
+  ],
+  "target": 284.32,
+  "fib1_50": 298.79,
+  "last_close": 291.3,
+  "l2": [
+   "2026-12-28 10:00",
+   285.45
+  ],
+  "short": 292.01,
+  "to_short_pct": 0.24,
+  "signal_date": "2026-12-28 12:15",
+  "bars_ago": 0,
+  "top_above_pct": 7.27,
+  "chart": "charts/15m_NATIONALUM_2026-11-30.png",
+  "found": "2026-12-28 12:36"
+ },
+ {
   "symbol": "VAML",
   "tf": "15m",
   "status": "SHORT",
