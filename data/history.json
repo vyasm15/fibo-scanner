@@ -1,5 +1,61 @@
 [
  {
+  "symbol": "TATAPOWER",
+  "tf": "15m",
+  "status": "SHORT",
+  "reason": "bounced from the target area to fib 2 0.618",
+  "top": [
+   "2026-12-02 09:15",
+   332.7
+  ],
+  "r1": [
+   "2026-12-02 12:15",
+   326.0
+  ],
+  "target": 315.16,
+  "fib1_50": 323.93,
+  "last_close": 316.65,
+  "l2": [
+   "2026-12-28 10:00",
+   313.65
+  ],
+  "short": 318.15,
+  "to_short_pct": 0.47,
+  "signal_date": "2026-12-28 13:00",
+  "bars_ago": 3,
+  "top_above_pct": 4.57,
+  "chart": "charts/15m_TATAPOWER_2026-12-02.png",
+  "found": "2026-12-28 14:03"
+ },
+ {
+  "symbol": "SAIL",
+  "tf": "15m",
+  "status": "SHORT",
+  "reason": "bounced from the target area to fib 2 0.618",
+  "top": [
+   "2026-12-21 09:15",
+   156.44
+  ],
+  "r1": [
+   "2026-12-21 12:15",
+   153.3
+  ],
+  "target": 148.22,
+  "fib1_50": 152.33,
+  "last_close": 150.35,
+  "l2": [
+   "2026-12-28 13:15",
+   148.01
+  ],
+  "short": 150.0,
+  "to_short_pct": -0.23,
+  "signal_date": "2026-12-28 13:45",
+  "bars_ago": 0,
+  "top_above_pct": 4.29,
+  "chart": "charts/15m_SAIL_2026-12-21.png",
+  "found": "2026-12-28 14:03"
+ },
+ {
   "symbol": "VOLTAS",
   "tf": "1H",
   "status": "SHORT",
