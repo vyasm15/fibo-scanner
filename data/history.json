@@ -1,5 +1,341 @@
 [
  {
+  "symbol": "VAML",
+  "tf": "15m",
+  "status": "SHORT",
+  "reason": "bounced from the target area to fib 2 0.618",
+  "top": [
+   "2026-12-24 09:15",
+   355.5
+  ],
+  "r1": [
+   "2026-12-24 12:15",
+   351.5
+  ],
+  "target": 345.03,
+  "fib1_50": 350.26,
+  "last_close": 348.2,
+  "l2": [
+   "2026-12-28 10:00",
+   344.6
+  ],
+  "short": 347.17,
+  "to_short_pct": -0.3,
+  "signal_date": "2026-12-28 10:30",
+  "bars_ago": 2,
+  "top_above_pct": 2.4,
+  "chart": "charts/15m_VAML_2026-12-24.png",
+  "found": "2026-12-28 11:24"
+ },
+ {
+  "symbol": "PWL",
+  "tf": "15m",
+  "status": "SHORT",
+  "reason": "bounced from the target area to fib 2 0.618",
+  "top": [
+   "2026-12-23 12:00",
+   148.8
+  ],
+  "r1": [
+   "2026-12-24 09:15",
+   145.34
+  ],
+  "target": 139.74,
+  "fib1_50": 144.27,
+  "last_close": 141.16,
+  "l2": [
+   "2026-12-28 10:00",
+   139.41
+  ],
+  "short": 141.63,
+  "to_short_pct": 0.33,
+  "signal_date": "2026-12-28 10:45",
+  "bars_ago": 1,
+  "top_above_pct": 5.07,
+  "chart": "charts/15m_PWL_2026-12-23.png",
+  "found": "2026-12-28 11:24"
+ },
+ {
+  "symbol": "JSWENERGY",
+  "tf": "15m",
+  "status": "SHORT",
+  "reason": "bounced from the target area to fib 2 0.618",
+  "top": [
+   "2026-12-14 09:15",
+   504.1
+  ],
+  "r1": [
+   "2026-12-14 12:00",
+   490.75
+  ],
+  "target": 469.15,
+  "fib1_50": 486.63,
+  "last_close": 479.85,
+  "l2": [
+   "2026-12-28 09:15",
+   469.35
+  ],
+  "short": 477.55,
+  "to_short_pct": -0.48,
+  "signal_date": "2026-12-28 10:15",
+  "bars_ago": 3,
+  "top_above_pct": 5.56,
+  "chart": "charts/15m_JSWENERGY_2026-12-14.png",
+  "found": "2026-12-28 11:24"
+ },
+ {
+  "symbol": "IGIL",
+  "tf": "15m",
+  "status": "SHORT",
+  "reason": "bounced from the target area to fib 2 0.618",
+  "top": [
+   "2026-12-23 11:30",
+   480.5
+  ],
+  "r1": [
+   "2026-12-23 13:30",
+   471.7
+  ],
+  "target": 457.46,
+  "fib1_50": 468.98,
+  "last_close": 463.9,
+  "l2": [
+   "2026-12-28 09:15",
+   458.2
+  ],
+  "short": 463.46,
+  "to_short_pct": -0.09,
+  "signal_date": "2026-12-28 10:15",
+  "bars_ago": 3,
+  "top_above_pct": 3.68,
+  "chart": "charts/15m_IGIL_2026-12-23.png",
+  "found": "2026-12-28 11:23"
+ },
+ {
+  "symbol": "HINDZINC",
+  "tf": "15m",
+  "status": "SHORT",
+  "reason": "bounced from the target area to fib 2 0.618",
+  "top": [
+   "2026-12-24 09:30",
+   536.45
+  ],
+  "r1": [
+   "2026-12-24 12:30",
+   532.5
+  ],
+  "target": 526.11,
+  "fib1_50": 531.28,
+  "last_close": 529.15,
+  "l2": [
+   "2026-12-28 10:00",
+   525.7
+  ],
+  "short": 528.24,
+  "to_short_pct": -0.17,
+  "signal_date": "2026-12-28 10:30",
+  "bars_ago": 2,
+  "top_above_pct": 1.55,
+  "chart": "charts/15m_HINDZINC_2026-12-24.png",
+  "found": "2026-12-28 11:23"
+ },
+ {
+  "symbol": "HINDPETRO",
+  "tf": "15m",
+  "status": "SHORT",
+  "reason": "bounced from the target area to fib 2 0.618",
+  "top": [
+   "2026-12-24 09:15",
+   394.6
+  ],
+  "r1": [
+   "2026-12-24 12:30",
+   391.5
+  ],
+  "target": 386.48,
+  "fib1_50": 390.54,
+  "last_close": 390.25,
+  "l2": [
+   "2026-12-28 10:00",
+   388.25
+  ],
+  "short": 389.75,
+  "to_short_pct": -0.13,
+  "signal_date": "2026-12-28 10:30",
+  "bars_ago": 2,
+  "top_above_pct": 1.24,
+  "chart": "charts/15m_HINDPETRO_2026-12-24.png",
+  "found": "2026-12-28 11:23"
+ },
+ {
+  "symbol": "HINDCOPPER",
+  "tf": "15m",
+  "status": "SHORT",
+  "reason": "bounced from the target area to fib 2 0.618",
+  "top": [
+   "2026-12-24 09:45",
+   382.95
+  ],
+  "r1": [
+   "2026-12-24 12:30",
+   378.25
+  ],
+  "target": 370.65,
+  "fib1_50": 376.8,
+  "last_close": 373.9,
+  "l2": [
+   "2026-12-28 10:00",
+   371.05
+  ],
+  "short": 373.86,
+  "to_short_pct": -0.01,
+  "signal_date": "2026-12-28 10:30",
+  "bars_ago": 2,
+  "top_above_pct": 2.43,
+  "chart": "charts/15m_HINDCOPPER_2026-12-24.png",
+  "found": "2026-12-28 11:23"
+ },
+ {
+  "symbol": "GAIL",
+  "tf": "15m",
+  "status": "SHORT",
+  "reason": "bounced from the target area to fib 2 0.618",
+  "top": [
+   "2026-12-21 09:15",
+   189.97
+  ],
+  "r1": [
+   "2026-12-21 11:30",
+   185.37
+  ],
+  "target": 177.93,
+  "fib1_50": 183.95,
+  "last_close": 180.04,
+  "l2": [
+   "2026-12-28 09:15",
+   177.12
+  ],
+  "short": 180.15,
+  "to_short_pct": 0.06,
+  "signal_date": "2026-12-28 10:15",
+  "bars_ago": 3,
+  "top_above_pct": 5.45,
+  "chart": "charts/15m_GAIL_2026-12-21.png",
+  "found": "2026-12-28 11:23"
+ },
+ {
+  "symbol": "BIOCON",
+  "tf": "15m",
+  "status": "SHORT",
+  "reason": "bounced from the target area to fib 2 0.618",
+  "top": [
+   "2026-12-22 09:45",
+   437.1
+  ],
+  "r1": [
+   "2026-12-22 12:45",
+   428.6
+  ],
+  "target": 414.85,
+  "fib1_50": 425.97,
+  "last_close": 421.25,
+  "l2": [
+   "2026-12-28 09:15",
+   416.4
+  ],
+  "short": 421.29,
+  "to_short_pct": 0.01,
+  "signal_date": "2026-12-28 11:00",
+  "bars_ago": 0,
+  "top_above_pct": 3.75,
+  "chart": "charts/15m_BIOCON_2026-12-22.png",
+  "found": "2026-12-28 11:23"
+ },
+ {
+  "symbol": "GROWW",
+  "tf": "15m",
+  "status": "SHORT",
+  "reason": "bounced from the target area to fib 2 0.618",
+  "top": [
+   "2026-12-24 09:15",
+   243.46
+  ],
+  "r1": [
+   "2026-12-24 12:45",
+   239.86
+  ],
+  "target": 234.04,
+  "fib1_50": 238.75,
+  "last_close": 239.15,
+  "l2": [
+   "2026-12-28 09:45",
+   234.65
+  ],
+  "short": 236.73,
+  "to_short_pct": -1.01,
+  "signal_date": "2026-12-28 10:15",
+  "bars_ago": 3,
+  "top_above_pct": 2.84,
+  "chart": "charts/15m_GROWW_2026-12-24.png",
+  "found": "2026-12-28 11:23"
+ },
+ {
+  "symbol": "BPCL",
+  "tf": "15m",
+  "status": "SHORT",
+  "reason": "bounced from the target area to fib 2 0.618",
+  "top": [
+   "2026-12-21 09:45",
+   300.0
+  ],
+  "r1": [
+   "2026-12-21 13:00",
+   295.8
+  ],
+  "target": 289.01,
+  "fib1_50": 294.5,
+  "last_close": 292.35,
+  "l2": [
+   "2026-12-28 09:15",
+   290.35
+  ],
+  "short": 292.63,
+  "to_short_pct": 0.09,
+  "signal_date": "2026-12-28 10:15",
+  "bars_ago": 3,
+  "top_above_pct": 2.52,
+  "chart": "charts/15m_BPCL_2026-12-21.png",
+  "found": "2026-12-28 11:23"
+ },
+ {
+  "symbol": "BAJAJHFL",
+  "tf": "15m",
+  "status": "SHORT",
+  "reason": "bounced from the target area to fib 2 0.618",
+  "top": [
+   "2026-12-24 10:00",
+   78.37
+  ],
+  "r1": [
+   "2026-12-24 13:15",
+   77.95
+  ],
+  "target": 77.27,
+  "fib1_50": 77.82,
+  "last_close": 78.02,
+  "l2": [
+   "2026-12-28 09:15",
+   77.3
+  ],
+  "short": 77.55,
+  "to_short_pct": -0.6,
+  "signal_date": "2026-12-28 10:15",
+  "bars_ago": 3,
+  "top_above_pct": 1.05,
+  "chart": "charts/15m_BAJAJHFL_2026-12-24.png",
+  "found": "2026-12-28 11:23"
+ },
+ {
   "symbol": "VEDPOWER",
   "tf": "15m",
   "status": "SHORT",
