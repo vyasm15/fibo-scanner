@@ -1,6 +1,6 @@
 {
  "tf": "1H",
- "updated": "2026-12-28 16:24 IST",
+ "updated": "2026-12-28 17:24 IST",
  "scanned": 499,
  "signals": [
   {
@@ -7462,6 +7462,24 @@
    "to_target_pct": -17.78
   },
   {
+   "symbol": "NUVOCO",
+   "tf": "1H",
+   "status": "FALLING",
+   "reason": "heading to the target",
+   "top": [
+    "2026-07-16 09:15",
+    383.25
+   ],
+   "r1": [
+    "2026-07-17 09:15",
+    342.3
+   ],
+   "target": 276.05,
+   "fib1_50": 329.65,
+   "last_close": 335.95,
+   "to_target_pct": -17.83
+  },
+  {
    "symbol": "INDIAMART",
    "tf": "1H",
    "status": "FALLING",
@@ -7894,6 +7912,24 @@
    "to_target_pct": -23.26
   },
   {
+   "symbol": "CEATLTD",
+   "tf": "1H",
+   "status": "FALLING",
+   "reason": "heading to the target",
+   "top": [
+    "2026-07-10 10:15",
+    3986.0
+   ],
+   "r1": [
+    "2026-07-17 09:15",
+    3471.2
+   ],
+   "target": 2638.36,
+   "fib1_50": 3312.18,
+   "last_close": 3458.5,
+   "to_target_pct": -23.71
+  },
+  {
    "symbol": "SJVN",
    "tf": "1H",
    "status": "FALLING",
@@ -7964,24 +8000,6 @@
    "fib1_50": 1114.18,
    "last_close": 1034.8,
    "to_target_pct": -24.68
-  },
-  {
-   "symbol": "NUVOCO",
-   "tf": "1H",
-   "status": "FALLING",
-   "reason": "heading to the target",
-   "top": [
-    "2026-07-15 11:15",
-    398.0
-   ],
-   "r1": [
-    "2026-07-17 09:15",
-    342.3
-   ],
-   "target": 252.19,
-   "fib1_50": 325.09,
-   "last_close": 335.95,
-   "to_target_pct": -24.93
   },
   {
    "symbol": "REDINGTON",
@@ -8090,6 +8108,24 @@
    "fib1_50": 292.8,
    "last_close": 317.48,
    "to_target_pct": -33.88
+  },
+  {
+   "symbol": "ICICIGI",
+   "tf": "1H",
+   "status": "FALLING",
+   "reason": "heading to the target",
+   "top": [
+    "2026-07-10 14:15",
+    1837.2
+   ],
+   "r1": [
+    "2026-07-16 09:15",
+    1545.5
+   ],
+   "target": 1073.59,
+   "fib1_50": 1455.39,
+   "last_close": 1665.5,
+   "to_target_pct": -35.54
   },
   {
    "symbol": "TATACHEM",
