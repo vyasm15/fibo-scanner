@@ -1,5 +1,89 @@
 [
  {
+  "symbol": "OLAELEC",
+  "tf": "1H",
+  "status": "SHORT",
+  "reason": "bounced from the target area to fib 2 0.618",
+  "top": [
+   "2026-11-12 09:15",
+   36.99
+  ],
+  "r1": [
+   "2026-11-13 09:15",
+   33.54
+  ],
+  "target": 27.96,
+  "fib1_50": 32.47,
+  "last_close": 29.42,
+  "l2": [
+   "2026-12-28 11:15",
+   27.84
+  ],
+  "short": 30.0,
+  "to_short_pct": 1.97,
+  "signal_date": "2026-12-29 09:15",
+  "bars_ago": 1,
+  "top_above_pct": 23.3,
+  "chart": "charts/1H_OLAELEC_2026-11-12.png",
+  "found": "2026-12-29 11:15"
+ },
+ {
+  "symbol": "IKS",
+  "tf": "1H",
+  "status": "SHORT",
+  "reason": "bounced from the target area to fib 2 0.618",
+  "top": [
+   "2026-12-09 13:15",
+   1653.7
+  ],
+  "r1": [
+   "2026-12-11 14:15",
+   1565.0
+  ],
+  "target": 1421.5,
+  "fib1_50": 1537.6,
+  "last_close": 1457.1,
+  "l2": [
+   "2026-12-28 15:15",
+   1422.3
+  ],
+  "short": 1476.91,
+  "to_short_pct": 1.36,
+  "signal_date": "2026-12-29 10:15",
+  "bars_ago": 0,
+  "top_above_pct": 11.97,
+  "chart": "charts/1H_IKS_2026-12-09.png",
+  "found": "2026-12-29 11:15"
+ },
+ {
+  "symbol": "HSCL",
+  "tf": "1H",
+  "status": "SHORT",
+  "reason": "bounced from the target area to fib 2 0.618",
+  "top": [
+   "2026-12-08 11:15",
+   639.4
+  ],
+  "r1": [
+   "2026-12-09 13:15",
+   603.05
+  ],
+  "target": 544.24,
+  "fib1_50": 591.82,
+  "last_close": 555.55,
+  "l2": [
+   "2026-12-28 09:15",
+   544.2
+  ],
+  "short": 566.67,
+  "to_short_pct": 2.0,
+  "signal_date": "2026-12-29 09:15",
+  "bars_ago": 1,
+  "top_above_pct": 12.84,
+  "chart": "charts/1H_HSCL_2026-12-08.png",
+  "found": "2026-12-29 11:15"
+ },
+ {
   "symbol": "IOC",
   "tf": "1H",
   "status": "SHORT",
