@@ -1,5 +1,33 @@
 [
  {
+  "symbol": "MAZDOCK",
+  "tf": "15m",
+  "status": "SHORT",
+  "reason": "bounced from the target area to fib 2 0.618",
+  "top": [
+   "2026-12-21 10:45",
+   1940.0
+  ],
+  "r1": [
+   "2026-12-21 13:30",
+   1900.0
+  ],
+  "target": 1835.29,
+  "fib1_50": 1887.64,
+  "last_close": 1852.0,
+  "l2": [
+   "2026-12-29 10:15",
+   1827.1
+  ],
+  "short": 1853.74,
+  "to_short_pct": 0.09,
+  "signal_date": "2026-12-29 15:00",
+  "bars_ago": 0,
+  "top_above_pct": 4.65,
+  "chart": "charts/15m_MAZDOCK_2026-12-21.png",
+  "found": "2026-12-29 15:30"
+ },
+ {
   "symbol": "HINDUNILVR",
   "tf": "1H",
   "status": "SHORT",
