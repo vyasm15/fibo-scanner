@@ -1,5 +1,89 @@
 [
  {
+  "symbol": "TATACONSUM",
+  "tf": "1H",
+  "status": "SHORT",
+  "reason": "bounced from the target area to fib 2 0.618",
+  "top": [
+   "2026-11-25 15:15",
+   1185.8
+  ],
+  "r1": [
+   "2026-11-27 14:15",
+   1147.9
+  ],
+  "target": 1086.59,
+  "fib1_50": 1136.19,
+  "last_close": 1088.8,
+  "l2": [
+   "2026-12-29 09:15",
+   1064.5
+  ],
+  "short": 1093.13,
+  "to_short_pct": 0.4,
+  "signal_date": "2026-12-29 11:15",
+  "bars_ago": 0,
+  "top_above_pct": 8.48,
+  "chart": "charts/1H_TATACONSUM_2026-11-25.png",
+  "found": "2026-12-29 12:27"
+ },
+ {
+  "symbol": "TATACONSUM",
+  "tf": "15m",
+  "status": "SHORT",
+  "reason": "bounced from the target area to fib 2 0.618",
+  "top": [
+   "2026-12-18 15:15",
+   1169.6
+  ],
+  "r1": [
+   "2026-12-21 10:30",
+   1146.0
+  ],
+  "target": 1107.82,
+  "fib1_50": 1138.71,
+  "last_close": 1088.8,
+  "l2": [
+   "2026-12-29 09:15",
+   1064.5
+  ],
+  "short": 1089.3,
+  "to_short_pct": 0.05,
+  "signal_date": "2026-12-29 11:45",
+  "bars_ago": 1,
+  "top_above_pct": 7.37,
+  "chart": "charts/15m_TATACONSUM_2026-12-18.png",
+  "found": "2026-12-29 12:26"
+ },
+ {
+  "symbol": "AAVAS",
+  "tf": "15m",
+  "status": "SHORT",
+  "reason": "bounced from the target area to fib 2 0.618",
+  "top": [
+   "2026-12-28 11:00",
+   1127.0
+  ],
+  "r1": [
+   "2026-12-28 12:00",
+   1117.2
+  ],
+  "target": 1101.35,
+  "fib1_50": 1114.17,
+  "last_close": 1106.3,
+  "l2": [
+   "2026-12-29 11:00",
+   1103.0
+  ],
+  "short": 1108.66,
+  "to_short_pct": 0.21,
+  "signal_date": "2026-12-29 11:30",
+  "bars_ago": 2,
+  "top_above_pct": 1.65,
+  "chart": "charts/15m_AAVAS_2026-12-28.png",
+  "found": "2026-12-29 12:26"
+ },
+ {
   "symbol": "OLAELEC",
   "tf": "1H",
   "status": "SHORT",
