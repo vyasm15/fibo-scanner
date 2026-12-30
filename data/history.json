@@ -1,5 +1,33 @@
 [
  {
+  "symbol": "RHIM",
+  "tf": "15m",
+  "status": "SHORT",
+  "reason": "bounced from the target area to fib 2 0.618",
+  "top": [
+   "2026-12-23 13:30",
+   349.95
+  ],
+  "r1": [
+   "2026-12-24 10:15",
+   343.75
+  ],
+  "target": 333.72,
+  "fib1_50": 341.83,
+  "last_close": 337.85,
+  "l2": [
+   "2026-12-30 10:45",
+   335.3
+  ],
+  "short": 338.76,
+  "to_short_pct": 0.27,
+  "signal_date": "2026-12-30 11:45",
+  "bars_ago": 0,
+  "top_above_pct": 3.3,
+  "chart": "charts/15m_RHIM_2026-12-23.png",
+  "found": "2026-12-30 12:07"
+ },
+ {
   "symbol": "SHYAMMETL",
   "tf": "1H",
   "status": "SHORT",
