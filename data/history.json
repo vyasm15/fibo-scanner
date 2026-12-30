@@ -1,5 +1,61 @@
 [
  {
+  "symbol": "FSL",
+  "tf": "15m",
+  "status": "SHORT",
+  "reason": "bounced from the target area to fib 2 0.618",
+  "top": [
+   "2026-12-30 09:30",
+   296.5
+  ],
+  "r1": [
+   "2026-12-30 10:45",
+   291.0
+  ],
+  "target": 282.1,
+  "fib1_50": 289.3,
+  "last_close": 288.5,
+  "l2": [
+   "2026-12-30 14:00",
+   282.5
+  ],
+  "short": 285.8,
+  "to_short_pct": -0.93,
+  "signal_date": "2026-12-30 14:30",
+  "bars_ago": 0,
+  "top_above_pct": 3.74,
+  "chart": "charts/15m_FSL_2026-12-30.png",
+  "found": "2026-12-30 14:46"
+ },
+ {
+  "symbol": "FSL",
+  "tf": "15m",
+  "status": "SHORT",
+  "reason": "bounced from the target area to fib 2 0.618",
+  "top": [
+   "2026-12-23 09:15",
+   310.1
+  ],
+  "r1": [
+   "2026-12-23 12:00",
+   299.85
+  ],
+  "target": 283.27,
+  "fib1_50": 296.68,
+  "last_close": 288.5,
+  "l2": [
+   "2026-12-30 14:00",
+   282.5
+  ],
+  "short": 289.01,
+  "to_short_pct": 0.18,
+  "signal_date": "2026-12-30 14:30",
+  "bars_ago": 0,
+  "top_above_pct": 7.3,
+  "chart": "charts/15m_FSL_2026-12-23.png",
+  "found": "2026-12-30 14:46"
+ },
+ {
   "symbol": "MARICO",
   "tf": "15m",
   "status": "SHORT",
