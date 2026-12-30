@@ -28,9 +28,13 @@ On the phone page, **Watching** shows setups on the way:
 - **Bouncing**: L2 confirmed, waiting for price to reach the short price.
 
 ## Schedule (weekdays)
-- Every 15 minutes from 09:33 to 15:48 IST: 15-minute and hourly candles.
-- After 15:40 IST (and again at 16:40): daily and weekly candles.
-GitHub sometimes starts scheduled runs 5–30 minutes late.
+An all-day runner (`market.yml` + `runner.py`) starts before the market opens and scans about 90 seconds
+after each candle closes:
+- 15-minute candles: 09:31:30, 09:46:30, ... 15:31:30 IST
+- hourly candles: 10:16:30, 11:16:30, ... 15:16:30 and 15:31:30 IST
+- daily and weekly candles: 15:31:30 IST
+If GitHub starts it late, it catches up at once. Backup start times cover a dropped start.
+`scan.yml` is for manual scans (Actions → fibo-scan → Run workflow).
 
 ## One-time setup
 1. **Settings → Secrets and variables → Actions:** add `TELEGRAM_TOKEN` (and `TELEGRAM_CHAT_ID` once known).

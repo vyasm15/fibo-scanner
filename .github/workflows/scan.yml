@@ -1,9 +1,6 @@
 name: fibo-scan
 on:
-  schedule:
-    - cron: '3,18,33,48 4-9 * * 1-5'   # 09:33 to 15:18 IST: 15-min and hourly candles
-    - cron: '3,18 10 * * 1-5'          # 15:33 and 15:48 IST: last candles, then daily + weekly
-    - cron: '10 11 * * 1-5'            # 16:40 IST: daily + weekly again in case a run was late
+  # Manual scans only. Scheduled scans are done by market.yml (the all-day runner).
   workflow_dispatch:
     inputs:
       tf:
