@@ -1,5 +1,173 @@
 [
  {
+  "symbol": "LAURUSLABS",
+  "tf": "1H",
+  "status": "SHORT",
+  "reason": "bounced from the target area to fib 2 0.618",
+  "top": [
+   "2026-12-24 10:15",
+   2931.0
+  ],
+  "r1": [
+   "2026-12-28 10:15",
+   2800.0
+  ],
+  "target": 2588.07,
+  "fib1_50": 2759.53,
+  "last_close": 2672.5,
+  "l2": [
+   "2026-12-30 11:15",
+   2597.7
+  ],
+  "short": 2676.36,
+  "to_short_pct": 0.14,
+  "signal_date": "2026-12-30 13:15",
+  "bars_ago": 0,
+  "top_above_pct": 9.51,
+  "chart": "charts/1H_LAURUSLABS_2026-12-24.png",
+  "found": "2026-12-30 14:17"
+ },
+ {
+  "symbol": "LGEINDIA",
+  "tf": "1H",
+  "status": "SHORT",
+  "reason": "bounced from the target area to fib 2 0.618",
+  "top": [
+   "2026-11-25 13:15",
+   1832.3
+  ],
+  "r1": [
+   "2026-11-26 09:15",
+   1746.8
+  ],
+  "target": 1608.48,
+  "fib1_50": 1720.39,
+  "last_close": 1661.1,
+  "l2": [
+   "2026-12-29 12:15",
+   1612.0
+  ],
+  "short": 1663.99,
+  "to_short_pct": 0.17,
+  "signal_date": "2026-12-30 13:15",
+  "bars_ago": 0,
+  "top_above_pct": 10.11,
+  "chart": "charts/1H_LGEINDIA_2026-11-25.png",
+  "found": "2026-12-30 14:17"
+ },
+ {
+  "symbol": "JINDALSAW",
+  "tf": "15m",
+  "status": "SHORT",
+  "reason": "bounced from the target area to fib 2 0.618",
+  "top": [
+   "2026-12-24 12:30",
+   231.51
+  ],
+  "r1": [
+   "2026-12-28 10:00",
+   226.0
+  ],
+  "target": 217.09,
+  "fib1_50": 224.3,
+  "last_close": 220.34,
+  "l2": [
+   "2026-12-30 13:30",
+   217.58
+  ],
+  "short": 220.87,
+  "to_short_pct": 0.24,
+  "signal_date": "2026-12-30 14:00",
+  "bars_ago": 0,
+  "top_above_pct": 4.82,
+  "chart": "charts/15m_JINDALSAW_2026-12-24.png",
+  "found": "2026-12-30 14:16"
+ },
+ {
+  "symbol": "BANKBARODA",
+  "tf": "15m",
+  "status": "SHORT",
+  "reason": "bounced from the target area to fib 2 0.618",
+  "top": [
+   "2026-12-24 09:30",
+   296.15
+  ],
+  "r1": [
+   "2026-12-24 10:15",
+   292.35
+  ],
+  "target": 286.2,
+  "fib1_50": 291.18,
+  "last_close": 288.15,
+  "l2": [
+   "2026-12-30 13:15",
+   286.5
+  ],
+  "short": 288.78,
+  "to_short_pct": 0.22,
+  "signal_date": "2026-12-30 14:00",
+  "bars_ago": 0,
+  "top_above_pct": 2.55,
+  "chart": "charts/15m_BANKBARODA_2026-12-24.png",
+  "found": "2026-12-30 14:16"
+ },
+ {
+  "symbol": "ALKEM",
+  "tf": "15m",
+  "status": "SHORT",
+  "reason": "bounced from the target area to fib 2 0.618",
+  "top": [
+   "2026-12-29 09:15",
+   5341.5
+  ],
+  "r1": [
+   "2026-12-29 12:15",
+   5301.0
+  ],
+  "target": 5235.48,
+  "fib1_50": 5288.49,
+  "last_close": 5258.0,
+  "l2": [
+   "2026-12-30 13:30",
+   5236.5
+  ],
+  "short": 5261.28,
+  "to_short_pct": 0.06,
+  "signal_date": "2026-12-30 14:00",
+  "bars_ago": 0,
+  "top_above_pct": 1.52,
+  "chart": "charts/15m_ALKEM_2026-12-29.png",
+  "found": "2026-12-30 14:16"
+ },
+ {
+  "symbol": "AADHARHFC",
+  "tf": "15m",
+  "status": "SHORT",
+  "reason": "bounced from the target area to fib 2 0.618",
+  "top": [
+   "2026-12-24 09:15",
+   409.45
+  ],
+  "r1": [
+   "2026-12-24 11:00",
+   402.35
+  ],
+  "target": 390.86,
+  "fib1_50": 400.16,
+  "last_close": 397.25,
+  "l2": [
+   "2026-12-30 13:30",
+   389.45
+  ],
+  "short": 394.17,
+  "to_short_pct": -0.78,
+  "signal_date": "2026-12-30 14:00",
+  "bars_ago": 0,
+  "top_above_pct": 3.88,
+  "chart": "charts/15m_AADHARHFC_2026-12-24.png",
+  "found": "2026-12-30 14:16"
+ },
+ {
   "symbol": "LGEINDIA",
   "tf": "15m",
   "status": "SHORT",
