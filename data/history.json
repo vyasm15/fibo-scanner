@@ -1,5 +1,61 @@
 [
  {
+  "symbol": "KAJARIACER",
+  "tf": "15m",
+  "status": "SHORT",
+  "reason": "bounced from the target area to fib 2 0.618",
+  "top": [
+   "2026-12-21 11:00",
+   1146.0
+  ],
+  "r1": [
+   "2026-12-21 13:30",
+   1123.1
+  ],
+  "target": 1086.05,
+  "fib1_50": 1116.03,
+  "last_close": 1109.1,
+  "l2": [
+   "2026-12-30 13:45",
+   1091.4
+  ],
+  "short": 1104.29,
+  "to_short_pct": -0.43,
+  "signal_date": "2026-12-30 15:00",
+  "bars_ago": 0,
+  "top_above_pct": 3.78,
+  "chart": "charts/15m_KAJARIACER_2026-12-21.png",
+  "found": "2026-12-30 15:16"
+ },
+ {
+  "symbol": "APOLLOTYRE",
+  "tf": "15m",
+  "status": "SHORT",
+  "reason": "bounced from the target area to fib 2 0.618",
+  "top": [
+   "2026-12-24 15:15",
+   444.2
+  ],
+  "r1": [
+   "2026-12-28 10:00",
+   435.05
+  ],
+  "target": 420.25,
+  "fib1_50": 432.22,
+  "last_close": 424.9,
+  "l2": [
+   "2026-12-30 12:45",
+   420.45
+  ],
+  "short": 426.06,
+  "to_short_pct": 0.27,
+  "signal_date": "2026-12-30 15:00",
+  "bars_ago": 0,
+  "top_above_pct": 4.26,
+  "chart": "charts/15m_APOLLOTYRE_2026-12-24.png",
+  "found": "2026-12-30 15:16"
+ },
+ {
   "symbol": "GODREJIND",
   "tf": "15m",
   "status": "SHORT",
