@@ -1,5 +1,61 @@
 [
  {
+  "symbol": "MARICO",
+  "tf": "15m",
+  "status": "SHORT",
+  "reason": "bounced from the target area to fib 2 0.618",
+  "top": [
+   "2026-12-23 15:15",
+   959.9
+  ],
+  "r1": [
+   "2026-12-24 12:30",
+   949.2
+  ],
+  "target": 931.89,
+  "fib1_50": 945.89,
+  "last_close": 941.05,
+  "l2": [
+   "2026-12-30 13:30",
+   933.8
+  ],
+  "short": 939.96,
+  "to_short_pct": -0.12,
+  "signal_date": "2026-12-30 14:15",
+  "bars_ago": 0,
+  "top_above_pct": 2.12,
+  "chart": "charts/15m_MARICO_2026-12-23.png",
+  "found": "2026-12-30 14:31"
+ },
+ {
+  "symbol": "MGL",
+  "tf": "15m",
+  "status": "SHORT",
+  "reason": "bounced from the target area to fib 2 0.618",
+  "top": [
+   "2026-12-29 10:00",
+   1125.8
+  ],
+  "r1": [
+   "2026-12-29 11:45",
+   1110.5
+  ],
+  "target": 1085.75,
+  "fib1_50": 1105.77,
+  "last_close": 1085.5,
+  "l2": [
+   "2026-12-30 13:15",
+   1081.9
+  ],
+  "short": 1092.26,
+  "to_short_pct": 0.62,
+  "signal_date": "2026-12-30 14:15",
+  "bars_ago": 0,
+  "top_above_pct": 3.07,
+  "chart": "charts/15m_MGL_2026-12-29.png",
+  "found": "2026-12-30 14:31"
+ },
+ {
   "symbol": "LAURUSLABS",
   "tf": "1H",
   "status": "SHORT",
