@@ -1,5 +1,33 @@
 [
  {
+  "symbol": "AIAENG",
+  "tf": "15m",
+  "status": "SHORT",
+  "reason": "bounced from the target area to fib 2 0.618",
+  "top": [
+   "2026-12-23 10:15",
+   3175.0
+  ],
+  "r1": [
+   "2026-12-23 12:00",
+   3128.4
+  ],
+  "target": 3053.01,
+  "fib1_50": 3114.01,
+  "last_close": 3071.8,
+  "l2": [
+   "2026-12-30 11:45",
+   3042.0
+  ],
+  "short": 3073.39,
+  "to_short_pct": 0.05,
+  "signal_date": "2026-12-30 12:15",
+  "bars_ago": 0,
+  "top_above_pct": 3.31,
+  "chart": "charts/15m_AIAENG_2026-12-23.png",
+  "found": "2026-12-30 12:43"
+ },
+ {
   "symbol": "RHIM",
   "tf": "15m",
   "status": "SHORT",
