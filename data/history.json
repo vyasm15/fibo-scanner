@@ -1,5 +1,117 @@
 [
  {
+  "symbol": "JINDALSAW",
+  "tf": "1H",
+  "status": "SHORT",
+  "reason": "bounced from the target area to fib 2 0.618",
+  "top": [
+   "2026-11-17 12:15",
+   265.09
+  ],
+  "r1": [
+   "2026-11-19 09:15",
+   245.87
+  ],
+  "target": 214.78,
+  "fib1_50": 239.93,
+  "last_close": 227.05,
+  "l2": [
+   "2026-12-30 14:15",
+   215.67
+  ],
+  "short": 227.33,
+  "to_short_pct": 0.12,
+  "signal_date": "2026-12-31 14:15",
+  "bars_ago": 0,
+  "top_above_pct": 16.61,
+  "chart": "charts/1H_JINDALSAW_2026-11-17.png",
+  "found": "2026-12-31 15:17"
+ },
+ {
+  "symbol": "FACT",
+  "tf": "1H",
+  "status": "SHORT",
+  "reason": "bounced from the target area to fib 2 0.618",
+  "top": [
+   "2026-12-21 14:15",
+   836.0
+  ],
+  "r1": [
+   "2026-12-23 09:15",
+   799.05
+  ],
+  "target": 739.27,
+  "fib1_50": 787.64,
+  "last_close": 758.7,
+  "l2": [
+   "2026-12-31 09:15",
+   737.5
+  ],
+  "short": 760.75,
+  "to_short_pct": 0.27,
+  "signal_date": "2026-12-31 14:15",
+  "bars_ago": 0,
+  "top_above_pct": 9.89,
+  "chart": "charts/1H_FACT_2026-12-21.png",
+  "found": "2026-12-31 15:17"
+ },
+ {
+  "symbol": "COROMANDEL",
+  "tf": "1H",
+  "status": "SHORT",
+  "reason": "bounced from the target area to fib 2 0.618",
+  "top": [
+   "2026-12-24 09:15",
+   2141.3
+  ],
+  "r1": [
+   "2026-12-28 09:15",
+   2061.2
+  ],
+  "target": 1931.61,
+  "fib1_50": 2036.46,
+  "last_close": 1991.8,
+  "l2": [
+   "2026-12-31 11:15",
+   1920.0
+  ],
+  "short": 1972.23,
+  "to_short_pct": -0.98,
+  "signal_date": "2026-12-31 14:15",
+  "bars_ago": 0,
+  "top_above_pct": 8.57,
+  "chart": "charts/1H_COROMANDEL_2026-12-24.png",
+  "found": "2026-12-31 15:17"
+ },
+ {
+  "symbol": "ZENTEC",
+  "tf": "15m",
+  "status": "SHORT",
+  "reason": "bounced from the target area to fib 2 0.618",
+  "top": [
+   "2026-12-09 11:00",
+   2123.7
+  ],
+  "r1": [
+   "2026-12-09 14:15",
+   1981.0
+  ],
+  "target": 1750.14,
+  "fib1_50": 1936.92,
+  "last_close": 1829.7,
+  "l2": [
+   "2026-12-31 09:15",
+   1732.3
+  ],
+  "short": 1824.67,
+  "to_short_pct": -0.27,
+  "signal_date": "2026-12-31 15:00",
+  "bars_ago": 0,
+  "top_above_pct": 16.39,
+  "chart": "charts/15m_ZENTEC_2026-12-09.png",
+  "found": "2026-12-31 15:16"
+ },
+ {
   "symbol": "CEATLTD",
   "tf": "15m",
   "status": "SHORT",
