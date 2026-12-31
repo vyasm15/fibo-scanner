@@ -1,5 +1,33 @@
 [
  {
+  "symbol": "BATAINDIA",
+  "tf": "15m",
+  "status": "SHORT",
+  "reason": "bounced from the target area to fib 2 0.618",
+  "top": [
+   "2026-12-28 09:15",
+   593.15
+  ],
+  "r1": [
+   "2026-12-28 09:45",
+   578.0
+  ],
+  "target": 553.49,
+  "fib1_50": 573.32,
+  "last_close": 563.05,
+  "l2": [
+   "2026-12-31 12:15",
+   551.0
+  ],
+  "short": 560.95,
+  "to_short_pct": -0.37,
+  "signal_date": "2026-12-31 14:15",
+  "bars_ago": 0,
+  "top_above_pct": 5.74,
+  "chart": "charts/15m_BATAINDIA_2026-12-28.png",
+  "found": "2026-12-31 14:31"
+ },
+ {
   "symbol": "TITAGARH",
   "tf": "1H",
   "status": "SHORT",
