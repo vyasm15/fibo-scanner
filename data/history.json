@@ -1,5 +1,33 @@
 [
  {
+  "symbol": "CEATLTD",
+  "tf": "15m",
+  "status": "SHORT",
+  "reason": "bounced from the target area to fib 2 0.618",
+  "top": [
+   "2026-12-24 09:15",
+   3545.0
+  ],
+  "r1": [
+   "2026-12-24 10:15",
+   3483.5
+  ],
+  "target": 3384.01,
+  "fib1_50": 3464.5,
+  "last_close": 3425.0,
+  "l2": [
+   "2026-12-31 12:00",
+   3374.0
+  ],
+  "short": 3414.36,
+  "to_short_pct": -0.31,
+  "signal_date": "2026-12-31 14:45",
+  "bars_ago": 0,
+  "top_above_pct": 3.83,
+  "chart": "charts/15m_CEATLTD_2026-12-24.png",
+  "found": "2026-12-31 15:01"
+ },
+ {
   "symbol": "BATAINDIA",
   "tf": "15m",
   "status": "SHORT",
