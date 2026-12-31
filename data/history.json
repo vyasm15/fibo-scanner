@@ -1,5 +1,341 @@
 [
  {
+  "symbol": "SCHAEFFLER",
+  "tf": "15m",
+  "status": "SHORT",
+  "reason": "bounced from the target area to fib 2 0.618",
+  "top": [
+   "2026-12-24 09:15",
+   3753.4
+  ],
+  "r1": [
+   "2026-12-24 12:00",
+   3682.2
+  ],
+  "target": 3567.01,
+  "fib1_50": 3660.21,
+  "last_close": 3616.8,
+  "l2": [
+   "2026-12-31 09:15",
+   3576.5
+  ],
+  "short": 3618.25,
+  "to_short_pct": 0.04,
+  "signal_date": "2026-12-31 09:45",
+  "bars_ago": 0,
+  "top_above_pct": 3.74,
+  "chart": "charts/15m_SCHAEFFLER_2026-12-24.png",
+  "found": "2026-12-31 10:02"
+ },
+ {
+  "symbol": "MINDACORP",
+  "tf": "15m",
+  "status": "SHORT",
+  "reason": "bounced from the target area to fib 2 0.618",
+  "top": [
+   "2026-12-29 09:15",
+   839.6
+  ],
+  "r1": [
+   "2026-12-29 13:00",
+   816.75
+  ],
+  "target": 779.78,
+  "fib1_50": 809.69,
+  "last_close": 795.8,
+  "l2": [
+   "2026-12-31 09:15",
+   780.05
+  ],
+  "short": 794.1,
+  "to_short_pct": -0.21,
+  "signal_date": "2026-12-31 09:45",
+  "bars_ago": 0,
+  "top_above_pct": 5.73,
+  "chart": "charts/15m_MINDACORP_2026-12-29.png",
+  "found": "2026-12-31 10:02"
+ },
+ {
+  "symbol": "MFSL",
+  "tf": "15m",
+  "status": "SHORT",
+  "reason": "bounced from the target area to fib 2 0.618",
+  "top": [
+   "2026-12-30 10:00",
+   1453.0
+  ],
+  "r1": [
+   "2026-12-30 12:45",
+   1427.3
+  ],
+  "target": 1385.72,
+  "fib1_50": 1419.36,
+  "last_close": 1405.1,
+  "l2": [
+   "2026-12-31 09:15",
+   1386.9
+  ],
+  "short": 1402.5,
+  "to_short_pct": -0.19,
+  "signal_date": "2026-12-31 09:45",
+  "bars_ago": 0,
+  "top_above_pct": 3.6,
+  "chart": "charts/15m_MFSL_2026-12-30.png",
+  "found": "2026-12-31 10:02"
+ },
+ {
+  "symbol": "M&M",
+  "tf": "15m",
+  "status": "SHORT",
+  "reason": "bounced from the target area to fib 2 0.618",
+  "top": [
+   "2026-12-16 09:15",
+   3542.0
+  ],
+  "r1": [
+   "2026-12-16 12:30",
+   3473.0
+  ],
+  "target": 3361.37,
+  "fib1_50": 3451.69,
+  "last_close": 3391.0,
+  "l2": [
+   "2026-12-31 09:15",
+   3350.6
+  ],
+  "short": 3395.77,
+  "to_short_pct": 0.14,
+  "signal_date": "2026-12-31 09:45",
+  "bars_ago": 0,
+  "top_above_pct": 4.31,
+  "chart": "charts/15m_M&M_2026-12-16.png",
+  "found": "2026-12-31 10:02"
+ },
+ {
+  "symbol": "KARURVYSYA",
+  "tf": "15m",
+  "status": "SHORT",
+  "reason": "bounced from the target area to fib 2 0.618",
+  "top": [
+   "2026-12-29 09:15",
+   314.6
+  ],
+  "r1": [
+   "2026-12-29 12:30",
+   308.5
+  ],
+  "target": 298.63,
+  "fib1_50": 306.62,
+  "last_close": 302.0,
+  "l2": [
+   "2026-12-31 09:15",
+   296.8
+  ],
+  "short": 301.0,
+  "to_short_pct": -0.33,
+  "signal_date": "2026-12-31 09:45",
+  "bars_ago": 0,
+  "top_above_pct": 4.52,
+  "chart": "charts/15m_KARURVYSYA_2026-12-29.png",
+  "found": "2026-12-31 10:02"
+ },
+ {
+  "symbol": "HFCL",
+  "tf": "15m",
+  "status": "SHORT",
+  "reason": "bounced from the target area to fib 2 0.618",
+  "top": [
+   "2026-12-28 09:30",
+   178.0
+  ],
+  "r1": [
+   "2026-12-28 13:00",
+   172.41
+  ],
+  "target": 163.37,
+  "fib1_50": 170.68,
+  "last_close": 163.98,
+  "l2": [
+   "2026-12-31 09:15",
+   160.0
+  ],
+  "short": 164.25,
+  "to_short_pct": 0.16,
+  "signal_date": "2026-12-31 09:45",
+  "bars_ago": 0,
+  "top_above_pct": 8.37,
+  "chart": "charts/15m_HFCL_2026-12-28.png",
+  "found": "2026-12-31 10:02"
+ },
+ {
+  "symbol": "CUMMINSIND",
+  "tf": "15m",
+  "status": "SHORT",
+  "reason": "bounced from the target area to fib 2 0.618",
+  "top": [
+   "2026-12-29 09:45",
+   4378.0
+  ],
+  "r1": [
+   "2026-12-29 12:45",
+   4276.0
+  ],
+  "target": 4110.98,
+  "fib1_50": 4244.49,
+  "last_close": 4189.6,
+  "l2": [
+   "2026-12-31 09:15",
+   4119.9
+  ],
+  "short": 4180.81,
+  "to_short_pct": -0.21,
+  "signal_date": "2026-12-31 09:45",
+  "bars_ago": 0,
+  "top_above_pct": 4.72,
+  "chart": "charts/15m_CUMMINSIND_2026-12-29.png",
+  "found": "2026-12-31 10:01"
+ },
+ {
+  "symbol": "CONCOR",
+  "tf": "15m",
+  "status": "SHORT",
+  "reason": "bounced from the target area to fib 2 0.618",
+  "top": [
+   "2026-12-23 09:15",
+   407.45
+  ],
+  "r1": [
+   "2026-12-23 12:00",
+   399.35
+  ],
+  "target": 386.25,
+  "fib1_50": 396.85,
+  "last_close": 389.4,
+  "l2": [
+   "2026-12-30 15:00",
+   384.85
+  ],
+  "short": 390.18,
+  "to_short_pct": 0.2,
+  "signal_date": "2026-12-31 09:45",
+  "bars_ago": 0,
+  "top_above_pct": 4.43,
+  "chart": "charts/15m_CONCOR_2026-12-23.png",
+  "found": "2026-12-31 10:01"
+ },
+ {
+  "symbol": "CHOLAFIN",
+  "tf": "15m",
+  "status": "SHORT",
+  "reason": "bounced from the target area to fib 2 0.618",
+  "top": [
+   "2026-12-24 12:00",
+   1764.9
+  ],
+  "r1": [
+   "2026-12-28 09:15",
+   1734.5
+  ],
+  "target": 1685.32,
+  "fib1_50": 1725.11,
+  "last_close": 1718.4,
+  "l2": [
+   "2026-12-31 09:15",
+   1677.8
+  ],
+  "short": 1698.36,
+  "to_short_pct": -1.17,
+  "signal_date": "2026-12-31 09:45",
+  "bars_ago": 0,
+  "top_above_pct": 3.92,
+  "chart": "charts/15m_CHOLAFIN_2026-12-24.png",
+  "found": "2026-12-31 10:01"
+ },
+ {
+  "symbol": "BLUESTARCO",
+  "tf": "15m",
+  "status": "SHORT",
+  "reason": "bounced from the target area to fib 2 0.618",
+  "top": [
+   "2026-12-29 09:45",
+   1656.1
+  ],
+  "r1": [
+   "2026-12-29 13:00",
+   1622.6
+  ],
+  "target": 1568.4,
+  "fib1_50": 1612.25,
+  "last_close": 1541.4,
+  "l2": [
+   "2026-12-31 09:15",
+   1517.2
+  ],
+  "short": 1549.98,
+  "to_short_pct": 0.56,
+  "signal_date": "2026-12-31 09:45",
+  "bars_ago": 0,
+  "top_above_pct": 6.85,
+  "chart": "charts/15m_BLUESTARCO_2026-12-29.png",
+  "found": "2026-12-31 10:01"
+ },
+ {
+  "symbol": "AMBER",
+  "tf": "15m",
+  "status": "SHORT",
+  "reason": "bounced from the target area to fib 2 0.618",
+  "top": [
+   "2026-12-24 09:15",
+   6513.5
+  ],
+  "r1": [
+   "2026-12-24 10:45",
+   6321.0
+  ],
+  "target": 6009.57,
+  "fib1_50": 6261.54,
+  "last_close": 6019.0,
+  "l2": [
+   "2026-12-31 09:15",
+   5893.0
+  ],
+  "short": 6039.44,
+  "to_short_pct": 0.34,
+  "signal_date": "2026-12-31 09:45",
+  "bars_ago": 0,
+  "top_above_pct": 7.85,
+  "chart": "charts/15m_AMBER_2026-12-24.png",
+  "found": "2026-12-31 10:01"
+ },
+ {
+  "symbol": "ATGL",
+  "tf": "15m",
+  "status": "SHORT",
+  "reason": "bounced from the target area to fib 2 0.618",
+  "top": [
+   "2026-12-24 09:30",
+   525.1
+  ],
+  "r1": [
+   "2026-12-24 12:30",
+   491.5
+  ],
+  "target": 437.14,
+  "fib1_50": 481.12,
+  "last_close": 456.1,
+  "l2": [
+   "2026-12-30 15:00",
+   436.4
+  ],
+  "short": 457.33,
+  "to_short_pct": 0.27,
+  "signal_date": "2026-12-31 09:45",
+  "bars_ago": 0,
+  "top_above_pct": 14.82,
+  "chart": "charts/15m_ATGL_2026-12-24.png",
+  "found": "2026-12-31 10:01"
+ },
+ {
   "symbol": "INDIAMART",
   "tf": "15m",
   "status": "SHORT",
