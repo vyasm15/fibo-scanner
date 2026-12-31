@@ -1,5 +1,117 @@
 [
  {
+  "symbol": "HDFCLIFE",
+  "tf": "1H",
+  "status": "SHORT",
+  "reason": "bounced from the target area to fib 2 0.618",
+  "top": [
+   "2026-12-15 13:15",
+   616.7
+  ],
+  "r1": [
+   "2026-12-17 09:15",
+   598.8
+  ],
+  "target": 569.84,
+  "fib1_50": 593.27,
+  "last_close": 581.4,
+  "l2": [
+   "2026-12-31 10:15",
+   569.25
+  ],
+  "short": 580.45,
+  "to_short_pct": -0.16,
+  "signal_date": "2026-12-31 12:15",
+  "bars_ago": 0,
+  "top_above_pct": 6.25,
+  "chart": "charts/1H_HDFCLIFE_2026-12-15.png",
+  "found": "2026-12-31 13:17"
+ },
+ {
+  "symbol": "ELGIEQUIP",
+  "tf": "1H",
+  "status": "SHORT",
+  "reason": "bounced from the target area to fib 2 0.618",
+  "top": [
+   "2026-12-15 09:15",
+   594.8
+  ],
+  "r1": [
+   "2026-12-17 09:15",
+   559.9
+  ],
+  "target": 503.44,
+  "fib1_50": 549.12,
+  "last_close": 526.9,
+  "l2": [
+   "2026-12-30 14:15",
+   507.9
+  ],
+  "short": 528.41,
+  "to_short_pct": 0.29,
+  "signal_date": "2026-12-31 12:15",
+  "bars_ago": 0,
+  "top_above_pct": 12.56,
+  "chart": "charts/1H_ELGIEQUIP_2026-12-15.png",
+  "found": "2026-12-31 13:17"
+ },
+ {
+  "symbol": "ASIANPAINT",
+  "tf": "1H",
+  "status": "SHORT",
+  "reason": "bounced from the target area to fib 2 0.618",
+  "top": [
+   "2026-11-17 11:15",
+   2665.5
+  ],
+  "r1": [
+   "2026-11-19 09:15",
+   2560.4
+  ],
+  "target": 2390.37,
+  "fib1_50": 2527.93,
+  "last_close": 2464.5,
+  "l2": [
+   "2026-12-31 09:15",
+   2402.0
+  ],
+  "short": 2464.19,
+  "to_short_pct": -0.01,
+  "signal_date": "2026-12-31 12:15",
+  "bars_ago": 0,
+  "top_above_pct": 8.17,
+  "chart": "charts/1H_ASIANPAINT_2026-11-17.png",
+  "found": "2026-12-31 13:17"
+ },
+ {
+  "symbol": "ITC",
+  "tf": "15m",
+  "status": "SHORT",
+  "reason": "bounced from the target area to fib 2 0.618",
+  "top": [
+   "2026-12-18 15:15",
+   305.65
+  ],
+  "r1": [
+   "2026-12-21 11:30",
+   300.65
+  ],
+  "target": 292.56,
+  "fib1_50": 299.11,
+  "last_close": 296.05,
+  "l2": [
+   "2026-12-30 15:00",
+   293.55
+  ],
+  "short": 296.41,
+  "to_short_pct": 0.12,
+  "signal_date": "2026-12-31 13:00",
+  "bars_ago": 0,
+  "top_above_pct": 3.12,
+  "chart": "charts/15m_ITC_2026-12-18.png",
+  "found": "2026-12-31 13:16"
+ },
+ {
   "symbol": "GPIL",
   "tf": "15m",
   "status": "SHORT",

@@ -1,8 +1,35 @@
 {
  "tf": "15m",
- "updated": "2026-12-31 13:02 IST",
+ "updated": "2026-12-31 13:17 IST",
  "scanned": 499,
  "signals": [
+  {
+   "symbol": "ITC",
+   "tf": "15m",
+   "status": "SHORT",
+   "reason": "bounced from the target area to fib 2 0.618",
+   "top": [
+    "2026-12-18 15:15",
+    305.65
+   ],
+   "r1": [
+    "2026-12-21 11:30",
+    300.65
+   ],
+   "target": 292.56,
+   "fib1_50": 299.11,
+   "last_close": 296.05,
+   "l2": [
+    "2026-12-30 15:00",
+    293.55
+   ],
+   "short": 296.41,
+   "to_short_pct": 0.12,
+   "signal_date": "2026-12-31 13:00",
+   "bars_ago": 0,
+   "top_above_pct": 3.12,
+   "chart": "charts/15m_ITC_2026-12-18.png"
+  },
   {
    "symbol": "BHARTIHEXA",
    "tf": "15m",
@@ -18,15 +45,15 @@
    ],
    "target": 1416.48,
    "fib1_50": 1467.79,
-   "last_close": 1447.3,
+   "last_close": 1443.5,
    "l2": [
     "2026-12-31 10:30",
     1423.0
    ],
    "short": 1445.68,
-   "to_short_pct": -0.11,
+   "to_short_pct": 0.15,
    "signal_date": "2026-12-31 12:45",
-   "bars_ago": 0,
+   "bars_ago": 1,
    "top_above_pct": 5.08,
    "chart": "charts/15m_BHARTIHEXA_2026-12-22.png"
   },
@@ -45,153 +72,20 @@
    ],
    "target": 194.03,
    "fib1_50": 205.41,
-   "last_close": 199.29,
+   "last_close": 199.32,
    "l2": [
     "2026-12-30 15:15",
     194.5
    ],
    "short": 199.76,
-   "to_short_pct": 0.24,
+   "to_short_pct": 0.22,
    "signal_date": "2026-12-31 12:45",
-   "bars_ago": 0,
+   "bars_ago": 1,
    "top_above_pct": 8.53,
    "chart": "charts/15m_GPIL_2026-12-22.png"
-  },
-  {
-   "symbol": "BAJAJHLDNG",
-   "tf": "15m",
-   "status": "SHORT",
-   "reason": "bounced from the target area to fib 2 0.618",
-   "top": [
-    "2026-12-29 09:45",
-    11806.0
-   ],
-   "r1": [
-    "2026-12-29 11:30",
-    11601.0
-   ],
-   "target": 11269.35,
-   "fib1_50": 11537.68,
-   "last_close": 11591.0,
-   "l2": [
-    "2026-12-31 11:30",
-    11298.0
-   ],
-   "short": 11417.89,
-   "to_short_pct": -1.49,
-   "signal_date": "2026-12-31 12:00",
-   "bars_ago": 3,
-   "top_above_pct": 3.4,
-   "chart": "charts/15m_BAJAJHLDNG_2026-12-29.png"
-  },
-  {
-   "symbol": "CENTRALBK",
-   "tf": "15m",
-   "status": "SHORT",
-   "reason": "bounced from the target area to fib 2 0.618",
-   "top": [
-    "2026-12-24 09:15",
-    32.22
-   ],
-   "r1": [
-    "2026-12-24 10:45",
-    31.7
-   ],
-   "target": 30.86,
-   "fib1_50": 31.54,
-   "last_close": 31.55,
-   "l2": [
-    "2026-12-31 11:30",
-    31.0
-   ],
-   "short": 31.29,
-   "to_short_pct": -0.83,
-   "signal_date": "2026-12-31 12:00",
-   "bars_ago": 3,
-   "top_above_pct": 2.98,
-   "chart": "charts/15m_CENTRALBK_2026-12-24.png"
-  },
-  {
-   "symbol": "FIVESTAR",
-   "tf": "15m",
-   "status": "SHORT",
-   "reason": "bounced from the target area to fib 2 0.618",
-   "top": [
-    "2026-12-24 09:45",
-    357.1
-   ],
-   "r1": [
-    "2026-12-24 10:45",
-    348.15
-   ],
-   "target": 333.67,
-   "fib1_50": 345.39,
-   "last_close": 339.3,
-   "l2": [
-    "2026-12-31 09:15",
-    334.1
-   ],
-   "short": 339.53,
-   "to_short_pct": 0.07,
-   "signal_date": "2026-12-31 12:00",
-   "bars_ago": 3,
-   "top_above_pct": 5.18,
-   "chart": "charts/15m_FIVESTAR_2026-12-24.png"
-  },
-  {
-   "symbol": "ICICILIFE",
-   "tf": "15m",
-   "status": "SHORT",
-   "reason": "bounced from the target area to fib 2 0.618",
-   "top": [
-    "2026-12-24 09:30",
-    455.6
-   ],
-   "r1": [
-    "2026-12-24 11:30",
-    446.65
-   ],
-   "target": 432.17,
-   "fib1_50": 443.89,
-   "last_close": 436.8,
-   "l2": [
-    "2026-12-31 09:45",
-    430.25
-   ],
-   "short": 436.23,
-   "to_short_pct": -0.13,
-   "signal_date": "2026-12-31 12:00",
-   "bars_ago": 3,
-   "top_above_pct": 4.44,
-   "chart": "charts/15m_ICICILIFE_2026-12-24.png"
   }
  ],
  "watching": [
-  {
-   "symbol": "ITC",
-   "tf": "15m",
-   "status": "BOUNCING",
-   "reason": "bouncing from the target area, waiting for fib 2 0.618",
-   "top": [
-    "2026-12-18 15:15",
-    305.65
-   ],
-   "r1": [
-    "2026-12-21 11:30",
-    300.65
-   ],
-   "target": 292.56,
-   "fib1_50": 299.11,
-   "last_close": 295.4,
-   "l2": [
-    "2026-12-30 15:00",
-    293.55
-   ],
-   "short": 296.41,
-   "to_short_pct": 0.34,
-   "to_target_pct": -0.96,
-   "chart": "charts/15m_ITC_2026-12-18_w.png"
-  },
   {
    "symbol": "CEATLTD",
    "tf": "15m",
@@ -207,14 +101,14 @@
    ],
    "target": 3384.01,
    "fib1_50": 3464.5,
-   "last_close": 3392.1,
+   "last_close": 3403.1,
    "l2": [
     "2026-12-31 12:00",
     3374.0
    ],
    "short": 3414.36,
-   "to_short_pct": 0.66,
-   "to_target_pct": -0.24,
+   "to_short_pct": 0.33,
+   "to_target_pct": -0.56,
    "chart": "charts/15m_CEATLTD_2026-12-24_w.png"
   },
   {
@@ -232,14 +126,14 @@
    ],
    "target": 1552.18,
    "fib1_50": 1668.54,
-   "last_close": 1565.6,
+   "last_close": 1570.3,
    "l2": [
     "2026-12-31 09:15",
     1517.2
    ],
    "short": 1580.38,
-   "to_short_pct": 0.94,
-   "to_target_pct": -0.86,
+   "to_short_pct": 0.64,
+   "to_target_pct": -1.15,
    "chart": "charts/15m_BLUESTARCO_2026-12-15_w.png"
   },
   {
@@ -257,15 +151,40 @@
    ],
    "target": 29123.56,
    "fib1_50": 31361.78,
-   "last_close": 29885.0,
+   "last_close": 29985.0,
    "l2": [
     "2026-12-31 09:15",
     29120.0
    ],
    "short": 30177.28,
-   "to_short_pct": 0.98,
-   "to_target_pct": -2.55,
+   "to_short_pct": 0.64,
+   "to_target_pct": -2.87,
    "chart": "charts/15m_POWERINDIA_2026-12-01_w.png"
+  },
+  {
+   "symbol": "BATAINDIA",
+   "tf": "15m",
+   "status": "BOUNCING",
+   "reason": "bouncing from the target area, waiting for fib 2 0.618",
+   "top": [
+    "2026-12-28 09:15",
+    593.15
+   ],
+   "r1": [
+    "2026-12-28 09:45",
+    578.0
+   ],
+   "target": 553.49,
+   "fib1_50": 573.32,
+   "last_close": 555.95,
+   "l2": [
+    "2026-12-31 12:15",
+    551.0
+   ],
+   "short": 560.95,
+   "to_short_pct": 0.9,
+   "to_target_pct": -0.44,
+   "chart": "charts/15m_BATAINDIA_2026-12-28_w.png"
   },
   {
    "symbol": "ZYDUSLIFE",
@@ -282,14 +201,14 @@
    ],
    "target": 1276.01,
    "fib1_50": 1316.45,
-   "last_close": 1279.9,
+   "last_close": 1281.0,
    "l2": [
     "2026-12-31 11:30",
     1274.4
    ],
    "short": 1293.87,
-   "to_short_pct": 1.09,
-   "to_target_pct": -0.3,
+   "to_short_pct": 1.0,
+   "to_target_pct": -0.39,
    "chart": "charts/15m_ZYDUSLIFE_2026-12-17_w.png"
   },
   {
@@ -307,40 +226,15 @@
    ],
    "target": 172.99,
    "fib1_50": 180.96,
-   "last_close": 174.7,
+   "last_close": 174.96,
    "l2": [
     "2026-12-31 11:30",
     173.29
    ],
    "short": 176.98,
-   "to_short_pct": 1.31,
-   "to_target_pct": -0.98,
+   "to_short_pct": 1.16,
+   "to_target_pct": -1.13,
    "chart": "charts/15m_RITES_2026-12-04_w.png"
-  },
-  {
-   "symbol": "BATAINDIA",
-   "tf": "15m",
-   "status": "BOUNCING",
-   "reason": "bouncing from the target area, waiting for fib 2 0.618",
-   "top": [
-    "2026-12-28 09:15",
-    593.15
-   ],
-   "r1": [
-    "2026-12-28 09:45",
-    578.0
-   ],
-   "target": 553.49,
-   "fib1_50": 573.32,
-   "last_close": 553.55,
-   "l2": [
-    "2026-12-31 12:15",
-    551.0
-   ],
-   "short": 560.95,
-   "to_short_pct": 1.34,
-   "to_target_pct": -0.01,
-   "chart": "charts/15m_BATAINDIA_2026-12-28_w.png"
   },
   {
    "symbol": "BERGEPAINT",
@@ -357,14 +251,14 @@
    ],
    "target": 412.73,
    "fib1_50": 435.97,
-   "last_close": 418.05,
+   "last_close": 418.25,
    "l2": [
     "2026-12-30 15:00",
     412.8
    ],
    "short": 423.75,
-   "to_short_pct": 1.36,
-   "to_target_pct": -1.27,
+   "to_short_pct": 1.32,
+   "to_target_pct": -1.32,
    "chart": "charts/15m_BERGEPAINT_2026-12-16_w.png"
   },
   {
@@ -382,14 +276,14 @@
    ],
    "target": 1192.7,
    "fib1_50": 1245.45,
-   "last_close": 1195.8,
+   "last_close": 1195.5,
    "l2": [
     "2026-12-31 11:45",
     1190.1
    ],
    "short": 1215.61,
-   "to_short_pct": 1.66,
-   "to_target_pct": -0.26,
+   "to_short_pct": 1.68,
+   "to_target_pct": -0.23,
    "chart": "charts/15m_ABREL_2026-12-21_w.png"
   },
   {
@@ -407,14 +301,14 @@
    ],
    "target": 573.22,
    "fib1_50": 608.56,
-   "last_close": 579.4,
+   "last_close": 578.85,
    "l2": [
     "2026-12-31 09:15",
     572.15
    ],
    "short": 589.08,
-   "to_short_pct": 1.67,
-   "to_target_pct": -1.07,
+   "to_short_pct": 1.77,
+   "to_target_pct": -0.97,
    "chart": "charts/15m_TDPOWERSYS_2026-12-18_w.png"
   },
   {
@@ -457,15 +351,40 @@
    ],
    "target": 186.38,
    "fib1_50": 199.92,
-   "last_close": 188.46,
+   "last_close": 188.96,
    "l2": [
     "2026-12-31 11:30",
     187.0
    ],
    "short": 193.24,
-   "to_short_pct": 2.54,
-   "to_target_pct": -1.1,
+   "to_short_pct": 2.27,
+   "to_target_pct": -1.36,
    "chart": "charts/15m_CUB_2026-12-15_w.png"
+  },
+  {
+   "symbol": "MPHASIS",
+   "tf": "15m",
+   "status": "BOUNCING",
+   "reason": "bouncing from the target area, waiting for fib 2 0.618",
+   "top": [
+    "2026-12-09 15:15",
+    2544.2
+   ],
+   "r1": [
+    "2026-12-10 09:15",
+    2425.3
+   ],
+   "target": 2232.94,
+   "fib1_50": 2388.57,
+   "last_close": 2246.1,
+   "l2": [
+    "2026-12-31 12:30",
+    2227.0
+   ],
+   "short": 2301.86,
+   "to_short_pct": 2.48,
+   "to_target_pct": -0.59,
+   "chart": "charts/15m_MPHASIS_2026-12-09_w.png"
   },
   {
    "symbol": "ZENTEC",
@@ -482,14 +401,14 @@
    ],
    "target": 1750.14,
    "fib1_50": 1936.92,
-   "last_close": 1758.4,
+   "last_close": 1765.6,
    "l2": [
     "2026-12-31 09:15",
     1732.3
    ],
    "short": 1824.67,
-   "to_short_pct": 3.77,
-   "to_target_pct": -0.47,
+   "to_short_pct": 3.35,
+   "to_target_pct": -0.88,
    "chart": "charts/15m_ZENTEC_2026-12-09_w.png"
   },
   {
@@ -507,58 +426,15 @@
    ],
    "target": 141.0,
    "fib1_50": 165.72,
-   "last_close": 143.4,
+   "last_close": 143.42,
    "l2": [
     "2026-12-30 15:15",
     141.43
    ],
    "short": 153.0,
-   "to_short_pct": 6.69,
-   "to_target_pct": -1.67,
+   "to_short_pct": 6.68,
+   "to_target_pct": -1.69,
    "chart": "charts/15m_MRPL_2026-10-28_w.png"
-  },
-  {
-   "symbol": "MPHASIS",
-   "tf": "15m",
-   "status": "IN TARGET",
-   "reason": "in the target area, low not confirmed yet",
-   "top": [
-    "2026-12-09 15:15",
-    2544.2
-   ],
-   "r1": [
-    "2026-12-10 09:15",
-    2425.3
-   ],
-   "target": 2232.94,
-   "fib1_50": 2388.57,
-   "last_close": 2239.4,
-   "l2": [
-    "2026-12-31 12:30",
-    2227.0
-   ],
-   "short": 2301.86,
-   "to_short_pct": 2.79,
-   "to_target_pct": -0.29,
-   "chart": "charts/15m_MPHASIS_2026-12-09_w.png"
-  },
-  {
-   "symbol": "TCS",
-   "tf": "15m",
-   "status": "FALLING",
-   "reason": "heading to the target",
-   "top": [
-    "2026-12-31 11:00",
-    2511.9
-   ],
-   "r1": [
-    "2026-12-31 11:15",
-    2502.9
-   ],
-   "target": 2488.34,
-   "fib1_50": 2500.12,
-   "last_close": 2508.2,
-   "to_target_pct": -0.79
   },
   {
    "symbol": "CASTROLIND",
@@ -575,8 +451,8 @@
    ],
    "target": 187.18,
    "fib1_50": 189.83,
-   "last_close": 189.25,
-   "to_target_pct": -1.1
+   "last_close": 189.29,
+   "to_target_pct": -1.12
   },
   {
    "symbol": "CASTROLIND",
@@ -593,8 +469,8 @@
    ],
    "target": 187.03,
    "fib1_50": 188.76,
-   "last_close": 189.25,
-   "to_target_pct": -1.17
+   "last_close": 189.29,
+   "to_target_pct": -1.19
   },
   {
    "symbol": "ABREL",
@@ -611,8 +487,8 @@
    ],
    "target": 1180.23,
    "fib1_50": 1257.07,
-   "last_close": 1195.8,
-   "to_target_pct": -1.3
+   "last_close": 1195.5,
+   "to_target_pct": -1.28
   },
   {
    "symbol": "IOB",
@@ -629,44 +505,8 @@
    ],
    "target": 26.73,
    "fib1_50": 27.4,
-   "last_close": 27.11,
-   "to_target_pct": -1.38
-  },
-  {
-   "symbol": "IREDA",
-   "tf": "15m",
-   "status": "FALLING",
-   "reason": "heading to the target",
-   "top": [
-    "2026-12-29 09:30",
-    119.84
-   ],
-   "r1": [
-    "2026-12-29 11:15",
-    116.82
-   ],
-   "target": 111.93,
-   "fib1_50": 115.89,
-   "last_close": 113.67,
+   "last_close": 27.15,
    "to_target_pct": -1.53
-  },
-  {
-   "symbol": "GICRE",
-   "tf": "15m",
-   "status": "FALLING",
-   "reason": "heading to the target",
-   "top": [
-    "2026-12-18 15:00",
-    333.95
-   ],
-   "r1": [
-    "2026-12-21 10:00",
-    324.25
-   ],
-   "target": 308.56,
-   "fib1_50": 321.25,
-   "last_close": 313.45,
-   "to_target_pct": -1.56
   },
   {
    "symbol": "EIDPARRY",
@@ -683,8 +523,26 @@
    ],
    "target": 594.88,
    "fib1_50": 610.39,
-   "last_close": 604.9,
-   "to_target_pct": -1.66
+   "last_close": 604.5,
+   "to_target_pct": -1.59
+  },
+  {
+   "symbol": "IREDA",
+   "tf": "15m",
+   "status": "FALLING",
+   "reason": "heading to the target",
+   "top": [
+    "2026-12-29 09:30",
+    119.84
+   ],
+   "r1": [
+    "2026-12-29 11:15",
+    116.82
+   ],
+   "target": 111.93,
+   "fib1_50": 115.89,
+   "last_close": 113.98,
+   "to_target_pct": -1.79
   },
   {
    "symbol": "NTPCGREEN",
@@ -701,152 +559,8 @@
    ],
    "target": 75.23,
    "fib1_50": 78.01,
-   "last_close": 76.5,
-   "to_target_pct": -1.66
-  },
-  {
-   "symbol": "ONGC",
-   "tf": "15m",
-   "status": "FALLING",
-   "reason": "heading to the target",
-   "top": [
-    "2026-12-18 15:00",
-    218.65
-   ],
-   "r1": [
-    "2026-12-21 10:30",
-    216.06
-   ],
-   "target": 211.87,
-   "fib1_50": 215.26,
-   "last_close": 215.6,
-   "to_target_pct": -1.73
-  },
-  {
-   "symbol": "BAJAJFINSV",
-   "tf": "15m",
-   "status": "FALLING",
-   "reason": "heading to the target",
-   "top": [
-    "2026-12-18 15:00",
-    1872.3
-   ],
-   "r1": [
-    "2026-12-21 11:30",
-    1836.0
-   ],
-   "target": 1777.27,
-   "fib1_50": 1824.79,
-   "last_close": 1808.7,
-   "to_target_pct": -1.74
-  },
-  {
-   "symbol": "AUROPHARMA",
-   "tf": "15m",
-   "status": "FALLING",
-   "reason": "heading to the target",
-   "top": [
-    "2026-12-29 12:00",
-    1955.0
-   ],
-   "r1": [
-    "2026-12-30 09:15",
-    1927.1
-   ],
-   "target": 1881.96,
-   "fib1_50": 1918.48,
-   "last_close": 1915.5,
-   "to_target_pct": -1.75
-  },
-  {
-   "symbol": "IEX",
-   "tf": "15m",
-   "status": "FALLING",
-   "reason": "heading to the target",
-   "top": [
-    "2026-12-30 09:15",
-    107.26
-   ],
-   "r1": [
-    "2026-12-30 11:45",
-    105.5
-   ],
-   "target": 102.65,
-   "fib1_50": 104.96,
-   "last_close": 104.49,
-   "to_target_pct": -1.76
-  },
-  {
-   "symbol": "AUROPHARMA",
-   "tf": "15m",
-   "status": "FALLING",
-   "reason": "heading to the target",
-   "top": [
-    "2026-12-21 10:00",
-    1978.0
-   ],
-   "r1": [
-    "2026-12-21 13:45",
-    1941.1
-   ],
-   "target": 1881.4,
-   "fib1_50": 1929.7,
-   "last_close": 1915.5,
-   "to_target_pct": -1.78
-  },
-  {
-   "symbol": "SAMMAANCAP",
-   "tf": "15m",
-   "status": "FALLING",
-   "reason": "heading to the target",
-   "top": [
-    "2026-12-18 15:00",
-    130.05
-   ],
-   "r1": [
-    "2026-12-21 10:15",
-    124.5
-   ],
-   "target": 115.52,
-   "fib1_50": 122.79,
-   "last_close": 117.65,
-   "to_target_pct": -1.81
-  },
-  {
-   "symbol": "WOCKPHARMA",
-   "tf": "15m",
-   "status": "FALLING",
-   "reason": "heading to the target",
-   "top": [
-    "2026-12-18 15:00",
-    2379.0
-   ],
-   "r1": [
-    "2026-12-21 12:00",
-    2296.7
-   ],
-   "target": 2163.55,
-   "fib1_50": 2271.28,
-   "last_close": 2203.8,
+   "last_close": 76.63,
    "to_target_pct": -1.83
-  },
-  {
-   "symbol": "MRF",
-   "tf": "15m",
-   "status": "FALLING",
-   "reason": "heading to the target",
-   "top": [
-    "2026-12-31 09:45",
-    134700.0
-   ],
-   "r1": [
-    "2026-12-31 11:30",
-    133580.0
-   ],
-   "target": 131768.06,
-   "fib1_50": 133234.03,
-   "last_close": 134265.0,
-   "to_target_pct": -1.86
   },
   {
    "symbol": "NESTLEIND",
@@ -881,80 +595,8 @@
    ],
    "target": 477.25,
    "fib1_50": 490.07,
-   "last_close": 486.3,
-   "to_target_pct": -1.86
-  },
-  {
-   "symbol": "BAJAJHFL",
-   "tf": "15m",
-   "status": "FALLING",
-   "reason": "heading to the target",
-   "top": [
-    "2026-12-30 09:15",
-    78.95
-   ],
-   "r1": [
-    "2026-12-30 10:45",
-    77.76
-   ],
-   "target": 75.83,
-   "fib1_50": 77.39,
-   "last_close": 77.28,
+   "last_close": 486.35,
    "to_target_pct": -1.87
-  },
-  {
-   "symbol": "SUNPHARMA",
-   "tf": "15m",
-   "status": "FALLING",
-   "reason": "heading to the target",
-   "top": [
-    "2026-12-29 11:45",
-    2177.0
-   ],
-   "r1": [
-    "2026-12-30 09:15",
-    2144.9
-   ],
-   "target": 2092.97,
-   "fib1_50": 2134.98,
-   "last_close": 2133.1,
-   "to_target_pct": -1.88
-  },
-  {
-   "symbol": "IRFC",
-   "tf": "15m",
-   "status": "FALLING",
-   "reason": "heading to the target",
-   "top": [
-    "2026-12-23 09:15",
-    79.16
-   ],
-   "r1": [
-    "2026-12-23 09:30",
-    76.81
-   ],
-   "target": 73.01,
-   "fib1_50": 76.08,
-   "last_close": 74.42,
-   "to_target_pct": -1.9
-  },
-  {
-   "symbol": "KPITTECH",
-   "tf": "15m",
-   "status": "FALLING",
-   "reason": "heading to the target",
-   "top": [
-    "2026-12-30 09:15",
-    553.3
-   ],
-   "r1": [
-    "2026-12-30 11:30",
-    540.0
-   ],
-   "target": 518.48,
-   "fib1_50": 535.89,
-   "last_close": 528.55,
-   "to_target_pct": -1.9
   },
   {
    "symbol": "TATAELXSI",
@@ -971,25 +613,43 @@
    ],
    "target": 3604.67,
    "fib1_50": 3728.89,
-   "last_close": 3675.1,
+   "last_close": 3675.2,
    "to_target_pct": -1.92
   },
   {
-   "symbol": "WIPRO",
+   "symbol": "IEX",
    "tf": "15m",
    "status": "FALLING",
    "reason": "heading to the target",
    "top": [
-    "2026-12-31 09:15",
-    185.2
+    "2026-12-30 09:15",
+    107.26
    ],
    "r1": [
-    "2026-12-31 09:45",
-    183.71
+    "2026-12-30 11:45",
+    105.5
    ],
-   "target": 181.3,
-   "fib1_50": 183.25,
-   "last_close": 184.87,
+   "target": 102.65,
+   "fib1_50": 104.96,
+   "last_close": 104.67,
+   "to_target_pct": -1.93
+  },
+  {
+   "symbol": "THANGAMAYL",
+   "tf": "15m",
+   "status": "FALLING",
+   "reason": "heading to the target",
+   "top": [
+    "2026-12-17 15:00",
+    3599.9
+   ],
+   "r1": [
+    "2026-12-18 11:00",
+    3502.6
+   ],
+   "target": 3345.19,
+   "fib1_50": 3472.54,
+   "last_close": 3411.1,
    "to_target_pct": -1.93
   },
   {
@@ -1029,40 +689,94 @@
    "to_target_pct": -1.95
   },
   {
-   "symbol": "THANGAMAYL",
+   "symbol": "AUROPHARMA",
    "tf": "15m",
    "status": "FALLING",
    "reason": "heading to the target",
    "top": [
-    "2026-12-17 15:00",
-    3599.9
+    "2026-12-29 12:00",
+    1955.0
    ],
    "r1": [
-    "2026-12-18 11:00",
-    3502.6
+    "2026-12-30 09:15",
+    1927.1
    ],
-   "target": 3345.19,
-   "fib1_50": 3472.54,
-   "last_close": 3412.2,
+   "target": 1881.96,
+   "fib1_50": 1918.48,
+   "last_close": 1919.3,
+   "to_target_pct": -1.95
+  },
+  {
+   "symbol": "MRF",
+   "tf": "15m",
+   "status": "FALLING",
+   "reason": "heading to the target",
+   "top": [
+    "2026-12-31 09:45",
+    134700.0
+   ],
+   "r1": [
+    "2026-12-31 11:30",
+    133580.0
+   ],
+   "target": 131768.06,
+   "fib1_50": 133234.03,
+   "last_close": 134400.0,
    "to_target_pct": -1.96
   },
   {
-   "symbol": "LTM",
+   "symbol": "AUROPHARMA",
    "tf": "15m",
    "status": "FALLING",
    "reason": "heading to the target",
    "top": [
-    "2026-12-30 09:15",
-    4145.6
+    "2026-12-21 10:00",
+    1978.0
    ],
    "r1": [
-    "2026-12-30 12:00",
-    4086.0
+    "2026-12-21 13:45",
+    1941.1
    ],
-   "target": 3989.58,
-   "fib1_50": 4067.59,
-   "last_close": 4070.0,
-   "to_target_pct": -1.98
+   "target": 1881.4,
+   "fib1_50": 1929.7,
+   "last_close": 1919.3,
+   "to_target_pct": -1.97
+  },
+  {
+   "symbol": "ONGC",
+   "tf": "15m",
+   "status": "FALLING",
+   "reason": "heading to the target",
+   "top": [
+    "2026-12-18 15:00",
+    218.65
+   ],
+   "r1": [
+    "2026-12-21 10:30",
+    216.06
+   ],
+   "target": 211.87,
+   "fib1_50": 215.26,
+   "last_close": 216.13,
+   "to_target_pct": -1.97
+  },
+  {
+   "symbol": "GICRE",
+   "tf": "15m",
+   "status": "FALLING",
+   "reason": "heading to the target",
+   "top": [
+    "2026-12-18 15:00",
+    333.95
+   ],
+   "r1": [
+    "2026-12-21 10:00",
+    324.25
+   ],
+   "target": 308.56,
+   "fib1_50": 321.25,
+   "last_close": 314.85,
+   "to_target_pct": -2.0
   },
   {
    "symbol": "NESTLEIND",
@@ -1083,6 +797,24 @@
    "to_target_pct": -2.0
   },
   {
+   "symbol": "BAJAJHFL",
+   "tf": "15m",
+   "status": "FALLING",
+   "reason": "heading to the target",
+   "top": [
+    "2026-12-30 09:15",
+    78.95
+   ],
+   "r1": [
+    "2026-12-30 10:45",
+    77.76
+   ],
+   "target": 75.83,
+   "fib1_50": 77.39,
+   "last_close": 77.4,
+   "to_target_pct": -2.02
+  },
+  {
    "symbol": "CASTROLIND",
    "tf": "15m",
    "status": "FALLING",
@@ -1097,8 +829,62 @@
    ],
    "target": 185.43,
    "fib1_50": 191.34,
-   "last_close": 189.25,
-   "to_target_pct": -2.02
+   "last_close": 189.29,
+   "to_target_pct": -2.04
+  },
+  {
+   "symbol": "KPITTECH",
+   "tf": "15m",
+   "status": "FALLING",
+   "reason": "heading to the target",
+   "top": [
+    "2026-12-30 09:15",
+    553.3
+   ],
+   "r1": [
+    "2026-12-30 11:30",
+    540.0
+   ],
+   "target": 518.48,
+   "fib1_50": 535.89,
+   "last_close": 529.4,
+   "to_target_pct": -2.06
+  },
+  {
+   "symbol": "LTM",
+   "tf": "15m",
+   "status": "FALLING",
+   "reason": "heading to the target",
+   "top": [
+    "2026-12-30 09:15",
+    4145.6
+   ],
+   "r1": [
+    "2026-12-30 12:00",
+    4086.0
+   ],
+   "target": 3989.58,
+   "fib1_50": 4067.59,
+   "last_close": 4073.5,
+   "to_target_pct": -2.06
+  },
+  {
+   "symbol": "SAMMAANCAP",
+   "tf": "15m",
+   "status": "FALLING",
+   "reason": "heading to the target",
+   "top": [
+    "2026-12-18 15:00",
+    130.05
+   ],
+   "r1": [
+    "2026-12-21 10:15",
+    124.5
+   ],
+   "target": 115.52,
+   "fib1_50": 122.79,
+   "last_close": 117.95,
+   "to_target_pct": -2.06
   },
   {
    "symbol": "MOTHERSON",
@@ -1115,8 +901,44 @@
    ],
    "target": 159.69,
    "fib1_50": 165.03,
-   "last_close": 163.0,
-   "to_target_pct": -2.03
+   "last_close": 163.06,
+   "to_target_pct": -2.07
+  },
+  {
+   "symbol": "SUNPHARMA",
+   "tf": "15m",
+   "status": "FALLING",
+   "reason": "heading to the target",
+   "top": [
+    "2026-12-29 11:45",
+    2177.0
+   ],
+   "r1": [
+    "2026-12-30 09:15",
+    2144.9
+   ],
+   "target": 2092.97,
+   "fib1_50": 2134.98,
+   "last_close": 2137.8,
+   "to_target_pct": -2.1
+  },
+  {
+   "symbol": "IRFC",
+   "tf": "15m",
+   "status": "FALLING",
+   "reason": "heading to the target",
+   "top": [
+    "2026-12-23 09:15",
+    79.16
+   ],
+   "r1": [
+    "2026-12-23 09:30",
+    76.81
+   ],
+   "target": 73.01,
+   "fib1_50": 76.08,
+   "last_close": 74.59,
+   "to_target_pct": -2.12
   },
   {
    "symbol": "ABBOTINDIA",
@@ -1133,98 +955,8 @@
    ],
    "target": 26796.28,
    "fib1_50": 27143.14,
-   "last_close": 27355.0,
-   "to_target_pct": -2.04
-  },
-  {
-   "symbol": "ENDURANCE",
-   "tf": "15m",
-   "status": "FALLING",
-   "reason": "heading to the target",
-   "top": [
-    "2026-12-30 09:30",
-    3135.4
-   ],
-   "r1": [
-    "2026-12-30 10:45",
-    3071.6
-   ],
-   "target": 2968.38,
-   "fib1_50": 3051.89,
-   "last_close": 3031.0,
-   "to_target_pct": -2.07
-  },
-  {
-   "symbol": "BAJAJHFL",
-   "tf": "15m",
-   "status": "FALLING",
-   "reason": "heading to the target",
-   "top": [
-    "2026-12-18 15:15",
-    79.46
-   ],
-   "r1": [
-    "2026-12-21 10:30",
-    78.01
-   ],
-   "target": 75.66,
-   "fib1_50": 77.56,
-   "last_close": 77.28,
-   "to_target_pct": -2.09
-  },
-  {
-   "symbol": "JSL",
-   "tf": "15m",
-   "status": "FALLING",
-   "reason": "heading to the target",
-   "top": [
-    "2026-12-24 09:30",
-    710.75
-   ],
-   "r1": [
-    "2026-12-24 12:30",
-    698.2
-   ],
-   "target": 677.9,
-   "fib1_50": 694.32,
-   "last_close": 692.35,
-   "to_target_pct": -2.09
-  },
-  {
-   "symbol": "ITI",
-   "tf": "15m",
-   "status": "FALLING",
-   "reason": "heading to the target",
-   "top": [
-    "2026-12-01 09:15",
-    276.8
-   ],
-   "r1": [
-    "2026-12-01 11:30",
-    258.25
-   ],
-   "target": 228.24,
-   "fib1_50": 252.52,
-   "last_close": 233.15,
-   "to_target_pct": -2.11
-  },
-  {
-   "symbol": "SRF",
-   "tf": "15m",
-   "status": "FALLING",
-   "reason": "heading to the target",
-   "top": [
-    "2026-12-30 10:45",
-    2498.0
-   ],
-   "r1": [
-    "2026-12-30 13:00",
-    2460.5
-   ],
-   "target": 2399.83,
-   "fib1_50": 2448.92,
-   "last_close": 2452.3,
-   "to_target_pct": -2.14
+   "last_close": 27395.0,
+   "to_target_pct": -2.19
   },
   {
    "symbol": "TECHNOE",
@@ -1241,26 +973,80 @@
    ],
    "target": 881.6,
    "fib1_50": 908.82,
-   "last_close": 901.35,
-   "to_target_pct": -2.19
+   "last_close": 901.55,
+   "to_target_pct": -2.21
   },
   {
-   "symbol": "TITAN",
+   "symbol": "WOCKPHARMA",
    "tf": "15m",
    "status": "FALLING",
    "reason": "heading to the target",
    "top": [
-    "2026-12-30 09:45",
-    4819.0
+    "2026-12-18 15:00",
+    2379.0
    ],
    "r1": [
-    "2026-12-30 11:30",
-    4729.7
+    "2026-12-21 12:00",
+    2296.7
    ],
-   "target": 4585.23,
-   "fib1_50": 4702.12,
-   "last_close": 4688.6,
-   "to_target_pct": -2.2
+   "target": 2163.55,
+   "fib1_50": 2271.28,
+   "last_close": 2212.7,
+   "to_target_pct": -2.22
+  },
+  {
+   "symbol": "JSL",
+   "tf": "15m",
+   "status": "FALLING",
+   "reason": "heading to the target",
+   "top": [
+    "2026-12-24 09:30",
+    710.75
+   ],
+   "r1": [
+    "2026-12-24 12:30",
+    698.2
+   ],
+   "target": 677.9,
+   "fib1_50": 694.32,
+   "last_close": 693.35,
+   "to_target_pct": -2.23
+  },
+  {
+   "symbol": "BAJAJHFL",
+   "tf": "15m",
+   "status": "FALLING",
+   "reason": "heading to the target",
+   "top": [
+    "2026-12-18 15:15",
+    79.46
+   ],
+   "r1": [
+    "2026-12-21 10:30",
+    78.01
+   ],
+   "target": 75.66,
+   "fib1_50": 77.56,
+   "last_close": 77.4,
+   "to_target_pct": -2.24
+  },
+  {
+   "symbol": "BAJAJFINSV",
+   "tf": "15m",
+   "status": "FALLING",
+   "reason": "heading to the target",
+   "top": [
+    "2026-12-18 15:00",
+    1872.3
+   ],
+   "r1": [
+    "2026-12-21 11:30",
+    1836.0
+   ],
+   "target": 1777.27,
+   "fib1_50": 1824.79,
+   "last_close": 1818.3,
+   "to_target_pct": -2.26
   },
   {
    "symbol": "ZYDUSLIFE",
@@ -1277,116 +1063,8 @@
    ],
    "target": 1251.6,
    "fib1_50": 1285.5,
-   "last_close": 1279.9,
-   "to_target_pct": -2.21
-  },
-  {
-   "symbol": "SUNDARMFIN",
-   "tf": "15m",
-   "status": "FALLING",
-   "reason": "heading to the target",
-   "top": [
-    "2026-12-10 15:15",
-    4347.0
-   ],
-   "r1": [
-    "2026-12-11 09:15",
-    4186.5
-   ],
-   "target": 3926.84,
-   "fib1_50": 4136.92,
-   "last_close": 4017.6,
-   "to_target_pct": -2.26
-  },
-  {
-   "symbol": "FORCEMOT",
-   "tf": "15m",
-   "status": "FALLING",
-   "reason": "heading to the target",
-   "top": [
-    "2026-12-29 13:45",
-    27085.0
-   ],
-   "r1": [
-    "2026-12-30 10:00",
-    26635.0
-   ],
-   "target": 25906.99,
-   "fib1_50": 26495.99,
-   "last_close": 26510.0,
-   "to_target_pct": -2.27
-  },
-  {
-   "symbol": "ADANIENT",
-   "tf": "15m",
-   "status": "FALLING",
-   "reason": "heading to the target",
-   "top": [
-    "2026-12-24 09:30",
-    2322.0
-   ],
-   "r1": [
-    "2026-12-24 11:00",
-    2269.3
-   ],
-   "target": 2184.04,
-   "fib1_50": 2253.02,
-   "last_close": 2235.0,
-   "to_target_pct": -2.28
-  },
-  {
-   "symbol": "CUB",
-   "tf": "15m",
-   "status": "FALLING",
-   "reason": "heading to the target",
-   "top": [
-    "2026-12-23 09:30",
-    201.7
-   ],
-   "r1": [
-    "2026-12-23 10:00",
-    195.0
-   ],
-   "target": 184.16,
-   "fib1_50": 192.93,
-   "last_close": 188.46,
-   "to_target_pct": -2.28
-  },
-  {
-   "symbol": "CESC",
-   "tf": "15m",
-   "status": "FALLING",
-   "reason": "heading to the target",
-   "top": [
-    "2026-11-05 10:15",
-    135.19
-   ],
-   "r1": [
-    "2026-11-05 13:30",
-    129.32
-   ],
-   "target": 119.82,
-   "fib1_50": 127.51,
-   "last_close": 122.65,
+   "last_close": 1281.0,
    "to_target_pct": -2.3
-  },
-  {
-   "symbol": "JINDALSTEL",
-   "tf": "15m",
-   "status": "FALLING",
-   "reason": "heading to the target",
-   "top": [
-    "2026-12-17 09:15",
-    1116.0
-   ],
-   "r1": [
-    "2026-12-17 10:00",
-    1093.5
-   ],
-   "target": 1057.1,
-   "fib1_50": 1086.55,
-   "last_close": 1082.2,
-   "to_target_pct": -2.32
   },
   {
    "symbol": "DEVYANI",
@@ -1403,80 +1081,170 @@
    ],
    "target": 115.75,
    "fib1_50": 122.02,
-   "last_close": 118.65,
-   "to_target_pct": -2.44
+   "last_close": 118.5,
+   "to_target_pct": -2.32
   },
   {
-   "symbol": "COCHINSHIP",
+   "symbol": "GALLANTT",
    "tf": "15m",
    "status": "FALLING",
    "reason": "heading to the target",
    "top": [
-    "2026-11-09 14:45",
-    1293.0
+    "2026-11-16 10:15",
+    572.85
    ],
    "r1": [
-    "2026-11-11 09:15",
-    1187.1
+    "2026-11-16 11:15",
+    547.25
    ],
-   "target": 1015.77,
-   "fib1_50": 1154.39,
-   "last_close": 1041.5,
-   "to_target_pct": -2.47
+   "target": 505.83,
+   "fib1_50": 539.34,
+   "last_close": 517.95,
+   "to_target_pct": -2.34
   },
   {
-   "symbol": "ETERNAL",
+   "symbol": "JINDALSTEL",
    "tf": "15m",
    "status": "FALLING",
    "reason": "heading to the target",
    "top": [
-    "2026-12-30 09:15",
-    415.45
+    "2026-12-17 09:15",
+    1116.0
    ],
    "r1": [
-    "2026-12-30 10:00",
-    410.3
+    "2026-12-17 10:00",
+    1093.5
    ],
-   "target": 401.97,
-   "fib1_50": 408.71,
-   "last_close": 412.2,
+   "target": 1057.1,
+   "fib1_50": 1086.55,
+   "last_close": 1082.7,
+   "to_target_pct": -2.36
+  },
+  {
+   "symbol": "CESC",
+   "tf": "15m",
+   "status": "FALLING",
+   "reason": "heading to the target",
+   "top": [
+    "2026-11-05 10:15",
+    135.19
+   ],
+   "r1": [
+    "2026-11-05 13:30",
+    129.32
+   ],
+   "target": 119.82,
+   "fib1_50": 127.51,
+   "last_close": 122.73,
+   "to_target_pct": -2.37
+  },
+  {
+   "symbol": "ITI",
+   "tf": "15m",
+   "status": "FALLING",
+   "reason": "heading to the target",
+   "top": [
+    "2026-12-01 09:15",
+    276.8
+   ],
+   "r1": [
+    "2026-12-01 11:30",
+    258.25
+   ],
+   "target": 228.24,
+   "fib1_50": 252.52,
+   "last_close": 233.85,
+   "to_target_pct": -2.4
+  },
+  {
+   "symbol": "ADANIENT",
+   "tf": "15m",
+   "status": "FALLING",
+   "reason": "heading to the target",
+   "top": [
+    "2026-12-24 09:30",
+    2322.0
+   ],
+   "r1": [
+    "2026-12-24 11:00",
+    2269.3
+   ],
+   "target": 2184.04,
+   "fib1_50": 2253.02,
+   "last_close": 2238.0,
+   "to_target_pct": -2.41
+  },
+  {
+   "symbol": "SUNDARMFIN",
+   "tf": "15m",
+   "status": "FALLING",
+   "reason": "heading to the target",
+   "top": [
+    "2026-12-10 15:15",
+    4347.0
+   ],
+   "r1": [
+    "2026-12-11 09:15",
+    4186.5
+   ],
+   "target": 3926.84,
+   "fib1_50": 4136.92,
+   "last_close": 4024.2,
+   "to_target_pct": -2.42
+  },
+  {
+   "symbol": "TITAN",
+   "tf": "15m",
+   "status": "FALLING",
+   "reason": "heading to the target",
+   "top": [
+    "2026-12-30 09:45",
+    4819.0
+   ],
+   "r1": [
+    "2026-12-30 11:30",
+    4729.7
+   ],
+   "target": 4585.23,
+   "fib1_50": 4702.12,
+   "last_close": 4701.0,
+   "to_target_pct": -2.46
+  },
+  {
+   "symbol": "CUMMINSIND",
+   "tf": "15m",
+   "status": "FALLING",
+   "reason": "heading to the target",
+   "top": [
+    "2026-12-03 09:30",
+    4430.5
+   ],
+   "r1": [
+    "2026-12-03 12:15",
+    4302.7
+   ],
+   "target": 4095.95,
+   "fib1_50": 4263.22,
+   "last_close": 4200.1,
    "to_target_pct": -2.48
   },
   {
-   "symbol": "TRIDENT",
+   "symbol": "SRF",
    "tf": "15m",
    "status": "FALLING",
    "reason": "heading to the target",
    "top": [
-    "2026-12-28 14:00",
-    25.0
+    "2026-12-30 10:45",
+    2498.0
    ],
    "r1": [
-    "2026-12-29 09:15",
-    24.17
+    "2026-12-30 13:00",
+    2460.5
    ],
-   "target": 22.83,
-   "fib1_50": 23.91,
-   "last_close": 23.41,
-   "to_target_pct": -2.49
-  },
-  {
-   "symbol": "KPITTECH",
-   "tf": "15m",
-   "status": "FALLING",
-   "reason": "heading to the target",
-   "top": [
-    "2026-12-22 09:15",
-    574.85
-   ],
-   "r1": [
-    "2026-12-22 13:00",
-    552.1
-   ],
-   "target": 515.3,
-   "fib1_50": 545.07,
-   "last_close": 528.55,
-   "to_target_pct": -2.51
+   "target": 2399.83,
+   "fib1_50": 2448.92,
+   "last_close": 2461.4,
+   "to_target_pct": -2.5
   },
   {
    "symbol": "DALBHARAT",
@@ -1497,60 +1265,6 @@
    "to_target_pct": -2.52
   },
   {
-   "symbol": "MARICO",
-   "tf": "15m",
-   "status": "FALLING",
-   "reason": "heading to the target",
-   "top": [
-    "2026-12-21 09:15",
-    965.75
-   ],
-   "r1": [
-    "2026-12-21 11:45",
-    947.3
-   ],
-   "target": 917.45,
-   "fib1_50": 941.6,
-   "last_close": 941.2,
-   "to_target_pct": -2.52
-  },
-  {
-   "symbol": "HUDCO",
-   "tf": "15m",
-   "status": "FALLING",
-   "reason": "heading to the target",
-   "top": [
-    "2026-12-09 09:15",
-    156.94
-   ],
-   "r1": [
-    "2026-12-09 11:45",
-    151.83
-   ],
-   "target": 143.56,
-   "fib1_50": 150.25,
-   "last_close": 147.3,
-   "to_target_pct": -2.54
-  },
-  {
-   "symbol": "IEX",
-   "tf": "15m",
-   "status": "FALLING",
-   "reason": "heading to the target",
-   "top": [
-    "2026-12-04 09:15",
-    114.29
-   ],
-   "r1": [
-    "2026-12-04 12:00",
-    109.53
-   ],
-   "target": 101.83,
-   "fib1_50": 108.06,
-   "last_close": 104.49,
-   "to_target_pct": -2.55
-  },
-  {
    "symbol": "ARE&M",
    "tf": "15m",
    "status": "FALLING",
@@ -1565,8 +1279,44 @@
    ],
    "target": 672.76,
    "fib1_50": 687.36,
-   "last_close": 690.45,
-   "to_target_pct": -2.56
+   "last_close": 690.2,
+   "to_target_pct": -2.53
+  },
+  {
+   "symbol": "CUB",
+   "tf": "15m",
+   "status": "FALLING",
+   "reason": "heading to the target",
+   "top": [
+    "2026-12-23 09:30",
+    201.7
+   ],
+   "r1": [
+    "2026-12-23 10:00",
+    195.0
+   ],
+   "target": 184.16,
+   "fib1_50": 192.93,
+   "last_close": 188.96,
+   "to_target_pct": -2.54
+  },
+  {
+   "symbol": "MARICO",
+   "tf": "15m",
+   "status": "FALLING",
+   "reason": "heading to the target",
+   "top": [
+    "2026-12-21 09:15",
+    965.75
+   ],
+   "r1": [
+    "2026-12-21 11:45",
+    947.3
+   ],
+   "target": 917.45,
+   "fib1_50": 941.6,
+   "last_close": 941.35,
+   "to_target_pct": -2.54
   },
   {
    "symbol": "VBL",
@@ -1583,116 +1333,44 @@
    ],
    "target": 403.3,
    "fib1_50": 422.47,
-   "last_close": 414.0,
-   "to_target_pct": -2.58
+   "last_close": 413.95,
+   "to_target_pct": -2.57
   },
   {
-   "symbol": "LTFOODS",
+   "symbol": "TRIDENT",
    "tf": "15m",
    "status": "FALLING",
    "reason": "heading to the target",
    "top": [
-    "2026-11-19 10:00",
-    460.8
+    "2026-12-28 14:00",
+    25.0
    ],
    "r1": [
-    "2026-11-19 12:00",
-    436.3
+    "2026-12-29 09:15",
+    24.17
    ],
-   "target": 396.66,
-   "fib1_50": 428.73,
-   "last_close": 407.25,
-   "to_target_pct": -2.6
-  },
-  {
-   "symbol": "PAYTM",
-   "tf": "15m",
-   "status": "FALLING",
-   "reason": "heading to the target",
-   "top": [
-    "2026-12-31 09:15",
-    1703.2
-   ],
-   "r1": [
-    "2026-12-31 10:30",
-    1678.5
-   ],
-   "target": 1638.54,
-   "fib1_50": 1670.87,
-   "last_close": 1682.2,
-   "to_target_pct": -2.6
-  },
-  {
-   "symbol": "CUMMINSIND",
-   "tf": "15m",
-   "status": "FALLING",
-   "reason": "heading to the target",
-   "top": [
-    "2026-12-03 09:30",
-    4430.5
-   ],
-   "r1": [
-    "2026-12-03 12:15",
-    4302.7
-   ],
-   "target": 4095.95,
-   "fib1_50": 4263.22,
-   "last_close": 4205.9,
+   "target": 22.83,
+   "fib1_50": 23.91,
+   "last_close": 23.44,
    "to_target_pct": -2.61
   },
   {
-   "symbol": "KOTAKBANK",
+   "symbol": "FORCEMOT",
    "tf": "15m",
    "status": "FALLING",
    "reason": "heading to the target",
    "top": [
-    "2026-12-30 10:30",
-    525.15
+    "2026-12-29 13:45",
+    27085.0
    ],
    "r1": [
-    "2026-12-30 13:45",
-    516.35
+    "2026-12-30 10:00",
+    26635.0
    ],
-   "target": 502.11,
-   "fib1_50": 513.63,
-   "last_close": 515.55,
-   "to_target_pct": -2.61
-  },
-  {
-   "symbol": "CIEINDIA",
-   "tf": "15m",
-   "status": "FALLING",
-   "reason": "heading to the target",
-   "top": [
-    "2026-12-03 09:15",
-    416.35
-   ],
-   "r1": [
-    "2026-12-03 09:45",
-    396.6
-   ],
-   "target": 364.65,
-   "fib1_50": 390.5,
-   "last_close": 374.5,
-   "to_target_pct": -2.63
-  },
-  {
-   "symbol": "LICHSGFIN",
-   "tf": "15m",
-   "status": "FALLING",
-   "reason": "heading to the target",
-   "top": [
-    "2026-12-28 09:15",
-    580.45
-   ],
-   "r1": [
-    "2026-12-28 10:00",
-    562.55
-   ],
-   "target": 533.59,
-   "fib1_50": 557.02,
-   "last_close": 548.4,
-   "to_target_pct": -2.7
+   "target": 25906.99,
+   "fib1_50": 26495.99,
+   "last_close": 26605.0,
+   "to_target_pct": -2.62
   },
   {
    "symbol": "FEDERALBNK",
@@ -1709,62 +1387,98 @@
    ],
    "target": 330.66,
    "fib1_50": 336.68,
-   "last_close": 340.05,
-   "to_target_pct": -2.76
+   "last_close": 339.6,
+   "to_target_pct": -2.63
   },
   {
-   "symbol": "ZENSARTECH",
+   "symbol": "KPITTECH",
    "tf": "15m",
    "status": "FALLING",
    "reason": "heading to the target",
    "top": [
-    "2026-12-30 09:15",
-    565.0
+    "2026-12-22 09:15",
+    574.85
    ],
    "r1": [
-    "2026-12-30 11:00",
-    555.6
+    "2026-12-22 13:00",
+    552.1
    ],
-   "target": 540.39,
-   "fib1_50": 552.7,
-   "last_close": 555.75,
-   "to_target_pct": -2.76
+   "target": 515.3,
+   "fib1_50": 545.07,
+   "last_close": 529.4,
+   "to_target_pct": -2.66
   },
   {
-   "symbol": "SUNDARMFIN",
+   "symbol": "IEX",
    "tf": "15m",
    "status": "FALLING",
    "reason": "heading to the target",
    "top": [
-    "2026-12-29 09:30",
-    4135.0
+    "2026-12-04 09:15",
+    114.29
    ],
    "r1": [
-    "2026-12-29 11:15",
-    4047.0
+    "2026-12-04 12:00",
+    109.53
    ],
-   "target": 3904.63,
-   "fib1_50": 4019.82,
-   "last_close": 4017.6,
-   "to_target_pct": -2.81
+   "target": 101.83,
+   "fib1_50": 108.06,
+   "last_close": 104.67,
+   "to_target_pct": -2.71
   },
   {
-   "symbol": "HEROMOTOCO",
+   "symbol": "LTFOODS",
    "tf": "15m",
    "status": "FALLING",
    "reason": "heading to the target",
    "top": [
-    "2026-12-30 09:45",
-    5323.5
+    "2026-11-19 10:00",
+    460.8
    ],
    "r1": [
-    "2026-12-30 13:15",
-    5248.5
+    "2026-11-19 12:00",
+    436.3
    ],
-   "target": 5127.16,
-   "fib1_50": 5225.33,
-   "last_close": 5276.5,
-   "to_target_pct": -2.83
+   "target": 396.66,
+   "fib1_50": 428.73,
+   "last_close": 407.7,
+   "to_target_pct": -2.71
+  },
+  {
+   "symbol": "COCHINSHIP",
+   "tf": "15m",
+   "status": "FALLING",
+   "reason": "heading to the target",
+   "top": [
+    "2026-11-09 14:45",
+    1293.0
+   ],
+   "r1": [
+    "2026-11-11 09:15",
+    1187.1
+   ],
+   "target": 1015.77,
+   "fib1_50": 1154.39,
+   "last_close": 1044.2,
+   "to_target_pct": -2.72
+  },
+  {
+   "symbol": "HUDCO",
+   "tf": "15m",
+   "status": "FALLING",
+   "reason": "heading to the target",
+   "top": [
+    "2026-12-09 09:15",
+    156.94
+   ],
+   "r1": [
+    "2026-12-09 11:45",
+    151.83
+   ],
+   "target": 143.56,
+   "fib1_50": 150.25,
+   "last_close": 147.68,
+   "to_target_pct": -2.79
   },
   {
    "symbol": "NESTLEIND",
@@ -1785,39 +1499,93 @@
    "to_target_pct": -2.83
   },
   {
-   "symbol": "BPCL",
+   "symbol": "RBLBANK",
    "tf": "15m",
    "status": "FALLING",
    "reason": "heading to the target",
    "top": [
-    "2026-11-30 09:15",
-    312.05
+    "2026-12-24 14:30",
+    418.1
    ],
    "r1": [
-    "2026-11-30 10:00",
-    301.55
+    "2026-12-28 10:00",
+    410.1
    ],
-   "target": 284.56,
-   "fib1_50": 298.31,
-   "last_close": 292.9,
+   "target": 397.16,
+   "fib1_50": 407.63,
+   "last_close": 408.75,
+   "to_target_pct": -2.84
+  },
+  {
+   "symbol": "ZENSARTECH",
+   "tf": "15m",
+   "status": "FALLING",
+   "reason": "heading to the target",
+   "top": [
+    "2026-12-30 09:15",
+    565.0
+   ],
+   "r1": [
+    "2026-12-30 11:00",
+    555.6
+   ],
+   "target": 540.39,
+   "fib1_50": 552.7,
+   "last_close": 556.2,
+   "to_target_pct": -2.84
+  },
+  {
+   "symbol": "ETERNAL",
+   "tf": "15m",
+   "status": "FALLING",
+   "reason": "heading to the target",
+   "top": [
+    "2026-12-30 09:15",
+    415.45
+   ],
+   "r1": [
+    "2026-12-30 10:00",
+    410.3
+   ],
+   "target": 401.97,
+   "fib1_50": 408.71,
+   "last_close": 413.75,
    "to_target_pct": -2.85
   },
   {
-   "symbol": "GALLANTT",
+   "symbol": "KOTAKBANK",
    "tf": "15m",
    "status": "FALLING",
    "reason": "heading to the target",
    "top": [
-    "2026-11-16 10:15",
-    572.85
+    "2026-12-30 10:30",
+    525.15
    ],
    "r1": [
-    "2026-11-16 11:15",
-    547.25
+    "2026-12-30 13:45",
+    516.35
    ],
-   "target": 505.83,
-   "fib1_50": 539.34,
-   "last_close": 520.65,
+   "target": 502.11,
+   "fib1_50": 513.63,
+   "last_close": 516.85,
+   "to_target_pct": -2.85
+  },
+  {
+   "symbol": "PAYTM",
+   "tf": "15m",
+   "status": "FALLING",
+   "reason": "heading to the target",
+   "top": [
+    "2026-12-31 09:15",
+    1703.2
+   ],
+   "r1": [
+    "2026-12-31 10:30",
+    1678.5
+   ],
+   "target": 1638.54,
+   "fib1_50": 1670.87,
+   "last_close": 1686.6,
    "to_target_pct": -2.85
   },
   {
@@ -1835,62 +1603,8 @@
    ],
    "target": 139.31,
    "fib1_50": 165.25,
-   "last_close": 143.4,
-   "to_target_pct": -2.86
-  },
-  {
-   "symbol": "ASAHIINDIA",
-   "tf": "15m",
-   "status": "FALLING",
-   "reason": "heading to the target",
-   "top": [
-    "2026-12-29 09:30",
-    1162.2
-   ],
-   "r1": [
-    "2026-12-29 10:30",
-    1140.4
-   ],
-   "target": 1105.13,
-   "fib1_50": 1133.67,
-   "last_close": 1137.8,
+   "last_close": 143.42,
    "to_target_pct": -2.87
-  },
-  {
-   "symbol": "RBLBANK",
-   "tf": "15m",
-   "status": "FALLING",
-   "reason": "heading to the target",
-   "top": [
-    "2026-12-24 14:30",
-    418.1
-   ],
-   "r1": [
-    "2026-12-28 10:00",
-    410.1
-   ],
-   "target": 397.16,
-   "fib1_50": 407.63,
-   "last_close": 408.9,
-   "to_target_pct": -2.87
-  },
-  {
-   "symbol": "PVRINOX",
-   "tf": "15m",
-   "status": "FALLING",
-   "reason": "heading to the target",
-   "top": [
-    "2026-12-30 09:30",
-    1632.2
-   ],
-   "r1": [
-    "2026-12-30 10:30",
-    1602.3
-   ],
-   "target": 1553.93,
-   "fib1_50": 1593.06,
-   "last_close": 1600.2,
-   "to_target_pct": -2.89
   },
   {
    "symbol": "BRITANNIA",
@@ -1907,26 +1621,116 @@
    ],
    "target": 4453.97,
    "fib1_50": 4601.49,
-   "last_close": 4588.6,
-   "to_target_pct": -2.93
+   "last_close": 4586.1,
+   "to_target_pct": -2.88
   },
   {
-   "symbol": "BHEL",
+   "symbol": "LICHSGFIN",
    "tf": "15m",
    "status": "FALLING",
    "reason": "heading to the target",
    "top": [
-    "2026-12-21 09:15",
-    459.9
+    "2026-12-28 09:15",
+    580.45
    ],
    "r1": [
-    "2026-12-21 12:45",
-    447.3
+    "2026-12-28 10:00",
+    562.55
    ],
-   "target": 426.92,
-   "fib1_50": 443.41,
-   "last_close": 440.0,
+   "target": 533.59,
+   "fib1_50": 557.02,
+   "last_close": 549.45,
+   "to_target_pct": -2.89
+  },
+  {
+   "symbol": "ENDURANCE",
+   "tf": "15m",
+   "status": "FALLING",
+   "reason": "heading to the target",
+   "top": [
+    "2026-12-30 09:30",
+    3135.4
+   ],
+   "r1": [
+    "2026-12-30 10:45",
+    3071.6
+   ],
+   "target": 2968.38,
+   "fib1_50": 3051.89,
+   "last_close": 3057.6,
+   "to_target_pct": -2.92
+  },
+  {
+   "symbol": "HEROMOTOCO",
+   "tf": "15m",
+   "status": "FALLING",
+   "reason": "heading to the target",
+   "top": [
+    "2026-12-30 09:45",
+    5323.5
+   ],
+   "r1": [
+    "2026-12-30 13:15",
+    5248.5
+   ],
+   "target": 5127.16,
+   "fib1_50": 5225.33,
+   "last_close": 5282.5,
+   "to_target_pct": -2.94
+  },
+  {
+   "symbol": "SUNDARMFIN",
+   "tf": "15m",
+   "status": "FALLING",
+   "reason": "heading to the target",
+   "top": [
+    "2026-12-29 09:30",
+    4135.0
+   ],
+   "r1": [
+    "2026-12-29 11:15",
+    4047.0
+   ],
+   "target": 3904.63,
+   "fib1_50": 4019.82,
+   "last_close": 4024.2,
    "to_target_pct": -2.97
+  },
+  {
+   "symbol": "BPCL",
+   "tf": "15m",
+   "status": "FALLING",
+   "reason": "heading to the target",
+   "top": [
+    "2026-11-30 09:15",
+    312.05
+   ],
+   "r1": [
+    "2026-11-30 10:00",
+    301.55
+   ],
+   "target": 284.56,
+   "fib1_50": 298.31,
+   "last_close": 293.3,
+   "to_target_pct": -2.98
+  },
+  {
+   "symbol": "CIEINDIA",
+   "tf": "15m",
+   "status": "FALLING",
+   "reason": "heading to the target",
+   "top": [
+    "2026-12-03 09:15",
+    416.35
+   ],
+   "r1": [
+    "2026-12-03 09:45",
+    396.6
+   ],
+   "target": 364.65,
+   "fib1_50": 390.5,
+   "last_close": 375.85,
+   "to_target_pct": -2.98
   },
   {
    "symbol": "TATAELXSI",
@@ -1943,80 +1747,8 @@
    ],
    "target": 3565.32,
    "fib1_50": 3664.01,
-   "last_close": 3675.1,
+   "last_close": 3675.2,
    "to_target_pct": -2.99
-  },
-  {
-   "symbol": "RAINBOW",
-   "tf": "15m",
-   "status": "FALLING",
-   "reason": "heading to the target",
-   "top": [
-    "2026-12-24 10:45",
-    1333.7
-   ],
-   "r1": [
-    "2026-12-24 13:30",
-    1308.3
-   ],
-   "target": 1267.21,
-   "fib1_50": 1300.45,
-   "last_close": 1306.6,
-   "to_target_pct": -3.01
-  },
-  {
-   "symbol": "ELECON",
-   "tf": "15m",
-   "status": "FALLING",
-   "reason": "heading to the target",
-   "top": [
-    "2026-12-24 10:15",
-    423.7
-   ],
-   "r1": [
-    "2026-12-24 13:30",
-    410.0
-   ],
-   "target": 387.84,
-   "fib1_50": 405.77,
-   "last_close": 399.9,
-   "to_target_pct": -3.02
-  },
-  {
-   "symbol": "HDFCBANK",
-   "tf": "15m",
-   "status": "FALLING",
-   "reason": "heading to the target",
-   "top": [
-    "2026-12-29 09:45",
-    862.75
-   ],
-   "r1": [
-    "2026-12-29 13:15",
-    845.2
-   ],
-   "target": 816.81,
-   "fib1_50": 839.78,
-   "last_close": 842.25,
-   "to_target_pct": -3.02
-  },
-  {
-   "symbol": "NUVAMA",
-   "tf": "15m",
-   "status": "FALLING",
-   "reason": "heading to the target",
-   "top": [
-    "2026-12-30 09:15",
-    1812.7
-   ],
-   "r1": [
-    "2026-12-30 12:15",
-    1778.9
-   ],
-   "target": 1724.22,
-   "fib1_50": 1768.46,
-   "last_close": 1778.0,
-   "to_target_pct": -3.02
   },
   {
    "symbol": "DELHIVERY",
@@ -2033,8 +1765,44 @@
    ],
    "target": 448.09,
    "fib1_50": 457.32,
-   "last_close": 462.4,
+   "last_close": 462.25,
+   "to_target_pct": -3.06
+  },
+  {
+   "symbol": "BHEL",
+   "tf": "15m",
+   "status": "FALLING",
+   "reason": "heading to the target",
+   "top": [
+    "2026-12-21 09:15",
+    459.9
+   ],
+   "r1": [
+    "2026-12-21 12:45",
+    447.3
+   ],
+   "target": 426.92,
+   "fib1_50": 443.41,
+   "last_close": 440.55,
    "to_target_pct": -3.09
+  },
+  {
+   "symbol": "ELECON",
+   "tf": "15m",
+   "status": "FALLING",
+   "reason": "heading to the target",
+   "top": [
+    "2026-12-24 10:15",
+    423.7
+   ],
+   "r1": [
+    "2026-12-24 13:30",
+    410.0
+   ],
+   "target": 387.84,
+   "fib1_50": 405.77,
+   "last_close": 400.25,
+   "to_target_pct": -3.1
   },
   {
    "symbol": "EICHERMOT",
@@ -2051,8 +1819,8 @@
    ],
    "target": 8213.29,
    "fib1_50": 8368.4,
-   "last_close": 8475.0,
-   "to_target_pct": -3.09
+   "last_close": 8479.5,
+   "to_target_pct": -3.14
   },
   {
    "symbol": "AARTIIND",
@@ -2069,44 +1837,44 @@
    ],
    "target": 420.55,
    "fib1_50": 443.0,
-   "last_close": 434.15,
-   "to_target_pct": -3.13
+   "last_close": 434.45,
+   "to_target_pct": -3.2
   },
   {
-   "symbol": "LTTS",
+   "symbol": "PVRINOX",
    "tf": "15m",
    "status": "FALLING",
    "reason": "heading to the target",
    "top": [
-    "2026-12-30 09:45",
-    4591.8
+    "2026-12-30 09:30",
+    1632.2
    ],
    "r1": [
-    "2026-12-30 12:30",
-    4442.5
+    "2026-12-30 10:30",
+    1602.3
    ],
-   "target": 4200.96,
-   "fib1_50": 4396.38,
-   "last_close": 4337.0,
-   "to_target_pct": -3.14
+   "target": 1553.93,
+   "fib1_50": 1593.06,
+   "last_close": 1605.3,
+   "to_target_pct": -3.2
   },
   {
-   "symbol": "TITAN",
+   "symbol": "RAINBOW",
    "tf": "15m",
    "status": "FALLING",
    "reason": "heading to the target",
    "top": [
-    "2026-12-09 09:15",
-    4929.9
+    "2026-12-24 10:45",
+    1333.7
    ],
    "r1": [
-    "2026-12-09 11:15",
-    4781.3
+    "2026-12-24 13:30",
+    1308.3
    ],
-   "target": 4540.89,
-   "fib1_50": 4735.4,
-   "last_close": 4688.6,
-   "to_target_pct": -3.15
+   "target": 1267.21,
+   "fib1_50": 1300.45,
+   "last_close": 1309.7,
+   "to_target_pct": -3.24
   },
   {
    "symbol": "ZYDUSWELL",
@@ -2123,43 +1891,43 @@
    ],
    "target": 406.47,
    "fib1_50": 465.96,
-   "last_close": 419.9,
-   "to_target_pct": -3.2
+   "last_close": 420.2,
+   "to_target_pct": -3.27
   },
   {
-   "symbol": "ICICIBANK",
+   "symbol": "JUBLFOOD",
    "tf": "15m",
    "status": "FALLING",
    "reason": "heading to the target",
    "top": [
-    "2026-11-30 15:15",
-    1685.1
+    "2026-10-07 11:45",
+    466.9
    ],
    "r1": [
-    "2026-12-01 09:15",
-    1640.0
+    "2026-10-08 09:30",
+    438.05
    ],
-   "target": 1567.04,
-   "fib1_50": 1626.07,
-   "last_close": 1619.3,
-   "to_target_pct": -3.23
+   "target": 391.38,
+   "fib1_50": 429.14,
+   "last_close": 404.75,
+   "to_target_pct": -3.3
   },
   {
-   "symbol": "APOLLOHOSP",
+   "symbol": "NUVAMA",
    "tf": "15m",
    "status": "FALLING",
    "reason": "heading to the target",
    "top": [
-    "2026-12-18 15:15",
-    9719.5
+    "2026-12-30 09:15",
+    1812.7
    ],
    "r1": [
-    "2026-12-21 09:30",
-    9522.5
+    "2026-12-30 12:15",
+    1778.9
    ],
-   "target": 9203.79,
-   "fib1_50": 9461.65,
-   "last_close": 9518.0,
+   "target": 1724.22,
+   "fib1_50": 1768.46,
+   "last_close": 1783.0,
    "to_target_pct": -3.3
   },
   {
@@ -2181,58 +1949,76 @@
    "to_target_pct": -3.36
   },
   {
-   "symbol": "JUBLFOOD",
-   "tf": "15m",
-   "status": "FALLING",
-   "reason": "heading to the target",
-   "top": [
-    "2026-10-07 11:45",
-    466.9
-   ],
-   "r1": [
-    "2026-10-08 09:30",
-    438.05
-   ],
-   "target": 391.38,
-   "fib1_50": 429.14,
-   "last_close": 405.15,
-   "to_target_pct": -3.4
-  },
-  {
-   "symbol": "PERSISTENT",
-   "tf": "15m",
-   "status": "FALLING",
-   "reason": "heading to the target",
-   "top": [
-    "2026-12-15 15:15",
-    6465.0
-   ],
-   "r1": [
-    "2026-12-16 09:45",
-    6248.0
-   ],
-   "target": 5896.94,
-   "fib1_50": 6180.97,
-   "last_close": 6105.0,
-   "to_target_pct": -3.41
-  },
-  {
-   "symbol": "ADANIPORTS",
+   "symbol": "LTTS",
    "tf": "15m",
    "status": "FALLING",
    "reason": "heading to the target",
    "top": [
     "2026-12-30 09:45",
-    1854.8
+    4591.8
    ],
    "r1": [
-    "2026-12-30 13:30",
-    1825.6
+    "2026-12-30 12:30",
+    4442.5
    ],
-   "target": 1778.36,
-   "fib1_50": 1816.58,
-   "last_close": 1841.4,
+   "target": 4200.96,
+   "fib1_50": 4396.38,
+   "last_close": 4347.7,
+   "to_target_pct": -3.38
+  },
+  {
+   "symbol": "TITAN",
+   "tf": "15m",
+   "status": "FALLING",
+   "reason": "heading to the target",
+   "top": [
+    "2026-12-09 09:15",
+    4929.9
+   ],
+   "r1": [
+    "2026-12-09 11:15",
+    4781.3
+   ],
+   "target": 4540.89,
+   "fib1_50": 4735.4,
+   "last_close": 4701.0,
+   "to_target_pct": -3.41
+  },
+  {
+   "symbol": "ASAHIINDIA",
+   "tf": "15m",
+   "status": "FALLING",
+   "reason": "heading to the target",
+   "top": [
+    "2026-12-29 09:30",
+    1162.2
+   ],
+   "r1": [
+    "2026-12-29 10:30",
+    1140.4
+   ],
+   "target": 1105.13,
+   "fib1_50": 1133.67,
+   "last_close": 1144.3,
    "to_target_pct": -3.42
+  },
+  {
+   "symbol": "HDFCBANK",
+   "tf": "15m",
+   "status": "FALLING",
+   "reason": "heading to the target",
+   "top": [
+    "2026-12-29 09:45",
+    862.75
+   ],
+   "r1": [
+    "2026-12-29 13:15",
+    845.2
+   ],
+   "target": 816.81,
+   "fib1_50": 839.78,
+   "last_close": 845.9,
+   "to_target_pct": -3.44
   },
   {
    "symbol": "MAHABANK",
@@ -2249,8 +2035,44 @@
    ],
    "target": 82.8,
    "fib1_50": 86.57,
-   "last_close": 85.74,
-   "to_target_pct": -3.43
+   "last_close": 85.77,
+   "to_target_pct": -3.46
+  },
+  {
+   "symbol": "PERSISTENT",
+   "tf": "15m",
+   "status": "FALLING",
+   "reason": "heading to the target",
+   "top": [
+    "2026-12-15 15:15",
+    6465.0
+   ],
+   "r1": [
+    "2026-12-16 09:45",
+    6248.0
+   ],
+   "target": 5896.94,
+   "fib1_50": 6180.97,
+   "last_close": 6111.5,
+   "to_target_pct": -3.51
+  },
+  {
+   "symbol": "APOLLOHOSP",
+   "tf": "15m",
+   "status": "FALLING",
+   "reason": "heading to the target",
+   "top": [
+    "2026-12-18 15:15",
+    9719.5
+   ],
+   "r1": [
+    "2026-12-21 09:30",
+    9522.5
+   ],
+   "target": 9203.79,
+   "fib1_50": 9461.65,
+   "last_close": 9540.5,
+   "to_target_pct": -3.53
   },
   {
    "symbol": "KPITTECH",
@@ -2267,116 +2089,44 @@
    ],
    "target": 510.34,
    "fib1_50": 554.64,
-   "last_close": 528.55,
-   "to_target_pct": -3.45
+   "last_close": 529.4,
+   "to_target_pct": -3.6
   },
   {
-   "symbol": "TEJASNET",
-   "tf": "15m",
-   "status": "FALLING",
-   "reason": "heading to the target",
-   "top": [
-    "2026-12-01 14:30",
-    468.8
-   ],
-   "r1": [
-    "2026-12-02 12:00",
-    435.6
-   ],
-   "target": 381.89,
-   "fib1_50": 425.34,
-   "last_close": 395.55,
-   "to_target_pct": -3.45
-  },
-  {
-   "symbol": "ZFCVINDIA",
-   "tf": "15m",
-   "status": "FALLING",
-   "reason": "heading to the target",
-   "top": [
-    "2026-11-13 13:45",
-    2418.8
-   ],
-   "r1": [
-    "2026-11-16 11:15",
-    2207.4
-   ],
-   "target": 1865.4,
-   "fib1_50": 2142.1,
-   "last_close": 1933.7,
-   "to_target_pct": -3.53
-  },
-  {
-   "symbol": "ITC",
-   "tf": "15m",
-   "status": "FALLING",
-   "reason": "heading to the target",
-   "top": [
-    "2026-12-23 14:15",
-    305.55
-   ],
-   "r1": [
-    "2026-12-24 11:45",
-    297.65
-   ],
-   "target": 284.87,
-   "fib1_50": 295.21,
-   "last_close": 295.4,
-   "to_target_pct": -3.56
-  },
-  {
-   "symbol": "URBANCO",
-   "tf": "15m",
-   "status": "FALLING",
-   "reason": "heading to the target",
-   "top": [
-    "2026-12-21 10:00",
-    208.81
-   ],
-   "r1": [
-    "2026-12-21 12:30",
-    202.21
-   ],
-   "target": 191.53,
-   "fib1_50": 200.17,
-   "last_close": 198.62,
-   "to_target_pct": -3.57
-  },
-  {
-   "symbol": "NHPC",
-   "tf": "15m",
-   "status": "FALLING",
-   "reason": "heading to the target",
-   "top": [
-    "2026-12-23 10:00",
-    78.25
-   ],
-   "r1": [
-    "2026-12-23 12:00",
-    76.65
-   ],
-   "target": 74.06,
-   "fib1_50": 76.16,
-   "last_close": 76.82,
-   "to_target_pct": -3.59
-  },
-  {
-   "symbol": "PIDILITIND",
+   "symbol": "ADANIPORTS",
    "tf": "15m",
    "status": "FALLING",
    "reason": "heading to the target",
    "top": [
     "2026-12-30 09:45",
-    1613.9
+    1854.8
    ],
    "r1": [
-    "2026-12-30 13:15",
-    1579.6
+    "2026-12-30 13:30",
+    1825.6
    ],
-   "target": 1524.11,
-   "fib1_50": 1569.0,
-   "last_close": 1580.8,
-   "to_target_pct": -3.59
+   "target": 1778.36,
+   "fib1_50": 1816.58,
+   "last_close": 1845.1,
+   "to_target_pct": -3.62
+  },
+  {
+   "symbol": "PNB",
+   "tf": "15m",
+   "status": "FALLING",
+   "reason": "heading to the target",
+   "top": [
+    "2026-12-31 09:15",
+    143.73
+   ],
+   "r1": [
+    "2026-12-31 11:30",
+    141.21
+   ],
+   "target": 137.13,
+   "fib1_50": 140.43,
+   "last_close": 142.3,
+   "to_target_pct": -3.63
   },
   {
    "symbol": "AWL",
@@ -2393,80 +2143,98 @@
    ],
    "target": 147.73,
    "fib1_50": 152.78,
-   "last_close": 153.28,
-   "to_target_pct": -3.62
+   "last_close": 153.3,
+   "to_target_pct": -3.64
   },
   {
-   "symbol": "AXISBANK",
+   "symbol": "PIDILITIND",
    "tf": "15m",
    "status": "FALLING",
    "reason": "heading to the target",
    "top": [
-    "2026-12-30 10:15",
-    1412.7
+    "2026-12-30 09:45",
+    1613.9
    ],
    "r1": [
     "2026-12-30 13:15",
-    1386.3
+    1579.6
    ],
-   "target": 1343.59,
-   "fib1_50": 1378.15,
-   "last_close": 1394.2,
-   "to_target_pct": -3.63
+   "target": 1524.11,
+   "fib1_50": 1569.0,
+   "last_close": 1582.0,
+   "to_target_pct": -3.66
   },
   {
-   "symbol": "M&M",
+   "symbol": "ZFCVINDIA",
    "tf": "15m",
    "status": "FALLING",
    "reason": "heading to the target",
    "top": [
-    "2026-12-22 09:15",
-    3514.9
+    "2026-11-13 13:45",
+    2418.8
    ],
    "r1": [
-    "2026-12-22 12:30",
-    3430.2
+    "2026-11-16 11:15",
+    2207.4
    ],
-   "target": 3293.17,
-   "fib1_50": 3404.04,
-   "last_close": 3417.2,
-   "to_target_pct": -3.63
+   "target": 1865.4,
+   "fib1_50": 2142.1,
+   "last_close": 1936.4,
+   "to_target_pct": -3.67
   },
   {
-   "symbol": "RECLTD",
+   "symbol": "URBANCO",
    "tf": "15m",
    "status": "FALLING",
    "reason": "heading to the target",
    "top": [
-    "2026-12-23 10:00",
-    289.55
+    "2026-12-21 10:00",
+    208.81
    ],
    "r1": [
-    "2026-12-23 11:45",
-    280.3
+    "2026-12-21 12:30",
+    202.21
    ],
-   "target": 265.34,
-   "fib1_50": 277.44,
-   "last_close": 275.5,
-   "to_target_pct": -3.69
+   "target": 191.53,
+   "fib1_50": 200.17,
+   "last_close": 198.84,
+   "to_target_pct": -3.68
   },
   {
-   "symbol": "GAIL",
+   "symbol": "TEJASNET",
    "tf": "15m",
    "status": "FALLING",
    "reason": "heading to the target",
    "top": [
-    "2026-12-30 10:00",
-    183.75
+    "2026-12-01 14:30",
+    468.8
    ],
    "r1": [
-    "2026-12-30 13:00",
-    179.67
+    "2026-12-02 12:00",
+    435.6
    ],
-   "target": 173.07,
-   "fib1_50": 178.41,
-   "last_close": 179.77,
+   "target": 381.89,
+   "fib1_50": 425.34,
+   "last_close": 396.7,
    "to_target_pct": -3.73
+  },
+  {
+   "symbol": "AEGISVOPAK",
+   "tf": "15m",
+   "status": "FALLING",
+   "reason": "heading to the target",
+   "top": [
+    "2026-12-24 09:15",
+    332.15
+   ],
+   "r1": [
+    "2026-12-24 12:00",
+    320.05
+   ],
+   "target": 300.47,
+   "fib1_50": 316.31,
+   "last_close": 312.2,
+   "to_target_pct": -3.76
   },
   {
    "symbol": "AJANTPHARM",
@@ -2487,24 +2255,6 @@
    "to_target_pct": -3.76
   },
   {
-   "symbol": "IRCON",
-   "tf": "15m",
-   "status": "FALLING",
-   "reason": "heading to the target",
-   "top": [
-    "2026-12-17 13:15",
-    114.97
-   ],
-   "r1": [
-    "2026-12-17 15:15",
-    108.1
-   ],
-   "target": 96.99,
-   "fib1_50": 105.98,
-   "last_close": 100.78,
-   "to_target_pct": -3.76
-  },
-  {
    "symbol": "ANTHEM",
    "tf": "15m",
    "status": "FALLING",
@@ -2519,169 +2269,169 @@
    ],
    "target": 1019.83,
    "fib1_50": 1058.96,
-   "last_close": 1060.0,
+   "last_close": 1059.9,
+   "to_target_pct": -3.78
+  },
+  {
+   "symbol": "ITC",
+   "tf": "15m",
+   "status": "FALLING",
+   "reason": "heading to the target",
+   "top": [
+    "2026-12-23 14:15",
+    305.55
+   ],
+   "r1": [
+    "2026-12-24 11:45",
+    297.65
+   ],
+   "target": 284.87,
+   "fib1_50": 295.21,
+   "last_close": 296.05,
+   "to_target_pct": -3.78
+  },
+  {
+   "symbol": "ICICIBANK",
+   "tf": "15m",
+   "status": "FALLING",
+   "reason": "heading to the target",
+   "top": [
+    "2026-11-30 15:15",
+    1685.1
+   ],
+   "r1": [
+    "2026-12-01 09:15",
+    1640.0
+   ],
+   "target": 1567.04,
+   "fib1_50": 1626.07,
+   "last_close": 1628.8,
    "to_target_pct": -3.79
   },
   {
-   "symbol": "AEGISVOPAK",
+   "symbol": "GAIL",
    "tf": "15m",
    "status": "FALLING",
    "reason": "heading to the target",
    "top": [
-    "2026-12-24 09:15",
-    332.15
+    "2026-12-30 10:00",
+    183.75
    ],
    "r1": [
-    "2026-12-24 12:00",
-    320.05
+    "2026-12-30 13:00",
+    179.67
    ],
-   "target": 300.47,
-   "fib1_50": 316.31,
-   "last_close": 312.35,
-   "to_target_pct": -3.8
+   "target": 173.07,
+   "fib1_50": 178.41,
+   "last_close": 179.94,
+   "to_target_pct": -3.82
   },
   {
-   "symbol": "CANFINHOME",
+   "symbol": "NHPC",
    "tf": "15m",
    "status": "FALLING",
    "reason": "heading to the target",
    "top": [
-    "2026-12-28 15:00",
-    782.0
+    "2026-12-23 10:00",
+    78.25
    ],
    "r1": [
-    "2026-12-29 10:45",
-    750.65
+    "2026-12-23 12:00",
+    76.65
    ],
-   "target": 699.93,
-   "fib1_50": 740.97,
-   "last_close": 727.6,
-   "to_target_pct": -3.8
+   "target": 74.06,
+   "fib1_50": 76.16,
+   "last_close": 77.0,
+   "to_target_pct": -3.82
   },
   {
-   "symbol": "PNB",
+   "symbol": "RECLTD",
    "tf": "15m",
    "status": "FALLING",
    "reason": "heading to the target",
    "top": [
-    "2026-12-31 09:15",
-    143.73
+    "2026-12-23 10:00",
+    289.55
    ],
    "r1": [
-    "2026-12-31 11:30",
-    141.21
+    "2026-12-23 11:45",
+    280.3
    ],
-   "target": 137.13,
-   "fib1_50": 140.43,
-   "last_close": 142.55,
-   "to_target_pct": -3.8
+   "target": 265.34,
+   "fib1_50": 277.44,
+   "last_close": 275.9,
+   "to_target_pct": -3.83
   },
   {
-   "symbol": "MAXHEALTH",
+   "symbol": "EMCURE",
    "tf": "15m",
    "status": "FALLING",
    "reason": "heading to the target",
    "top": [
-    "2026-12-18 15:15",
-    1141.4
+    "2026-12-23 15:00",
+    2301.1
    ],
    "r1": [
-    "2026-12-21 09:30",
-    1110.1
+    "2026-12-24 09:45",
+    2226.6
    ],
-   "target": 1059.46,
-   "fib1_50": 1100.43,
-   "last_close": 1101.8,
+   "target": 2106.07,
+   "fib1_50": 2203.59,
+   "last_close": 2190.2,
    "to_target_pct": -3.84
   },
   {
-   "symbol": "PERSISTENT",
+   "symbol": "IDFCFIRSTB",
    "tf": "15m",
    "status": "FALLING",
    "reason": "heading to the target",
    "top": [
-    "2026-12-09 13:00",
-    6501.5
-   ],
-   "r1": [
-    "2026-12-10 10:15",
-    6260.5
-   ],
-   "target": 5870.61,
-   "fib1_50": 6186.05,
-   "last_close": 6105.0,
-   "to_target_pct": -3.84
-  },
-  {
-   "symbol": "RADICO",
-   "tf": "15m",
-   "status": "FALLING",
-   "reason": "heading to the target",
-   "top": [
-    "2026-12-30 14:45",
-    4356.3
+    "2026-12-30 14:30",
+    81.7
    ],
    "r1": [
     "2026-12-31 10:30",
-    4284.0
+    80.05
    ],
-   "target": 4167.03,
-   "fib1_50": 4261.67,
-   "last_close": 4335.0,
-   "to_target_pct": -3.87
+   "target": 77.38,
+   "fib1_50": 79.54,
+   "last_close": 80.47,
+   "to_target_pct": -3.84
   },
   {
-   "symbol": "TCS",
+   "symbol": "M&M",
    "tf": "15m",
    "status": "FALLING",
    "reason": "heading to the target",
    "top": [
-    "2026-12-15 12:30",
-    2671.8
+    "2026-12-22 09:15",
+    3514.9
    ],
    "r1": [
-    "2026-12-16 09:45",
-    2572.0
+    "2026-12-22 12:30",
+    3430.2
    ],
-   "target": 2410.54,
-   "fib1_50": 2541.17,
-   "last_close": 2508.2,
-   "to_target_pct": -3.89
+   "target": 3293.17,
+   "fib1_50": 3404.04,
+   "last_close": 3425.1,
+   "to_target_pct": -3.85
   },
   {
-   "symbol": "DEEPAKFERT",
+   "symbol": "PFOCUS",
    "tf": "15m",
    "status": "FALLING",
    "reason": "heading to the target",
    "top": [
-    "2026-12-29 10:00",
-    1372.7
+    "2026-12-24 14:00",
+    259.77
    ],
    "r1": [
-    "2026-12-29 12:30",
-    1336.5
+    "2026-12-28 11:30",
+    248.11
    ],
-   "target": 1277.94,
-   "fib1_50": 1325.32,
-   "last_close": 1330.0,
-   "to_target_pct": -3.91
-  },
-  {
-   "symbol": "VMM",
-   "tf": "15m",
-   "status": "FALLING",
-   "reason": "heading to the target",
-   "top": [
-    "2026-12-30 09:30",
-    86.81
-   ],
-   "r1": [
-    "2026-12-30 13:15",
-    84.36
-   ],
-   "target": 80.4,
-   "fib1_50": 83.6,
-   "last_close": 83.68,
+   "target": 229.25,
+   "fib1_50": 244.51,
+   "last_close": 238.6,
    "to_target_pct": -3.92
   },
   {
@@ -2699,8 +2449,116 @@
    ],
    "target": 377.55,
    "fib1_50": 390.05,
-   "last_close": 393.05,
+   "last_close": 393.0,
+   "to_target_pct": -3.93
+  },
+  {
+   "symbol": "TCS",
+   "tf": "15m",
+   "status": "FALLING",
+   "reason": "heading to the target",
+   "top": [
+    "2026-12-15 12:30",
+    2671.8
+   ],
+   "r1": [
+    "2026-12-16 09:45",
+    2572.0
+   ],
+   "target": 2410.54,
+   "fib1_50": 2541.17,
+   "last_close": 2509.2,
+   "to_target_pct": -3.93
+  },
+  {
+   "symbol": "PERSISTENT",
+   "tf": "15m",
+   "status": "FALLING",
+   "reason": "heading to the target",
+   "top": [
+    "2026-12-09 13:00",
+    6501.5
+   ],
+   "r1": [
+    "2026-12-10 10:15",
+    6260.5
+   ],
+   "target": 5870.61,
+   "fib1_50": 6186.05,
+   "last_close": 6111.5,
    "to_target_pct": -3.94
+  },
+  {
+   "symbol": "AXISBANK",
+   "tf": "15m",
+   "status": "FALLING",
+   "reason": "heading to the target",
+   "top": [
+    "2026-12-30 10:15",
+    1412.7
+   ],
+   "r1": [
+    "2026-12-30 13:15",
+    1386.3
+   ],
+   "target": 1343.59,
+   "fib1_50": 1378.15,
+   "last_close": 1399.1,
+   "to_target_pct": -3.97
+  },
+  {
+   "symbol": "IRCON",
+   "tf": "15m",
+   "status": "FALLING",
+   "reason": "heading to the target",
+   "top": [
+    "2026-12-17 13:15",
+    114.97
+   ],
+   "r1": [
+    "2026-12-17 15:15",
+    108.1
+   ],
+   "target": 96.99,
+   "fib1_50": 105.98,
+   "last_close": 101.0,
+   "to_target_pct": -3.97
+  },
+  {
+   "symbol": "MAXHEALTH",
+   "tf": "15m",
+   "status": "FALLING",
+   "reason": "heading to the target",
+   "top": [
+    "2026-12-18 15:15",
+    1141.4
+   ],
+   "r1": [
+    "2026-12-21 09:30",
+    1110.1
+   ],
+   "target": 1059.46,
+   "fib1_50": 1100.43,
+   "last_close": 1103.7,
+   "to_target_pct": -4.01
+  },
+  {
+   "symbol": "RADICO",
+   "tf": "15m",
+   "status": "FALLING",
+   "reason": "heading to the target",
+   "top": [
+    "2026-12-30 14:45",
+    4356.3
+   ],
+   "r1": [
+    "2026-12-31 10:30",
+    4284.0
+   ],
+   "target": 4167.03,
+   "fib1_50": 4261.67,
+   "last_close": 4342.5,
+   "to_target_pct": -4.04
   },
   {
    "symbol": "UNIONBANK",
@@ -2717,242 +2575,26 @@
    ],
    "target": 188.62,
    "fib1_50": 194.4,
-   "last_close": 196.41,
-   "to_target_pct": -3.97
-  },
-  {
-   "symbol": "EMCURE",
-   "tf": "15m",
-   "status": "FALLING",
-   "reason": "heading to the target",
-   "top": [
-    "2026-12-23 15:00",
-    2301.1
-   ],
-   "r1": [
-    "2026-12-24 09:45",
-    2226.6
-   ],
-   "target": 2106.07,
-   "fib1_50": 2203.59,
-   "last_close": 2193.5,
-   "to_target_pct": -3.99
-  },
-  {
-   "symbol": "FORCEMOT",
-   "tf": "15m",
-   "status": "FALLING",
-   "reason": "heading to the target",
-   "top": [
-    "2026-12-23 11:00",
-    27095.0
-   ],
-   "r1": [
-    "2026-12-23 11:15",
-    26465.0
-   ],
-   "target": 25445.79,
-   "fib1_50": 26270.39,
-   "last_close": 26510.0,
-   "to_target_pct": -4.01
-  },
-  {
-   "symbol": "PFOCUS",
-   "tf": "15m",
-   "status": "FALLING",
-   "reason": "heading to the target",
-   "top": [
-    "2026-12-24 14:00",
-    259.77
-   ],
-   "r1": [
-    "2026-12-28 11:30",
-    248.11
-   ],
-   "target": 229.25,
-   "fib1_50": 244.51,
-   "last_close": 238.88,
-   "to_target_pct": -4.03
-  },
-  {
-   "symbol": "HCLTECH",
-   "tf": "15m",
-   "status": "FALLING",
-   "reason": "heading to the target",
-   "top": [
-    "2026-12-30 09:15",
-    1422.1
-   ],
-   "r1": [
-    "2026-12-30 12:15",
-    1398.1
-   ],
-   "target": 1359.27,
-   "fib1_50": 1390.69,
-   "last_close": 1416.8,
+   "last_close": 196.6,
    "to_target_pct": -4.06
   },
   {
-   "symbol": "SUNDARMFIN",
+   "symbol": "VMM",
    "tf": "15m",
    "status": "FALLING",
    "reason": "heading to the target",
    "top": [
-    "2026-12-23 15:00",
-    4154.6
+    "2026-12-30 09:30",
+    86.81
    ],
    "r1": [
-    "2026-12-24 11:45",
-    4039.9
+    "2026-12-30 13:15",
+    84.36
    ],
-   "target": 3854.34,
-   "fib1_50": 4004.47,
-   "last_close": 4017.6,
+   "target": 80.4,
+   "fib1_50": 83.6,
+   "last_close": 83.8,
    "to_target_pct": -4.06
-  },
-  {
-   "symbol": "DMART",
-   "tf": "15m",
-   "status": "FALLING",
-   "reason": "heading to the target",
-   "top": [
-    "2026-12-30 10:00",
-    3512.5
-   ],
-   "r1": [
-    "2026-12-30 12:45",
-    3450.0
-   ],
-   "target": 3348.89,
-   "fib1_50": 3430.69,
-   "last_close": 3492.6,
-   "to_target_pct": -4.11
-  },
-  {
-   "symbol": "SBICARD",
-   "tf": "15m",
-   "status": "FALLING",
-   "reason": "heading to the target",
-   "top": [
-    "2026-12-30 10:00",
-    539.4
-   ],
-   "r1": [
-    "2026-12-30 13:30",
-    523.3
-   ],
-   "target": 497.25,
-   "fib1_50": 518.33,
-   "last_close": 518.55,
-   "to_target_pct": -4.11
-  },
-  {
-   "symbol": "DMART",
-   "tf": "15m",
-   "status": "FALLING",
-   "reason": "heading to the target",
-   "top": [
-    "2026-12-14 09:15",
-    3608.1
-   ],
-   "r1": [
-    "2026-12-14 12:45",
-    3509.0
-   ],
-   "target": 3348.68,
-   "fib1_50": 3478.39,
-   "last_close": 3492.6,
-   "to_target_pct": -4.12
-  },
-  {
-   "symbol": "HBLENGINE",
-   "tf": "15m",
-   "status": "FALLING",
-   "reason": "heading to the target",
-   "top": [
-    "2026-12-30 15:00",
-    751.75
-   ],
-   "r1": [
-    "2026-12-31 10:30",
-    735.35
-   ],
-   "target": 708.82,
-   "fib1_50": 730.28,
-   "last_close": 739.35,
-   "to_target_pct": -4.13
-  },
-  {
-   "symbol": "GRASIM",
-   "tf": "15m",
-   "status": "FALLING",
-   "reason": "heading to the target",
-   "top": [
-    "2026-12-30 09:45",
-    3164.2
-   ],
-   "r1": [
-    "2026-12-30 13:30",
-    3101.0
-   ],
-   "target": 2998.76,
-   "fib1_50": 3081.48,
-   "last_close": 3129.0,
-   "to_target_pct": -4.16
-  },
-  {
-   "symbol": "IDFCFIRSTB",
-   "tf": "15m",
-   "status": "FALLING",
-   "reason": "heading to the target",
-   "top": [
-    "2026-12-30 14:30",
-    81.7
-   ],
-   "r1": [
-    "2026-12-31 10:30",
-    80.05
-   ],
-   "target": 77.38,
-   "fib1_50": 79.54,
-   "last_close": 80.74,
-   "to_target_pct": -4.16
-  },
-  {
-   "symbol": "ITC",
-   "tf": "15m",
-   "status": "FALLING",
-   "reason": "heading to the target",
-   "top": [
-    "2026-12-30 09:15",
-    301.55
-   ],
-   "r1": [
-    "2026-12-30 13:00",
-    294.5
-   ],
-   "target": 283.09,
-   "fib1_50": 292.32,
-   "last_close": 295.4,
-   "to_target_pct": -4.17
-  },
-  {
-   "symbol": "JKTYRE",
-   "tf": "15m",
-   "status": "FALLING",
-   "reason": "heading to the target",
-   "top": [
-    "2026-12-24 09:15",
-    347.45
-   ],
-   "r1": [
-    "2026-12-24 10:00",
-    336.85
-   ],
-   "target": 319.7,
-   "fib1_50": 333.58,
-   "last_close": 333.65,
-   "to_target_pct": -4.18
   },
   {
    "symbol": "WHIRLPOOL",
@@ -2969,62 +2611,98 @@
    ],
    "target": 721.5,
    "fib1_50": 741.73,
-   "last_close": 752.95,
-   "to_target_pct": -4.18
+   "last_close": 752.05,
+   "to_target_pct": -4.06
   },
   {
-   "symbol": "BPCL",
+   "symbol": "CANFINHOME",
    "tf": "15m",
    "status": "FALLING",
    "reason": "heading to the target",
    "top": [
-    "2026-12-30 09:45",
-    298.9
+    "2026-12-28 15:00",
+    782.0
    ],
    "r1": [
-    "2026-12-30 13:30",
-    291.9
+    "2026-12-29 10:45",
+    750.65
    ],
-   "target": 280.58,
-   "fib1_50": 289.74,
-   "last_close": 292.9,
+   "target": 699.93,
+   "fib1_50": 740.97,
+   "last_close": 730.1,
+   "to_target_pct": -4.13
+  },
+  {
+   "symbol": "DMART",
+   "tf": "15m",
+   "status": "FALLING",
+   "reason": "heading to the target",
+   "top": [
+    "2026-12-14 09:15",
+    3608.1
+   ],
+   "r1": [
+    "2026-12-14 12:45",
+    3509.0
+   ],
+   "target": 3348.68,
+   "fib1_50": 3478.39,
+   "last_close": 3496.0,
    "to_target_pct": -4.21
   },
   {
-   "symbol": "HDFCAMC",
+   "symbol": "DMART",
    "tf": "15m",
    "status": "FALLING",
    "reason": "heading to the target",
    "top": [
-    "2026-12-15 09:15",
-    2778.7
+    "2026-12-30 10:00",
+    3512.5
    ],
    "r1": [
-    "2026-12-15 13:00",
-    2695.7
+    "2026-12-30 12:45",
+    3450.0
    ],
-   "target": 2561.42,
-   "fib1_50": 2670.06,
-   "last_close": 2675.3,
-   "to_target_pct": -4.26
+   "target": 3348.89,
+   "fib1_50": 3430.69,
+   "last_close": 3496.0,
+   "to_target_pct": -4.21
   },
   {
-   "symbol": "TECHM",
+   "symbol": "JKTYRE",
    "tf": "15m",
    "status": "FALLING",
    "reason": "heading to the target",
    "top": [
-    "2026-12-30 15:15",
-    918.35
+    "2026-12-24 09:15",
+    347.45
    ],
    "r1": [
-    "2026-12-31 09:45",
-    901.6
+    "2026-12-24 10:00",
+    336.85
    ],
-   "target": 874.5,
-   "fib1_50": 896.43,
-   "last_close": 913.55,
-   "to_target_pct": -4.27
+   "target": 319.7,
+   "fib1_50": 333.58,
+   "last_close": 333.75,
+   "to_target_pct": -4.21
+  },
+  {
+   "symbol": "SUNDARMFIN",
+   "tf": "15m",
+   "status": "FALLING",
+   "reason": "heading to the target",
+   "top": [
+    "2026-12-23 15:00",
+    4154.6
+   ],
+   "r1": [
+    "2026-12-24 11:45",
+    4039.9
+   ],
+   "target": 3854.34,
+   "fib1_50": 4004.47,
+   "last_close": 4024.2,
+   "to_target_pct": -4.22
   },
   {
    "symbol": "GVT&D",
@@ -3041,44 +2719,116 @@
    ],
    "target": 3780.39,
    "fib1_50": 3992.7,
-   "last_close": 3950.0,
-   "to_target_pct": -4.29
+   "last_close": 3951.1,
+   "to_target_pct": -4.32
   },
   {
-   "symbol": "TATACAP",
+   "symbol": "BPCL",
    "tf": "15m",
    "status": "FALLING",
    "reason": "heading to the target",
    "top": [
-    "2026-12-29 14:15",
-    346.6
+    "2026-12-30 09:45",
+    298.9
    ],
    "r1": [
-    "2026-12-30 10:30",
-    338.3
+    "2026-12-30 13:30",
+    291.9
    ],
-   "target": 324.87,
-   "fib1_50": 335.74,
-   "last_close": 339.45,
-   "to_target_pct": -4.29
+   "target": 280.58,
+   "fib1_50": 289.74,
+   "last_close": 293.3,
+   "to_target_pct": -4.34
   },
   {
-   "symbol": "GMRAIRPORT",
+   "symbol": "GRASIM",
    "tf": "15m",
    "status": "FALLING",
    "reason": "heading to the target",
    "top": [
-    "2026-12-11 09:45",
-    99.31
+    "2026-12-30 09:45",
+    3164.2
    ],
    "r1": [
-    "2026-12-11 12:00",
-    94.7
+    "2026-12-30 13:30",
+    3101.0
    ],
-   "target": 87.24,
-   "fib1_50": 93.28,
-   "last_close": 91.16,
-   "to_target_pct": -4.3
+   "target": 2998.76,
+   "fib1_50": 3081.48,
+   "last_close": 3134.8,
+   "to_target_pct": -4.34
+  },
+  {
+   "symbol": "HBLENGINE",
+   "tf": "15m",
+   "status": "FALLING",
+   "reason": "heading to the target",
+   "top": [
+    "2026-12-30 15:00",
+    751.75
+   ],
+   "r1": [
+    "2026-12-31 10:30",
+    735.35
+   ],
+   "target": 708.82,
+   "fib1_50": 730.28,
+   "last_close": 740.95,
+   "to_target_pct": -4.34
+  },
+  {
+   "symbol": "SBICARD",
+   "tf": "15m",
+   "status": "FALLING",
+   "reason": "heading to the target",
+   "top": [
+    "2026-12-30 10:00",
+    539.4
+   ],
+   "r1": [
+    "2026-12-30 13:30",
+    523.3
+   ],
+   "target": 497.25,
+   "fib1_50": 518.33,
+   "last_close": 519.8,
+   "to_target_pct": -4.34
+  },
+  {
+   "symbol": "FORCEMOT",
+   "tf": "15m",
+   "status": "FALLING",
+   "reason": "heading to the target",
+   "top": [
+    "2026-12-23 11:00",
+    27095.0
+   ],
+   "r1": [
+    "2026-12-23 11:15",
+    26465.0
+   ],
+   "target": 25445.79,
+   "fib1_50": 26270.39,
+   "last_close": 26605.0,
+   "to_target_pct": -4.36
+  },
+  {
+   "symbol": "TECHM",
+   "tf": "15m",
+   "status": "FALLING",
+   "reason": "heading to the target",
+   "top": [
+    "2026-12-30 15:15",
+    918.35
+   ],
+   "r1": [
+    "2026-12-31 09:45",
+    901.6
+   ],
+   "target": 874.5,
+   "fib1_50": 896.43,
+   "last_close": 914.45,
+   "to_target_pct": -4.37
   },
   {
    "symbol": "HONAUT",
@@ -3099,40 +2849,22 @@
    "to_target_pct": -4.38
   },
   {
-   "symbol": "EIHOTEL",
+   "symbol": "ITC",
    "tf": "15m",
    "status": "FALLING",
    "reason": "heading to the target",
    "top": [
-    "2026-12-28 12:30",
-    355.15
+    "2026-12-30 09:15",
+    301.55
    ],
    "r1": [
-    "2026-12-29 09:15",
-    345.4
+    "2026-12-30 13:00",
+    294.5
    ],
-   "target": 329.63,
-   "fib1_50": 342.39,
-   "last_close": 344.8,
-   "to_target_pct": -4.4
-  },
-  {
-   "symbol": "JINDALSAW",
-   "tf": "15m",
-   "status": "FALLING",
-   "reason": "heading to the target",
-   "top": [
-    "2026-12-21 14:00",
-    234.58
-   ],
-   "r1": [
-    "2026-12-22 10:00",
-    226.77
-   ],
-   "target": 214.13,
-   "fib1_50": 224.36,
-   "last_close": 224.0,
-   "to_target_pct": -4.4
+   "target": 283.09,
+   "fib1_50": 292.32,
+   "last_close": 296.05,
+   "to_target_pct": -4.38
   },
   {
    "symbol": "MFSL",
@@ -3149,25 +2881,61 @@
    ],
    "target": 1342.22,
    "fib1_50": 1398.11,
-   "last_close": 1404.2,
-   "to_target_pct": -4.41
+   "last_close": 1403.9,
+   "to_target_pct": -4.39
   },
   {
-   "symbol": "LUPIN",
+   "symbol": "GMRAIRPORT",
    "tf": "15m",
    "status": "FALLING",
    "reason": "heading to the target",
    "top": [
-    "2026-12-31 09:15",
-    2128.7
+    "2026-12-11 09:45",
+    99.31
    ],
    "r1": [
-    "2026-12-31 09:45",
-    2082.3
+    "2026-12-11 12:00",
+    94.7
    ],
-   "target": 2007.23,
-   "fib1_50": 2067.97,
-   "last_close": 2101.1,
+   "target": 87.24,
+   "fib1_50": 93.28,
+   "last_close": 91.27,
+   "to_target_pct": -4.41
+  },
+  {
+   "symbol": "TATACAP",
+   "tf": "15m",
+   "status": "FALLING",
+   "reason": "heading to the target",
+   "top": [
+    "2026-12-29 14:15",
+    346.6
+   ],
+   "r1": [
+    "2026-12-30 10:30",
+    338.3
+   ],
+   "target": 324.87,
+   "fib1_50": 335.74,
+   "last_close": 339.85,
+   "to_target_pct": -4.41
+  },
+  {
+   "symbol": "JMFINANCIL",
+   "tf": "15m",
+   "status": "FALLING",
+   "reason": "heading to the target",
+   "top": [
+    "2026-12-30 14:15",
+    112.38
+   ],
+   "r1": [
+    "2026-12-31 09:30",
+    110.0
+   ],
+   "target": 106.15,
+   "fib1_50": 109.26,
+   "last_close": 111.12,
    "to_target_pct": -4.47
   },
   {
@@ -3189,112 +2957,40 @@
    "to_target_pct": -4.48
   },
   {
-   "symbol": "RADICO",
+   "symbol": "DEEPAKFERT",
    "tf": "15m",
    "status": "FALLING",
    "reason": "heading to the target",
    "top": [
-    "2026-11-30 15:15",
-    4808.6
+    "2026-12-29 10:00",
+    1372.7
    ],
    "r1": [
-    "2026-12-01 09:30",
-    4553.0
+    "2026-12-29 12:30",
+    1336.5
    ],
-   "target": 4139.49,
-   "fib1_50": 4474.04,
-   "last_close": 4335.0,
+   "target": 1277.94,
+   "fib1_50": 1325.32,
+   "last_close": 1338.0,
+   "to_target_pct": -4.49
+  },
+  {
+   "symbol": "HDFCAMC",
+   "tf": "15m",
+   "status": "FALLING",
+   "reason": "heading to the target",
+   "top": [
+    "2026-12-15 09:15",
+    2778.7
+   ],
+   "r1": [
+    "2026-12-15 13:00",
+    2695.7
+   ],
+   "target": 2561.42,
+   "fib1_50": 2670.06,
+   "last_close": 2682.4,
    "to_target_pct": -4.51
-  },
-  {
-   "symbol": "APOLLOHOSP",
-   "tf": "15m",
-   "status": "FALLING",
-   "reason": "heading to the target",
-   "top": [
-    "2026-12-29 10:15",
-    9577.0
-   ],
-   "r1": [
-    "2026-12-29 13:45",
-    9390.0
-   ],
-   "target": 9087.47,
-   "fib1_50": 9332.24,
-   "last_close": 9518.0,
-   "to_target_pct": -4.52
-  },
-  {
-   "symbol": "JMFINANCIL",
-   "tf": "15m",
-   "status": "FALLING",
-   "reason": "heading to the target",
-   "top": [
-    "2026-12-30 14:15",
-    112.38
-   ],
-   "r1": [
-    "2026-12-31 09:30",
-    110.0
-   ],
-   "target": 106.15,
-   "fib1_50": 109.26,
-   "last_close": 111.18,
-   "to_target_pct": -4.52
-  },
-  {
-   "symbol": "BAJAJHLDNG",
-   "tf": "15m",
-   "status": "FALLING",
-   "reason": "heading to the target",
-   "top": [
-    "2026-12-04 09:45",
-    12692.0
-   ],
-   "r1": [
-    "2026-12-04 10:45",
-    12071.0
-   ],
-   "target": 11066.35,
-   "fib1_50": 11879.17,
-   "last_close": 11591.0,
-   "to_target_pct": -4.53
-  },
-  {
-   "symbol": "INDIGO",
-   "tf": "15m",
-   "status": "FALLING",
-   "reason": "heading to the target",
-   "top": [
-    "2026-12-30 09:45",
-    5442.0
-   ],
-   "r1": [
-    "2026-12-30 13:15",
-    5324.5
-   ],
-   "target": 5134.41,
-   "fib1_50": 5288.2,
-   "last_close": 5379.5,
-   "to_target_pct": -4.56
-  },
-  {
-   "symbol": "LGEINDIA",
-   "tf": "15m",
-   "status": "FALLING",
-   "reason": "heading to the target",
-   "top": [
-    "2026-12-30 14:45",
-    1670.1
-   ],
-   "r1": [
-    "2026-12-31 09:30",
-    1631.2
-   ],
-   "target": 1568.27,
-   "fib1_50": 1619.18,
-   "last_close": 1644.4,
-   "to_target_pct": -4.63
   },
   {
    "symbol": "BSOFT",
@@ -3311,62 +3007,98 @@
    ],
    "target": 248.58,
    "fib1_50": 260.49,
-   "last_close": 260.7,
-   "to_target_pct": -4.65
+   "last_close": 260.55,
+   "to_target_pct": -4.59
   },
   {
-   "symbol": "PINELABS",
+   "symbol": "LUPIN",
    "tf": "15m",
    "status": "FALLING",
    "reason": "heading to the target",
    "top": [
-    "2026-10-07 12:00",
-    184.7
+    "2026-12-31 09:15",
+    2128.7
    ],
    "r1": [
-    "2026-10-08 09:30",
-    170.24
+    "2026-12-31 09:45",
+    2082.3
    ],
-   "target": 146.85,
-   "fib1_50": 165.77,
-   "last_close": 154.05,
+   "target": 2007.23,
+   "fib1_50": 2067.97,
+   "last_close": 2104.5,
+   "to_target_pct": -4.62
+  },
+  {
+   "symbol": "RADICO",
+   "tf": "15m",
+   "status": "FALLING",
+   "reason": "heading to the target",
+   "top": [
+    "2026-11-30 15:15",
+    4808.6
+   ],
+   "r1": [
+    "2026-12-01 09:30",
+    4553.0
+   ],
+   "target": 4139.49,
+   "fib1_50": 4474.04,
+   "last_close": 4342.5,
+   "to_target_pct": -4.67
+  },
+  {
+   "symbol": "INDIGO",
+   "tf": "15m",
+   "status": "FALLING",
+   "reason": "heading to the target",
+   "top": [
+    "2026-12-30 09:45",
+    5442.0
+   ],
+   "r1": [
+    "2026-12-30 13:15",
+    5324.5
+   ],
+   "target": 5134.41,
+   "fib1_50": 5288.2,
+   "last_close": 5386.5,
    "to_target_pct": -4.68
   },
   {
-   "symbol": "BANDHANBNK",
+   "symbol": "LGEINDIA",
    "tf": "15m",
    "status": "FALLING",
    "reason": "heading to the target",
    "top": [
-    "2026-12-15 09:15",
-    161.77
+    "2026-12-30 14:45",
+    1670.1
    ],
    "r1": [
-    "2026-12-15 11:00",
-    153.5
+    "2026-12-31 09:30",
+    1631.2
    ],
-   "target": 140.12,
-   "fib1_50": 150.95,
-   "last_close": 147.12,
-   "to_target_pct": -4.76
+   "target": 1568.27,
+   "fib1_50": 1619.18,
+   "last_close": 1645.7,
+   "to_target_pct": -4.71
   },
   {
-   "symbol": "LALPATHLAB",
+   "symbol": "APOLLOHOSP",
    "tf": "15m",
    "status": "FALLING",
    "reason": "heading to the target",
    "top": [
-    "2026-12-30 10:45",
-    1977.1
+    "2026-12-29 10:15",
+    9577.0
    ],
    "r1": [
-    "2026-12-30 12:15",
-    1930.4
+    "2026-12-29 13:45",
+    9390.0
    ],
-   "target": 1854.85,
-   "fib1_50": 1915.97,
-   "last_close": 1947.6,
-   "to_target_pct": -4.76
+   "target": 9087.47,
+   "fib1_50": 9332.24,
+   "last_close": 9540.5,
+   "to_target_pct": -4.75
   },
   {
    "symbol": "JUBLINGREA",
@@ -3383,80 +3115,8 @@
    ],
    "target": 589.76,
    "fib1_50": 640.8,
-   "last_close": 619.5,
-   "to_target_pct": -4.8
-  },
-  {
-   "symbol": "IOC",
-   "tf": "15m",
-   "status": "FALLING",
-   "reason": "heading to the target",
-   "top": [
-    "2026-12-14 09:15",
-    149.68
-   ],
-   "r1": [
-    "2026-12-14 13:00",
-    145.66
-   ],
-   "target": 139.16,
-   "fib1_50": 144.42,
-   "last_close": 146.2,
-   "to_target_pct": -4.82
-  },
-  {
-   "symbol": "M&M",
-   "tf": "15m",
-   "status": "FALLING",
-   "reason": "heading to the target",
-   "top": [
-    "2026-12-30 09:45",
-    3514.0
-   ],
-   "r1": [
-    "2026-12-30 13:30",
-    3414.0
-   ],
-   "target": 3252.22,
-   "fib1_50": 3383.11,
-   "last_close": 3417.2,
-   "to_target_pct": -4.83
-  },
-  {
-   "symbol": "ITCHOTELS",
-   "tf": "15m",
-   "status": "FALLING",
-   "reason": "heading to the target",
-   "top": [
-    "2026-12-30 12:00",
-    203.8
-   ],
-   "r1": [
-    "2026-12-30 12:45",
-    198.54
-   ],
-   "target": 190.03,
-   "fib1_50": 196.92,
-   "last_close": 199.69,
-   "to_target_pct": -4.84
-  },
-  {
-   "symbol": "NYKAA",
-   "tf": "15m",
-   "status": "FALLING",
-   "reason": "heading to the target",
-   "top": [
-    "2026-12-30 14:45",
-    384.9
-   ],
-   "r1": [
-    "2026-12-31 09:45",
-    376.5
-   ],
-   "target": 362.91,
-   "fib1_50": 373.91,
-   "last_close": 381.55,
-   "to_target_pct": -4.89
+   "last_close": 619.15,
+   "to_target_pct": -4.75
   },
   {
    "symbol": "AUBANK",
@@ -3473,44 +3133,116 @@
    ],
    "target": 911.6,
    "fib1_50": 938.3,
-   "last_close": 958.6,
-   "to_target_pct": -4.9
+   "last_close": 957.2,
+   "to_target_pct": -4.76
   },
   {
-   "symbol": "ZYDUSWELL",
+   "symbol": "IOC",
    "tf": "15m",
    "status": "FALLING",
    "reason": "heading to the target",
    "top": [
-    "2026-12-21 15:15",
-    469.0
+    "2026-12-14 09:15",
+    149.68
+   ],
+   "r1": [
+    "2026-12-14 13:00",
+    145.66
+   ],
+   "target": 139.16,
+   "fib1_50": 144.42,
+   "last_close": 146.15,
+   "to_target_pct": -4.79
+  },
+  {
+   "symbol": "PINELABS",
+   "tf": "15m",
+   "status": "FALLING",
+   "reason": "heading to the target",
+   "top": [
+    "2026-10-07 12:00",
+    184.7
+   ],
+   "r1": [
+    "2026-10-08 09:30",
+    170.24
+   ],
+   "target": 146.85,
+   "fib1_50": 165.77,
+   "last_close": 154.23,
+   "to_target_pct": -4.79
+  },
+  {
+   "symbol": "JINDALSAW",
+   "tf": "15m",
+   "status": "FALLING",
+   "reason": "heading to the target",
+   "top": [
+    "2026-12-21 14:00",
+    234.58
    ],
    "r1": [
     "2026-12-22 10:00",
-    442.35
+    226.77
    ],
-   "target": 399.24,
-   "fib1_50": 434.12,
-   "last_close": 419.9,
-   "to_target_pct": -4.92
+   "target": 214.13,
+   "fib1_50": 224.36,
+   "last_close": 224.96,
+   "to_target_pct": -4.81
   },
   {
-   "symbol": "CYIENT",
+   "symbol": "BANDHANBNK",
    "tf": "15m",
    "status": "FALLING",
    "reason": "heading to the target",
    "top": [
-    "2026-12-30 15:00",
-    1434.1
+    "2026-12-15 09:15",
+    161.77
    ],
    "r1": [
-    "2026-12-31 09:15",
-    1403.7
+    "2026-12-15 11:00",
+    153.5
    ],
-   "target": 1354.52,
-   "fib1_50": 1394.31,
-   "last_close": 1425.0,
-   "to_target_pct": -4.95
+   "target": 140.12,
+   "fib1_50": 150.95,
+   "last_close": 147.27,
+   "to_target_pct": -4.85
+  },
+  {
+   "symbol": "ITCHOTELS",
+   "tf": "15m",
+   "status": "FALLING",
+   "reason": "heading to the target",
+   "top": [
+    "2026-12-30 12:00",
+    203.8
+   ],
+   "r1": [
+    "2026-12-30 12:45",
+    198.54
+   ],
+   "target": 190.03,
+   "fib1_50": 196.92,
+   "last_close": 199.74,
+   "to_target_pct": -4.86
+  },
+  {
+   "symbol": "EIHOTEL",
+   "tf": "15m",
+   "status": "FALLING",
+   "reason": "heading to the target",
+   "top": [
+    "2026-12-28 12:30",
+    355.15
+   ],
+   "r1": [
+    "2026-12-29 09:15",
+    345.4
+   ],
+   "target": 329.63,
+   "fib1_50": 342.39,
+   "last_close": 346.5,
+   "to_target_pct": -4.87
   },
   {
    "symbol": "IIFL",
@@ -3527,62 +3259,98 @@
    ],
    "target": 435.09,
    "fib1_50": 467.74,
-   "last_close": 457.9,
-   "to_target_pct": -4.98
+   "last_close": 457.35,
+   "to_target_pct": -4.87
   },
   {
-   "symbol": "KIMS",
+   "symbol": "ZYDUSWELL",
+   "tf": "15m",
+   "status": "FALLING",
+   "reason": "heading to the target",
+   "top": [
+    "2026-12-21 15:15",
+    469.0
+   ],
+   "r1": [
+    "2026-12-22 10:00",
+    442.35
+   ],
+   "target": 399.24,
+   "fib1_50": 434.12,
+   "last_close": 420.2,
+   "to_target_pct": -4.99
+  },
+  {
+   "symbol": "NYKAA",
    "tf": "15m",
    "status": "FALLING",
    "reason": "heading to the target",
    "top": [
     "2026-12-30 14:45",
-    782.55
+    384.9
    ],
    "r1": [
-    "2026-12-30 15:00",
-    762.9
+    "2026-12-31 09:45",
+    376.5
    ],
-   "target": 731.11,
-   "fib1_50": 756.83,
-   "last_close": 769.6,
+   "target": 362.91,
+   "fib1_50": 373.91,
+   "last_close": 382.0,
    "to_target_pct": -5.0
   },
   {
-   "symbol": "KEI",
+   "symbol": "M&M",
    "tf": "15m",
    "status": "FALLING",
    "reason": "heading to the target",
    "top": [
-    "2026-12-31 09:15",
-    3754.1
+    "2026-12-30 09:45",
+    3514.0
    ],
    "r1": [
-    "2026-12-31 09:30",
-    3660.6
+    "2026-12-30 13:30",
+    3414.0
    ],
-   "target": 3509.34,
-   "fib1_50": 3631.72,
-   "last_close": 3695.0,
-   "to_target_pct": -5.02
+   "target": 3252.22,
+   "fib1_50": 3383.11,
+   "last_close": 3425.1,
+   "to_target_pct": -5.05
   },
   {
-   "symbol": "GODFRYPHLP",
+   "symbol": "GODREJCP",
    "tf": "15m",
    "status": "FALLING",
    "reason": "heading to the target",
    "top": [
-    "2026-12-28 13:15",
-    1659.9
+    "2026-12-30 10:00",
+    851.0
    ],
    "r1": [
-    "2026-12-29 09:15",
-    1593.5
+    "2026-12-30 13:15",
+    830.65
    ],
-   "target": 1486.08,
-   "fib1_50": 1572.99,
-   "last_close": 1565.1,
-   "to_target_pct": -5.05
+   "target": 797.73,
+   "fib1_50": 824.36,
+   "last_close": 840.25,
+   "to_target_pct": -5.06
+  },
+  {
+   "symbol": "BANKBARODA",
+   "tf": "15m",
+   "status": "FALLING",
+   "reason": "heading to the target",
+   "top": [
+    "2026-12-21 09:15",
+    302.5
+   ],
+   "r1": [
+    "2026-12-21 13:00",
+    291.2
+   ],
+   "target": 272.92,
+   "fib1_50": 287.71,
+   "last_close": 287.7,
+   "to_target_pct": -5.14
   },
   {
    "symbol": "SOLARINDS",
@@ -3603,112 +3371,40 @@
    "to_target_pct": -5.14
   },
   {
-   "symbol": "FLUOROCHEM",
+   "symbol": "GODFRYPHLP",
    "tf": "15m",
    "status": "FALLING",
    "reason": "heading to the target",
    "top": [
-    "2026-12-11 13:15",
-    5748.2
-   ],
-   "r1": [
-    "2026-12-14 09:15",
-    5525.0
-   ],
-   "target": 5163.91,
-   "fib1_50": 5456.05,
-   "last_close": 5447.7,
-   "to_target_pct": -5.21
-  },
-  {
-   "symbol": "CREDITACC",
-   "tf": "15m",
-   "status": "FALLING",
-   "reason": "heading to the target",
-   "top": [
-    "2026-12-28 14:00",
-    895.3
+    "2026-12-28 13:15",
+    1659.9
    ],
    "r1": [
     "2026-12-29 09:15",
-    869.05
+    1593.5
    ],
-   "target": 826.58,
-   "fib1_50": 860.94,
-   "last_close": 872.15,
-   "to_target_pct": -5.22
+   "target": 1486.08,
+   "fib1_50": 1572.99,
+   "last_close": 1567.6,
+   "to_target_pct": -5.2
   },
   {
-   "symbol": "TRITURBINE",
+   "symbol": "CYIENT",
    "tf": "15m",
    "status": "FALLING",
    "reason": "heading to the target",
    "top": [
-    "2026-12-22 09:15",
-    502.65
+    "2026-12-30 15:00",
+    1434.1
    ],
    "r1": [
-    "2026-12-22 12:45",
-    479.05
-   ],
-   "target": 440.87,
-   "fib1_50": 471.76,
-   "last_close": 465.15,
-   "to_target_pct": -5.22
-  },
-  {
-   "symbol": "BANKBARODA",
-   "tf": "15m",
-   "status": "FALLING",
-   "reason": "heading to the target",
-   "top": [
-    "2026-12-21 09:15",
-    302.5
-   ],
-   "r1": [
-    "2026-12-21 13:00",
-    291.2
-   ],
-   "target": 272.92,
-   "fib1_50": 287.71,
-   "last_close": 288.05,
-   "to_target_pct": -5.25
-  },
-  {
-   "symbol": "GODREJCP",
-   "tf": "15m",
-   "status": "FALLING",
-   "reason": "heading to the target",
-   "top": [
-    "2026-12-30 10:00",
-    851.0
-   ],
-   "r1": [
-    "2026-12-30 13:15",
-    830.65
-   ],
-   "target": 797.73,
-   "fib1_50": 824.36,
-   "last_close": 842.0,
-   "to_target_pct": -5.26
-  },
-  {
-   "symbol": "MCX",
-   "tf": "15m",
-   "status": "FALLING",
-   "reason": "heading to the target",
-   "top": [
     "2026-12-31 09:15",
-    3919.9
+    1403.7
    ],
-   "r1": [
-    "2026-12-31 09:30",
-    3831.0
-   ],
-   "target": 3687.18,
-   "fib1_50": 3803.54,
-   "last_close": 3891.7,
-   "to_target_pct": -5.26
+   "target": 1354.52,
+   "fib1_50": 1394.31,
+   "last_close": 1428.9,
+   "to_target_pct": -5.21
   },
   {
    "symbol": "LEMONTREE",
@@ -3725,26 +3421,8 @@
    ],
    "target": 106.67,
    "fib1_50": 111.27,
-   "last_close": 112.6,
-   "to_target_pct": -5.27
-  },
-  {
-   "symbol": "MAXHEALTH",
-   "tf": "15m",
-   "status": "FALLING",
-   "reason": "heading to the target",
-   "top": [
-    "2026-12-30 09:30",
-    1119.4
-   ],
-   "r1": [
-    "2026-12-30 12:45",
-    1090.5
-   ],
-   "target": 1043.75,
-   "fib1_50": 1081.57,
-   "last_close": 1101.8,
-   "to_target_pct": -5.27
+   "last_close": 112.54,
+   "to_target_pct": -5.21
   },
   {
    "symbol": "MANKIND",
@@ -3761,26 +3439,98 @@
    ],
    "target": 2636.17,
    "fib1_50": 2750.43,
-   "last_close": 2783.0,
-   "to_target_pct": -5.28
+   "last_close": 2781.1,
+   "to_target_pct": -5.21
   },
   {
-   "symbol": "PPLPHARMA",
+   "symbol": "KEI",
    "tf": "15m",
    "status": "FALLING",
    "reason": "heading to the target",
    "top": [
-    "2026-12-16 09:15",
-    276.39
+    "2026-12-31 09:15",
+    3754.1
    ],
    "r1": [
-    "2026-12-16 12:15",
-    267.3
+    "2026-12-31 09:30",
+    3660.6
    ],
-   "target": 252.59,
-   "fib1_50": 264.49,
-   "last_close": 266.7,
-   "to_target_pct": -5.29
+   "target": 3509.34,
+   "fib1_50": 3631.72,
+   "last_close": 3703.0,
+   "to_target_pct": -5.23
+  },
+  {
+   "symbol": "LALPATHLAB",
+   "tf": "15m",
+   "status": "FALLING",
+   "reason": "heading to the target",
+   "top": [
+    "2026-12-30 10:45",
+    1977.1
+   ],
+   "r1": [
+    "2026-12-30 12:15",
+    1930.4
+   ],
+   "target": 1854.85,
+   "fib1_50": 1915.97,
+   "last_close": 1957.6,
+   "to_target_pct": -5.25
+  },
+  {
+   "symbol": "TORNTPHARM",
+   "tf": "15m",
+   "status": "FALLING",
+   "reason": "heading to the target",
+   "top": [
+    "2026-12-18 15:15",
+    5319.5
+   ],
+   "r1": [
+    "2026-12-21 12:30",
+    5135.0
+   ],
+   "target": 4836.52,
+   "fib1_50": 5078.01,
+   "last_close": 5105.0,
+   "to_target_pct": -5.26
+  },
+  {
+   "symbol": "CUMMINSIND",
+   "tf": "15m",
+   "status": "FALLING",
+   "reason": "heading to the target",
+   "top": [
+    "2026-12-10 09:30",
+    4379.0
+   ],
+   "r1": [
+    "2026-12-10 13:00",
+    4226.0
+   ],
+   "target": 3978.48,
+   "fib1_50": 4178.74,
+   "last_close": 4200.1,
+   "to_target_pct": -5.28
+  },
+  {
+   "symbol": "JSWENERGY",
+   "tf": "15m",
+   "status": "FALLING",
+   "reason": "heading to the target",
+   "top": [
+    "2026-12-18 15:15",
+    500.3
+   ],
+   "r1": [
+    "2026-12-21 12:30",
+    484.65
+   ],
+   "target": 459.33,
+   "fib1_50": 479.82,
+   "last_close": 485.1,
+   "to_target_pct": -5.31
   },
   {
    "symbol": "TECHNOE",
@@ -3797,26 +3547,26 @@
    ],
    "target": 853.7,
    "fib1_50": 938.65,
-   "last_close": 901.35,
-   "to_target_pct": -5.29
+   "last_close": 901.55,
+   "to_target_pct": -5.31
   },
   {
-   "symbol": "ESCORTS",
+   "symbol": "MCX",
    "tf": "15m",
    "status": "FALLING",
    "reason": "heading to the target",
    "top": [
-    "2026-12-30 09:30",
-    2508.8
+    "2026-12-31 09:15",
+    3919.9
    ],
    "r1": [
-    "2026-12-30 13:00",
-    2435.8
+    "2026-12-31 09:30",
+    3831.0
    ],
-   "target": 2317.7,
-   "fib1_50": 2413.25,
-   "last_close": 2447.4,
-   "to_target_pct": -5.3
+   "target": 3687.18,
+   "fib1_50": 3803.54,
+   "last_close": 3894.7,
+   "to_target_pct": -5.33
   },
   {
    "symbol": "RHIM",
@@ -3837,93 +3587,21 @@
    "to_target_pct": -5.33
   },
   {
-   "symbol": "SCHAEFFLER",
+   "symbol": "BAJAJHLDNG",
    "tf": "15m",
    "status": "FALLING",
    "reason": "heading to the target",
    "top": [
-    "2026-12-01 15:00",
-    3942.5
+    "2026-12-04 09:45",
+    12692.0
    ],
    "r1": [
-    "2026-12-02 11:00",
-    3738.0
+    "2026-12-04 10:45",
+    12071.0
    ],
-   "target": 3407.16,
-   "fib1_50": 3674.83,
-   "last_close": 3599.4,
-   "to_target_pct": -5.34
-  },
-  {
-   "symbol": "TORNTPHARM",
-   "tf": "15m",
-   "status": "FALLING",
-   "reason": "heading to the target",
-   "top": [
-    "2026-12-18 15:15",
-    5319.5
-   ],
-   "r1": [
-    "2026-12-21 12:30",
-    5135.0
-   ],
-   "target": 4836.52,
-   "fib1_50": 5078.01,
-   "last_close": 5109.5,
-   "to_target_pct": -5.34
-  },
-  {
-   "symbol": "JSWENERGY",
-   "tf": "15m",
-   "status": "FALLING",
-   "reason": "heading to the target",
-   "top": [
-    "2026-12-18 15:15",
-    500.3
-   ],
-   "r1": [
-    "2026-12-21 12:30",
-    484.65
-   ],
-   "target": 459.33,
-   "fib1_50": 479.82,
-   "last_close": 485.5,
-   "to_target_pct": -5.39
-  },
-  {
-   "symbol": "CUMMINSIND",
-   "tf": "15m",
-   "status": "FALLING",
-   "reason": "heading to the target",
-   "top": [
-    "2026-12-10 09:30",
-    4379.0
-   ],
-   "r1": [
-    "2026-12-10 13:00",
-    4226.0
-   ],
-   "target": 3978.48,
-   "fib1_50": 4178.74,
-   "last_close": 4205.9,
-   "to_target_pct": -5.41
-  },
-  {
-   "symbol": "ENRIN",
-   "tf": "15m",
-   "status": "FALLING",
-   "reason": "heading to the target",
-   "top": [
-    "2026-12-30 09:45",
-    3368.6
-   ],
-   "r1": [
-    "2026-12-30 11:15",
-    3266.6
-   ],
-   "target": 3101.58,
-   "fib1_50": 3235.09,
-   "last_close": 3279.0,
+   "target": 11066.35,
+   "fib1_50": 11879.17,
+   "last_close": 11699.0,
    "to_target_pct": -5.41
   },
   {
@@ -3941,26 +3619,80 @@
    ],
    "target": 1271.51,
    "fib1_50": 1323.61,
-   "last_close": 1345.0,
-   "to_target_pct": -5.46
+   "last_close": 1344.3,
+   "to_target_pct": -5.41
   },
   {
-   "symbol": "BEML",
+   "symbol": "FLUOROCHEM",
+   "tf": "15m",
+   "status": "FALLING",
+   "reason": "heading to the target",
+   "top": [
+    "2026-12-11 13:15",
+    5748.2
+   ],
+   "r1": [
+    "2026-12-14 09:15",
+    5525.0
+   ],
+   "target": 5163.91,
+   "fib1_50": 5456.05,
+   "last_close": 5459.9,
+   "to_target_pct": -5.42
+  },
+  {
+   "symbol": "MAXHEALTH",
+   "tf": "15m",
+   "status": "FALLING",
+   "reason": "heading to the target",
+   "top": [
+    "2026-12-30 09:30",
+    1119.4
+   ],
+   "r1": [
+    "2026-12-30 12:45",
+    1090.5
+   ],
+   "target": 1043.75,
+   "fib1_50": 1081.57,
+   "last_close": 1103.7,
+   "to_target_pct": -5.43
+  },
+  {
+   "symbol": "KIMS",
+   "tf": "15m",
+   "status": "FALLING",
+   "reason": "heading to the target",
+   "top": [
+    "2026-12-30 14:45",
+    782.55
+   ],
+   "r1": [
+    "2026-12-30 15:00",
+    762.9
+   ],
+   "target": 731.11,
+   "fib1_50": 756.83,
+   "last_close": 773.2,
+   "to_target_pct": -5.44
+  },
+  {
+   "symbol": "TRITURBINE",
    "tf": "15m",
    "status": "FALLING",
    "reason": "heading to the target",
    "top": [
     "2026-12-22 09:15",
-    2467.9
+    502.65
    ],
    "r1": [
-    "2026-12-22 09:30",
-    2371.6
+    "2026-12-22 12:45",
+    479.05
    ],
-   "target": 2215.81,
-   "fib1_50": 2341.85,
-   "last_close": 2344.1,
-   "to_target_pct": -5.47
+   "target": 440.87,
+   "fib1_50": 471.76,
+   "last_close": 466.25,
+   "to_target_pct": -5.44
   },
   {
    "symbol": "MFSL",
@@ -3977,26 +3709,80 @@
    ],
    "target": 1327.16,
    "fib1_50": 1393.13,
-   "last_close": 1404.2,
-   "to_target_pct": -5.49
+   "last_close": 1403.9,
+   "to_target_pct": -5.47
   },
   {
-   "symbol": "URBANCO",
+   "symbol": "SCHAEFFLER",
    "tf": "15m",
    "status": "FALLING",
    "reason": "heading to the target",
    "top": [
-    "2026-12-23 15:15",
-    208.0
+    "2026-12-01 15:00",
+    3942.5
    ],
    "r1": [
-    "2026-12-24 12:45",
-    200.2
+    "2026-12-02 11:00",
+    3738.0
    ],
-   "target": 187.58,
-   "fib1_50": 197.79,
-   "last_close": 198.62,
-   "to_target_pct": -5.56
+   "target": 3407.16,
+   "fib1_50": 3674.83,
+   "last_close": 3604.8,
+   "to_target_pct": -5.48
+  },
+  {
+   "symbol": "CREDITACC",
+   "tf": "15m",
+   "status": "FALLING",
+   "reason": "heading to the target",
+   "top": [
+    "2026-12-28 14:00",
+    895.3
+   ],
+   "r1": [
+    "2026-12-29 09:15",
+    869.05
+   ],
+   "target": 826.58,
+   "fib1_50": 860.94,
+   "last_close": 874.65,
+   "to_target_pct": -5.5
+  },
+  {
+   "symbol": "ESCORTS",
+   "tf": "15m",
+   "status": "FALLING",
+   "reason": "heading to the target",
+   "top": [
+    "2026-12-30 09:30",
+    2508.8
+   ],
+   "r1": [
+    "2026-12-30 13:00",
+    2435.8
+   ],
+   "target": 2317.7,
+   "fib1_50": 2413.25,
+   "last_close": 2455.4,
+   "to_target_pct": -5.61
+  },
+  {
+   "symbol": "ENRIN",
+   "tf": "15m",
+   "status": "FALLING",
+   "reason": "heading to the target",
+   "top": [
+    "2026-12-30 09:45",
+    3368.6
+   ],
+   "r1": [
+    "2026-12-30 11:15",
+    3266.6
+   ],
+   "target": 3101.58,
+   "fib1_50": 3235.09,
+   "last_close": 3285.9,
+   "to_target_pct": -5.61
   },
   {
    "symbol": "INDUSINDBK",
@@ -4013,62 +3799,26 @@
    ],
    "target": 946.52,
    "fib1_50": 988.01,
-   "last_close": 1002.5,
-   "to_target_pct": -5.58
+   "last_close": 1003.0,
+   "to_target_pct": -5.63
   },
   {
-   "symbol": "SAMMAANCAP",
+   "symbol": "URBANCO",
    "tf": "15m",
    "status": "FALLING",
    "reason": "heading to the target",
    "top": [
-    "2026-12-29 15:00",
-    122.53
+    "2026-12-23 15:15",
+    208.0
    ],
    "r1": [
-    "2026-12-30 11:45",
-    118.12
+    "2026-12-24 12:45",
+    200.2
    ],
-   "target": 110.99,
-   "fib1_50": 116.76,
-   "last_close": 117.65,
+   "target": 187.58,
+   "fib1_50": 197.79,
+   "last_close": 198.84,
    "to_target_pct": -5.66
-  },
-  {
-   "symbol": "POWERGRID",
-   "tf": "15m",
-   "status": "FALLING",
-   "reason": "heading to the target",
-   "top": [
-    "2026-12-30 09:45",
-    271.7
-   ],
-   "r1": [
-    "2026-12-30 13:00",
-    265.05
-   ],
-   "target": 254.29,
-   "fib1_50": 263.0,
-   "last_close": 269.65,
-   "to_target_pct": -5.7
-  },
-  {
-   "symbol": "COLPAL",
-   "tf": "15m",
-   "status": "FALLING",
-   "reason": "heading to the target",
-   "top": [
-    "2026-12-30 09:15",
-    1615.3
-   ],
-   "r1": [
-    "2026-12-30 13:00",
-    1572.0
-   ],
-   "target": 1501.95,
-   "fib1_50": 1558.62,
-   "last_close": 1594.2,
-   "to_target_pct": -5.79
   },
   {
    "symbol": "VEDPOWER",
@@ -4085,116 +3835,44 @@
    ],
    "target": 31.37,
    "fib1_50": 32.41,
-   "last_close": 33.3,
-   "to_target_pct": -5.79
+   "last_close": 33.27,
+   "to_target_pct": -5.71
   },
   {
-   "symbol": "BAJFINANCE",
+   "symbol": "POWERGRID",
    "tf": "15m",
    "status": "FALLING",
    "reason": "heading to the target",
    "top": [
-    "2026-11-25 12:15",
-    1148.0
+    "2026-12-30 09:45",
+    271.7
    ],
    "r1": [
-    "2026-11-26 09:15",
-    1101.4
+    "2026-12-30 13:00",
+    265.05
    ],
-   "target": 1026.01,
-   "fib1_50": 1087.01,
-   "last_close": 1089.6,
-   "to_target_pct": -5.84
+   "target": 254.29,
+   "fib1_50": 263.0,
+   "last_close": 269.75,
+   "to_target_pct": -5.73
   },
   {
-   "symbol": "PIRAMALFIN",
+   "symbol": "PPLPHARMA",
    "tf": "15m",
    "status": "FALLING",
    "reason": "heading to the target",
    "top": [
-    "2026-12-18 13:45",
-    1854.8
+    "2026-12-16 09:15",
+    276.39
    ],
    "r1": [
-    "2026-12-21 09:30",
-    1784.6
+    "2026-12-16 12:15",
+    267.3
    ],
-   "target": 1671.03,
-   "fib1_50": 1762.92,
-   "last_close": 1774.7,
-   "to_target_pct": -5.84
-  },
-  {
-   "symbol": "ANGELONE",
-   "tf": "15m",
-   "status": "FALLING",
-   "reason": "heading to the target",
-   "top": [
-    "2026-12-21 12:30",
-    406.4
-   ],
-   "r1": [
-    "2026-12-22 10:00",
-    390.3
-   ],
-   "target": 364.25,
-   "fib1_50": 385.33,
-   "last_close": 386.9,
-   "to_target_pct": -5.85
-  },
-  {
-   "symbol": "CANHLIFE",
-   "tf": "15m",
-   "status": "FALLING",
-   "reason": "heading to the target",
-   "top": [
-    "2026-12-15 09:45",
-    136.3
-   ],
-   "r1": [
-    "2026-12-15 13:15",
-    127.27
-   ],
-   "target": 112.66,
-   "fib1_50": 124.48,
-   "last_close": 119.68,
-   "to_target_pct": -5.86
-  },
-  {
-   "symbol": "ABCAPITAL",
-   "tf": "15m",
-   "status": "FALLING",
-   "reason": "heading to the target",
-   "top": [
-    "2026-12-30 09:15",
-    415.85
-   ],
-   "r1": [
-    "2026-12-30 12:15",
-    402.05
-   ],
-   "target": 379.72,
-   "fib1_50": 397.79,
-   "last_close": 403.45,
-   "to_target_pct": -5.88
-  },
-  {
-   "symbol": "TATACAP",
-   "tf": "15m",
-   "status": "FALLING",
-   "reason": "heading to the target",
-   "top": [
-    "2026-12-18 09:15",
-    348.7
-   ],
-   "r1": [
-    "2026-12-18 11:00",
-    337.5
-   ],
-   "target": 319.38,
-   "fib1_50": 334.04,
-   "last_close": 339.45,
-   "to_target_pct": -5.91
+   "target": 252.59,
+   "fib1_50": 264.49,
+   "last_close": 268.07,
+   "to_target_pct": -5.77
   },
   {
    "symbol": "AUBANK",
@@ -4211,8 +3889,26 @@
    ],
    "target": 901.89,
    "fib1_50": 945.34,
-   "last_close": 958.6,
-   "to_target_pct": -5.92
+   "last_close": 957.2,
+   "to_target_pct": -5.78
+  },
+  {
+   "symbol": "COLPAL",
+   "tf": "15m",
+   "status": "FALLING",
+   "reason": "heading to the target",
+   "top": [
+    "2026-12-30 09:15",
+    1615.3
+   ],
+   "r1": [
+    "2026-12-30 13:00",
+    1572.0
+   ],
+   "target": 1501.95,
+   "fib1_50": 1558.62,
+   "last_close": 1595.6,
+   "to_target_pct": -5.87
   },
   {
    "symbol": "GLENMARK",
@@ -4229,26 +3925,26 @@
    ],
    "target": 3120.6,
    "fib1_50": 3245.6,
-   "last_close": 3317.2,
-   "to_target_pct": -5.93
+   "last_close": 3316.4,
+   "to_target_pct": -5.9
   },
   {
-   "symbol": "AAVAS",
+   "symbol": "SAMMAANCAP",
    "tf": "15m",
    "status": "FALLING",
    "reason": "heading to the target",
    "top": [
-    "2026-11-20 10:45",
-    1134.0
+    "2026-12-29 15:00",
+    122.53
    ],
    "r1": [
-    "2026-11-20 13:00",
-    1098.1
+    "2026-12-30 11:45",
+    118.12
    ],
-   "target": 1040.02,
-   "fib1_50": 1087.01,
-   "last_close": 1106.0,
-   "to_target_pct": -5.97
+   "target": 110.99,
+   "fib1_50": 116.76,
+   "last_close": 117.95,
+   "to_target_pct": -5.9
   },
   {
    "symbol": "PGEL",
@@ -4265,26 +3961,8 @@
    ],
    "target": 483.84,
    "fib1_50": 520.62,
-   "last_close": 514.55,
-   "to_target_pct": -5.97
-  },
-  {
-   "symbol": "URBANCO",
-   "tf": "15m",
-   "status": "FALLING",
-   "reason": "heading to the target",
-   "top": [
-    "2026-12-29 09:30",
-    207.9
-   ],
-   "r1": [
-    "2026-12-29 10:00",
-    199.8
-   ],
-   "target": 186.7,
-   "fib1_50": 197.3,
-   "last_close": 198.62,
-   "to_target_pct": -6.0
+   "last_close": 514.45,
+   "to_target_pct": -5.95
   },
   {
    "symbol": "OBEROIRLTY",
@@ -4301,8 +3979,80 @@
    ],
    "target": 1596.76,
    "fib1_50": 1670.58,
-   "last_close": 1698.8,
-   "to_target_pct": -6.01
+   "last_close": 1697.9,
+   "to_target_pct": -5.96
+  },
+  {
+   "symbol": "TATACAP",
+   "tf": "15m",
+   "status": "FALLING",
+   "reason": "heading to the target",
+   "top": [
+    "2026-12-18 09:15",
+    348.7
+   ],
+   "r1": [
+    "2026-12-18 11:00",
+    337.5
+   ],
+   "target": 319.38,
+   "fib1_50": 334.04,
+   "last_close": 339.85,
+   "to_target_pct": -6.02
+  },
+  {
+   "symbol": "ADANIENSOL",
+   "tf": "15m",
+   "status": "FALLING",
+   "reason": "heading to the target",
+   "top": [
+    "2026-12-24 09:30",
+    1294.0
+   ],
+   "r1": [
+    "2026-12-24 12:30",
+    1238.9
+   ],
+   "target": 1149.76,
+   "fib1_50": 1221.88,
+   "last_close": 1224.5,
+   "to_target_pct": -6.1
+  },
+  {
+   "symbol": "URBANCO",
+   "tf": "15m",
+   "status": "FALLING",
+   "reason": "heading to the target",
+   "top": [
+    "2026-12-29 09:30",
+    207.9
+   ],
+   "r1": [
+    "2026-12-29 10:00",
+    199.8
+   ],
+   "target": 186.7,
+   "fib1_50": 197.3,
+   "last_close": 198.84,
+   "to_target_pct": -6.11
+  },
+  {
+   "symbol": "CANHLIFE",
+   "tf": "15m",
+   "status": "FALLING",
+   "reason": "heading to the target",
+   "top": [
+    "2026-12-15 09:45",
+    136.3
+   ],
+   "r1": [
+    "2026-12-15 13:15",
+    127.27
+   ],
+   "target": 112.66,
+   "fib1_50": 124.48,
+   "last_close": 120.0,
+   "to_target_pct": -6.12
   },
   {
    "symbol": "ELECON",
@@ -4319,62 +4069,44 @@
    ],
    "target": 375.77,
    "fib1_50": 427.74,
-   "last_close": 399.9,
-   "to_target_pct": -6.03
+   "last_close": 400.25,
+   "to_target_pct": -6.12
   },
   {
-   "symbol": "TRIDENT",
+   "symbol": "LENSKART",
    "tf": "15m",
    "status": "FALLING",
    "reason": "heading to the target",
    "top": [
-    "2026-12-15 09:15",
-    28.48
+    "2026-11-30 15:15",
+    747.0
    ],
    "r1": [
-    "2026-12-15 11:15",
-    26.0
+    "2026-12-01 11:15",
+    719.4
    ],
-   "target": 21.99,
-   "fib1_50": 25.23,
-   "last_close": 23.41,
-   "to_target_pct": -6.07
+   "target": 674.75,
+   "fib1_50": 710.87,
+   "last_close": 718.8,
+   "to_target_pct": -6.13
   },
   {
-   "symbol": "360ONE",
+   "symbol": "PRIVISCL",
    "tf": "15m",
    "status": "FALLING",
    "reason": "heading to the target",
    "top": [
     "2026-12-30 09:15",
-    1311.7
+    4214.0
    ],
    "r1": [
-    "2026-12-30 12:45",
-    1271.6
+    "2026-12-30 12:15",
+    4057.8
    ],
-   "target": 1206.73,
-   "fib1_50": 1259.21,
-   "last_close": 1284.9,
-   "to_target_pct": -6.08
-  },
-  {
-   "symbol": "HAVELLS",
-   "tf": "15m",
-   "status": "FALLING",
-   "reason": "heading to the target",
-   "top": [
-    "2026-12-31 09:15",
-    1058.8
-   ],
-   "r1": [
-    "2026-12-31 11:30",
-    1024.1
-   ],
-   "target": 967.96,
-   "fib1_50": 1013.38,
-   "last_close": 1030.8,
-   "to_target_pct": -6.1
+   "target": 3805.1,
+   "fib1_50": 4009.55,
+   "last_close": 4054.6,
+   "to_target_pct": -6.15
   },
   {
    "symbol": "RHIM",
@@ -4395,148 +4127,22 @@
    "to_target_pct": -6.15
   },
   {
-   "symbol": "ALKEM",
+   "symbol": "HAVELLS",
    "tf": "15m",
    "status": "FALLING",
    "reason": "heading to the target",
    "top": [
-    "2026-12-18 12:15",
-    5441.5
+    "2026-12-31 09:15",
+    1058.8
    ],
    "r1": [
-    "2026-12-21 09:30",
-    5249.5
+    "2026-12-31 11:30",
+    1024.1
    ],
-   "target": 4938.88,
-   "fib1_50": 5190.19,
-   "last_close": 5263.0,
-   "to_target_pct": -6.16
-  },
-  {
-   "symbol": "LENSKART",
-   "tf": "15m",
-   "status": "FALLING",
-   "reason": "heading to the target",
-   "top": [
-    "2026-11-30 15:15",
-    747.0
-   ],
-   "r1": [
-    "2026-12-01 11:15",
-    719.4
-   ],
-   "target": 674.75,
-   "fib1_50": 710.87,
-   "last_close": 719.05,
-   "to_target_pct": -6.16
-  },
-  {
-   "symbol": "PRIVISCL",
-   "tf": "15m",
-   "status": "FALLING",
-   "reason": "heading to the target",
-   "top": [
-    "2026-12-30 09:15",
-    4214.0
-   ],
-   "r1": [
-    "2026-12-30 12:15",
-    4057.8
-   ],
-   "target": 3805.1,
-   "fib1_50": 4009.55,
-   "last_close": 4055.8,
-   "to_target_pct": -6.18
-  },
-  {
-   "symbol": "ADANIENSOL",
-   "tf": "15m",
-   "status": "FALLING",
-   "reason": "heading to the target",
-   "top": [
-    "2026-12-24 09:30",
-    1294.0
-   ],
-   "r1": [
-    "2026-12-24 12:30",
-    1238.9
-   ],
-   "target": 1149.76,
-   "fib1_50": 1221.88,
-   "last_close": 1225.9,
-   "to_target_pct": -6.21
-  },
-  {
-   "symbol": "KPRMILL",
-   "tf": "15m",
-   "status": "FALLING",
-   "reason": "heading to the target",
-   "top": [
-    "2026-12-15 09:15",
-    1273.8
-   ],
-   "r1": [
-    "2026-12-15 09:30",
-    1229.1
-   ],
-   "target": 1156.78,
-   "fib1_50": 1215.29,
-   "last_close": 1233.4,
-   "to_target_pct": -6.21
-  },
-  {
-   "symbol": "CANFINHOME",
-   "tf": "15m",
-   "status": "FALLING",
-   "reason": "heading to the target",
-   "top": [
-    "2026-12-21 15:15",
-    787.05
-   ],
-   "r1": [
-    "2026-12-22 11:30",
-    747.0
-   ],
-   "target": 682.21,
-   "fib1_50": 734.63,
-   "last_close": 727.6,
-   "to_target_pct": -6.24
-  },
-  {
-   "symbol": "LUPIN",
-   "tf": "15m",
-   "status": "FALLING",
-   "reason": "heading to the target",
-   "top": [
-    "2026-12-21 09:15",
-    2275.0
-   ],
-   "r1": [
-    "2026-12-21 12:45",
-    2158.5
-   ],
-   "target": 1970.03,
-   "fib1_50": 2122.51,
-   "last_close": 2101.1,
-   "to_target_pct": -6.24
-  },
-  {
-   "symbol": "POLYCAB",
-   "tf": "15m",
-   "status": "FALLING",
-   "reason": "heading to the target",
-   "top": [
-    "2026-12-31 10:15",
-    7485.5
-   ],
-   "r1": [
-    "2026-12-31 10:45",
-    7255.0
-   ],
-   "target": 6882.1,
-   "fib1_50": 7183.8,
-   "last_close": 7343.0,
-   "to_target_pct": -6.28
+   "target": 967.96,
+   "fib1_50": 1013.38,
+   "last_close": 1031.6,
+   "to_target_pct": -6.17
   },
   {
    "symbol": "VEDL",
@@ -4553,80 +4159,98 @@
    ],
    "target": 213.34,
    "fib1_50": 222.41,
-   "last_close": 227.63,
-   "to_target_pct": -6.28
+   "last_close": 227.4,
+   "to_target_pct": -6.18
   },
   {
-   "symbol": "JINDALSTEL",
+   "symbol": "VOGL",
    "tf": "15m",
    "status": "FALLING",
    "reason": "heading to the target",
    "top": [
-    "2026-12-30 10:15",
-    1105.5
+    "2026-12-23 09:45",
+    25.66
    ],
    "r1": [
-    "2026-12-30 13:30",
-    1070.6
+    "2026-12-23 12:00",
+    24.28
    ],
-   "target": 1014.14,
-   "fib1_50": 1059.82,
-   "last_close": 1082.2,
-   "to_target_pct": -6.29
+   "target": 22.05,
+   "fib1_50": 23.85,
+   "last_close": 23.5,
+   "to_target_pct": -6.18
   },
   {
-   "symbol": "KPRMILL",
+   "symbol": "TRIDENT",
    "tf": "15m",
    "status": "FALLING",
    "reason": "heading to the target",
    "top": [
-    "2026-12-09 09:15",
-    1276.2
+    "2026-12-15 09:15",
+    28.48
    ],
    "r1": [
-    "2026-12-09 09:30",
-    1230.2
+    "2026-12-15 11:15",
+    26.0
    ],
-   "target": 1155.78,
-   "fib1_50": 1215.99,
-   "last_close": 1233.4,
-   "to_target_pct": -6.29
+   "target": 21.99,
+   "fib1_50": 25.23,
+   "last_close": 23.44,
+   "to_target_pct": -6.2
   },
   {
-   "symbol": "BAJFINANCE",
+   "symbol": "BEML",
    "tf": "15m",
    "status": "FALLING",
    "reason": "heading to the target",
    "top": [
-    "2026-12-30 09:45",
-    1114.1
+    "2026-12-22 09:15",
+    2467.9
    ],
    "r1": [
-    "2026-12-30 13:30",
-    1078.5
+    "2026-12-22 09:30",
+    2371.6
    ],
-   "target": 1020.91,
-   "fib1_50": 1067.5,
-   "last_close": 1089.6,
-   "to_target_pct": -6.3
+   "target": 2215.81,
+   "fib1_50": 2341.85,
+   "last_close": 2362.8,
+   "to_target_pct": -6.22
   },
   {
-   "symbol": "NYKAA",
+   "symbol": "ABCAPITAL",
    "tf": "15m",
    "status": "FALLING",
    "reason": "heading to the target",
    "top": [
-    "2026-12-18 15:15",
-    387.0
+    "2026-12-30 09:15",
+    415.85
    ],
    "r1": [
-    "2026-12-21 10:15",
-    375.7
+    "2026-12-30 12:15",
+    402.05
    ],
-   "target": 357.42,
-   "fib1_50": 372.21,
-   "last_close": 381.55,
-   "to_target_pct": -6.32
+   "target": 379.72,
+   "fib1_50": 397.79,
+   "last_close": 405.0,
+   "to_target_pct": -6.24
+  },
+  {
+   "symbol": "360ONE",
+   "tf": "15m",
+   "status": "FALLING",
+   "reason": "heading to the target",
+   "top": [
+    "2026-12-30 09:15",
+    1311.7
+   ],
+   "r1": [
+    "2026-12-30 12:45",
+    1271.6
+   ],
+   "target": 1206.73,
+   "fib1_50": 1259.21,
+   "last_close": 1287.2,
+   "to_target_pct": -6.25
   },
   {
    "symbol": "ACMESOLAR",
@@ -4643,43 +4267,97 @@
    ],
    "target": 384.16,
    "fib1_50": 402.68,
-   "last_close": 410.15,
-   "to_target_pct": -6.34
+   "last_close": 409.75,
+   "to_target_pct": -6.25
   },
   {
-   "symbol": "CHOLAFIN",
+   "symbol": "AAVAS",
    "tf": "15m",
    "status": "FALLING",
    "reason": "heading to the target",
    "top": [
-    "2026-12-30 10:00",
-    1764.2
+    "2026-11-20 10:45",
+    1134.0
    ],
    "r1": [
-    "2026-12-30 13:15",
-    1706.8
+    "2026-11-20 13:00",
+    1098.1
    ],
-   "target": 1613.94,
-   "fib1_50": 1689.07,
-   "last_close": 1724.2,
-   "to_target_pct": -6.39
+   "target": 1040.02,
+   "fib1_50": 1087.01,
+   "last_close": 1110.0,
+   "to_target_pct": -6.3
   },
   {
-   "symbol": "KEC",
+   "symbol": "ALKEM",
    "tf": "15m",
    "status": "FALLING",
    "reason": "heading to the target",
    "top": [
-    "2026-12-11 09:30",
-    330.65
+    "2026-12-18 12:15",
+    5441.5
    ],
    "r1": [
-    "2026-12-11 11:45",
-    309.6
+    "2026-12-21 09:30",
+    5249.5
    ],
-   "target": 275.55,
-   "fib1_50": 303.1,
-   "last_close": 294.35,
+   "target": 4938.88,
+   "fib1_50": 5190.19,
+   "last_close": 5271.0,
+   "to_target_pct": -6.3
+  },
+  {
+   "symbol": "JINDALSTEL",
+   "tf": "15m",
+   "status": "FALLING",
+   "reason": "heading to the target",
+   "top": [
+    "2026-12-30 10:15",
+    1105.5
+   ],
+   "r1": [
+    "2026-12-30 13:30",
+    1070.6
+   ],
+   "target": 1014.14,
+   "fib1_50": 1059.82,
+   "last_close": 1082.7,
+   "to_target_pct": -6.33
+  },
+  {
+   "symbol": "POLYCAB",
+   "tf": "15m",
+   "status": "FALLING",
+   "reason": "heading to the target",
+   "top": [
+    "2026-12-31 10:15",
+    7485.5
+   ],
+   "r1": [
+    "2026-12-31 10:45",
+    7255.0
+   ],
+   "target": 6882.1,
+   "fib1_50": 7183.8,
+   "last_close": 7351.0,
+   "to_target_pct": -6.38
+  },
+  {
+   "symbol": "LUPIN",
+   "tf": "15m",
+   "status": "FALLING",
+   "reason": "heading to the target",
+   "top": [
+    "2026-12-21 09:15",
+    2275.0
+   ],
+   "r1": [
+    "2026-12-21 12:45",
+    2158.5
+   ],
+   "target": 1970.03,
+   "fib1_50": 2122.51,
+   "last_close": 2104.5,
    "to_target_pct": -6.39
   },
   {
@@ -4701,6 +4379,78 @@
    "to_target_pct": -6.4
   },
   {
+   "symbol": "GALLANTT",
+   "tf": "15m",
+   "status": "FALLING",
+   "reason": "heading to the target",
+   "top": [
+    "2026-10-29 10:30",
+    581.5
+   ],
+   "r1": [
+    "2026-10-29 12:45",
+    544.55
+   ],
+   "target": 484.77,
+   "fib1_50": 533.14,
+   "last_close": 517.95,
+   "to_target_pct": -6.41
+  },
+  {
+   "symbol": "ANGELONE",
+   "tf": "15m",
+   "status": "FALLING",
+   "reason": "heading to the target",
+   "top": [
+    "2026-12-21 12:30",
+    406.4
+   ],
+   "r1": [
+    "2026-12-22 10:00",
+    390.3
+   ],
+   "target": 364.25,
+   "fib1_50": 385.33,
+   "last_close": 389.25,
+   "to_target_pct": -6.42
+  },
+  {
+   "symbol": "NYKAA",
+   "tf": "15m",
+   "status": "FALLING",
+   "reason": "heading to the target",
+   "top": [
+    "2026-12-18 15:15",
+    387.0
+   ],
+   "r1": [
+    "2026-12-21 10:15",
+    375.7
+   ],
+   "target": 357.42,
+   "fib1_50": 372.21,
+   "last_close": 382.0,
+   "to_target_pct": -6.43
+  },
+  {
+   "symbol": "KPRMILL",
+   "tf": "15m",
+   "status": "FALLING",
+   "reason": "heading to the target",
+   "top": [
+    "2026-12-15 09:15",
+    1273.8
+   ],
+   "r1": [
+    "2026-12-15 09:30",
+    1229.1
+   ],
+   "target": 1156.78,
+   "fib1_50": 1215.29,
+   "last_close": 1236.7,
+   "to_target_pct": -6.46
+  },
+  {
    "symbol": "JYOTICNC",
    "tf": "15m",
    "status": "FALLING",
@@ -4715,26 +4465,62 @@
    ],
    "target": 1124.49,
    "fib1_50": 1173.45,
-   "last_close": 1201.4,
-   "to_target_pct": -6.4
+   "last_close": 1202.4,
+   "to_target_pct": -6.48
   },
   {
-   "symbol": "FIRSTCRY",
+   "symbol": "BAJFINANCE",
    "tf": "15m",
    "status": "FALLING",
    "reason": "heading to the target",
    "top": [
-    "2026-12-28 09:15",
-    180.47
+    "2026-11-25 12:15",
+    1148.0
    ],
    "r1": [
-    "2026-12-28 11:00",
-    170.1
+    "2026-11-26 09:15",
+    1101.4
    ],
-   "target": 153.32,
-   "fib1_50": 166.9,
-   "last_close": 163.96,
-   "to_target_pct": -6.49
+   "target": 1026.01,
+   "fib1_50": 1087.01,
+   "last_close": 1097.5,
+   "to_target_pct": -6.51
+  },
+  {
+   "symbol": "KPRMILL",
+   "tf": "15m",
+   "status": "FALLING",
+   "reason": "heading to the target",
+   "top": [
+    "2026-12-09 09:15",
+    1276.2
+   ],
+   "r1": [
+    "2026-12-09 09:30",
+    1230.2
+   ],
+   "target": 1155.78,
+   "fib1_50": 1215.99,
+   "last_close": 1236.7,
+   "to_target_pct": -6.54
+  },
+  {
+   "symbol": "CANFINHOME",
+   "tf": "15m",
+   "status": "FALLING",
+   "reason": "heading to the target",
+   "top": [
+    "2026-12-21 15:15",
+    787.05
+   ],
+   "r1": [
+    "2026-12-22 11:30",
+    747.0
+   ],
+   "target": 682.21,
+   "fib1_50": 734.63,
+   "last_close": 730.1,
+   "to_target_pct": -6.56
   },
   {
    "symbol": "SONACOMS",
@@ -4751,116 +4537,8 @@
    ],
    "target": 950.79,
    "fib1_50": 989.79,
-   "last_close": 1016.75,
-   "to_target_pct": -6.49
-  },
-  {
-   "symbol": "COFORGE",
-   "tf": "15m",
-   "status": "FALLING",
-   "reason": "heading to the target",
-   "top": [
-    "2026-12-23 09:15",
-    2352.0
-   ],
-   "r1": [
-    "2026-12-23 12:00",
-    2257.7
-   ],
-   "target": 2105.14,
-   "fib1_50": 2228.57,
-   "last_close": 2252.2,
-   "to_target_pct": -6.53
-  },
-  {
-   "symbol": "HUDCO",
-   "tf": "15m",
-   "status": "FALLING",
-   "reason": "heading to the target",
-   "top": [
-    "2026-11-30 14:30",
-    163.0
-   ],
-   "r1": [
-    "2026-11-30 15:00",
-    153.31
-   ],
-   "target": 137.63,
-   "fib1_50": 150.32,
-   "last_close": 147.3,
+   "last_close": 1017.55,
    "to_target_pct": -6.56
-  },
-  {
-   "symbol": "HYUNDAI",
-   "tf": "15m",
-   "status": "FALLING",
-   "reason": "heading to the target",
-   "top": [
-    "2026-12-30 12:00",
-    1840.1
-   ],
-   "r1": [
-    "2026-12-31 09:15",
-    1779.0
-   ],
-   "target": 1680.15,
-   "fib1_50": 1760.13,
-   "last_close": 1798.2,
-   "to_target_pct": -6.56
-  },
-  {
-   "symbol": "BEML",
-   "tf": "15m",
-   "status": "FALLING",
-   "reason": "heading to the target",
-   "top": [
-    "2026-12-30 11:45",
-    2452.6
-   ],
-   "r1": [
-    "2026-12-31 09:15",
-    2352.1
-   ],
-   "target": 2189.51,
-   "fib1_50": 2321.06,
-   "last_close": 2344.1,
-   "to_target_pct": -6.59
-  },
-  {
-   "symbol": "PERSISTENT",
-   "tf": "15m",
-   "status": "FALLING",
-   "reason": "heading to the target",
-   "top": [
-    "2026-12-30 15:00",
-    6283.0
-   ],
-   "r1": [
-    "2026-12-31 11:45",
-    6061.0
-   ],
-   "target": 5701.85,
-   "fib1_50": 5992.42,
-   "last_close": 6105.0,
-   "to_target_pct": -6.6
-  },
-  {
-   "symbol": "VOGL",
-   "tf": "15m",
-   "status": "FALLING",
-   "reason": "heading to the target",
-   "top": [
-    "2026-12-23 09:45",
-    25.66
-   ],
-   "r1": [
-    "2026-12-23 12:00",
-    24.28
-   ],
-   "target": 22.05,
-   "fib1_50": 23.85,
-   "last_close": 23.62,
-   "to_target_pct": -6.66
   },
   {
    "symbol": "TVSMOTOR",
@@ -4877,242 +4555,8 @@
    ],
    "target": 4012.5,
    "fib1_50": 4187.5,
-   "last_close": 4300.0,
-   "to_target_pct": -6.69
-  },
-  {
-   "symbol": "CARBORUNIV",
-   "tf": "15m",
-   "status": "FALLING",
-   "reason": "heading to the target",
-   "top": [
-    "2026-12-30 10:15",
-    1041.3
-   ],
-   "r1": [
-    "2026-12-30 13:45",
-    1009.0
-   ],
-   "target": 956.74,
-   "fib1_50": 999.02,
-   "last_close": 1025.5,
-   "to_target_pct": -6.7
-  },
-  {
-   "symbol": "SHRIPISTON",
-   "tf": "15m",
-   "status": "FALLING",
-   "reason": "heading to the target",
-   "top": [
-    "2026-12-30 09:30",
-    4838.9
-   ],
-   "r1": [
-    "2026-12-30 12:00",
-    4669.1
-   ],
-   "target": 4394.4,
-   "fib1_50": 4616.65,
-   "last_close": 4710.7,
-   "to_target_pct": -6.71
-  },
-  {
-   "symbol": "JSWINFRA",
-   "tf": "15m",
-   "status": "FALLING",
-   "reason": "heading to the target",
-   "top": [
-    "2026-12-30 14:45",
-    337.1
-   ],
-   "r1": [
-    "2026-12-31 10:15",
-    324.65
-   ],
-   "target": 304.51,
-   "fib1_50": 320.8,
-   "last_close": 326.5,
-   "to_target_pct": -6.74
-  },
-  {
-   "symbol": "ABSLAMC",
-   "tf": "15m",
-   "status": "FALLING",
-   "reason": "heading to the target",
-   "top": [
-    "2026-12-30 09:45",
-    958.05
-   ],
-   "r1": [
-    "2026-12-30 12:30",
-    915.0
-   ],
-   "target": 845.35,
-   "fib1_50": 901.7,
-   "last_close": 906.5,
-   "to_target_pct": -6.75
-  },
-  {
-   "symbol": "GRSE",
-   "tf": "15m",
-   "status": "FALLING",
-   "reason": "heading to the target",
-   "top": [
-    "2026-12-30 09:15",
-    2163.9
-   ],
-   "r1": [
-    "2026-12-30 11:15",
-    2086.9
-   ],
-   "target": 1962.33,
-   "fib1_50": 2063.11,
-   "last_close": 2105.0,
-   "to_target_pct": -6.78
-  },
-  {
-   "symbol": "COHANCE",
-   "tf": "15m",
-   "status": "FALLING",
-   "reason": "heading to the target",
-   "top": [
-    "2026-12-24 09:15",
-    623.1
-   ],
-   "r1": [
-    "2026-12-24 09:30",
-    596.0
-   ],
-   "target": 552.16,
-   "fib1_50": 587.63,
-   "last_close": 592.35,
-   "to_target_pct": -6.79
-  },
-  {
-   "symbol": "STLTECH",
-   "tf": "15m",
-   "status": "FALLING",
-   "reason": "heading to the target",
-   "top": [
-    "2026-12-28 09:15",
-    602.9
-   ],
-   "r1": [
-    "2026-12-28 12:30",
-    576.0
-   ],
-   "target": 532.48,
-   "fib1_50": 567.69,
-   "last_close": 571.5,
-   "to_target_pct": -6.83
-  },
-  {
-   "symbol": "MOTILALOFS",
-   "tf": "15m",
-   "status": "FALLING",
-   "reason": "heading to the target",
-   "top": [
-    "2026-12-30 09:45",
-    1358.2
-   ],
-   "r1": [
-    "2026-12-30 13:30",
-    1318.9
-   ],
-   "target": 1255.32,
-   "fib1_50": 1306.76,
-   "last_close": 1347.6,
-   "to_target_pct": -6.85
-  },
-  {
-   "symbol": "SIGNATURE",
-   "tf": "15m",
-   "status": "FALLING",
-   "reason": "heading to the target",
-   "top": [
-    "2026-12-30 09:30",
-    813.9
-   ],
-   "r1": [
-    "2026-12-30 13:00",
-    784.55
-   ],
-   "target": 737.07,
-   "fib1_50": 775.48,
-   "last_close": 791.3,
-   "to_target_pct": -6.85
-  },
-  {
-   "symbol": "FRACTAL",
-   "tf": "15m",
-   "status": "FALLING",
-   "reason": "heading to the target",
-   "top": [
-    "2026-12-21 09:15",
-    872.5
-   ],
-   "r1": [
-    "2026-12-21 10:15",
-    839.45
-   ],
-   "target": 785.98,
-   "fib1_50": 829.24,
-   "last_close": 843.85,
-   "to_target_pct": -6.86
-  },
-  {
-   "symbol": "RADICO",
-   "tf": "15m",
-   "status": "FALLING",
-   "reason": "heading to the target",
-   "top": [
-    "2026-12-17 12:00",
-    4448.3
-   ],
-   "r1": [
-    "2026-12-18 09:30",
-    4291.5
-   ],
-   "target": 4037.83,
-   "fib1_50": 4243.06,
-   "last_close": 4335.0,
-   "to_target_pct": -6.86
-  },
-  {
-   "symbol": "SUNDARMFIN",
-   "tf": "15m",
-   "status": "FALLING",
-   "reason": "heading to the target",
-   "top": [
-    "2026-11-30 15:00",
-    4437.2
-   ],
-   "r1": [
-    "2026-11-30 15:15",
-    4171.4
-   ],
-   "target": 3741.39,
-   "fib1_50": 4089.29,
-   "last_close": 4017.6,
-   "to_target_pct": -6.88
-  },
-  {
-   "symbol": "GALLANTT",
-   "tf": "15m",
-   "status": "FALLING",
-   "reason": "heading to the target",
-   "top": [
-    "2026-10-29 10:30",
-    581.5
-   ],
-   "r1": [
-    "2026-10-29 12:45",
-    544.55
-   ],
-   "target": 484.77,
-   "fib1_50": 533.14,
-   "last_close": 520.65,
-   "to_target_pct": -6.89
+   "last_close": 4294.0,
+   "to_target_pct": -6.56
   },
   {
    "symbol": "PHOENIXLTD",
@@ -5129,80 +4573,278 @@
    ],
    "target": 2213.35,
    "fib1_50": 2340.57,
-   "last_close": 2377.7,
-   "to_target_pct": -6.91
+   "last_close": 2369.6,
+   "to_target_pct": -6.59
   },
   {
-   "symbol": "NHPC",
+   "symbol": "JSWINFRA",
    "tf": "15m",
    "status": "FALLING",
    "reason": "heading to the target",
    "top": [
-    "2026-11-05 09:15",
-    83.34
+    "2026-12-30 14:45",
+    337.1
    ],
    "r1": [
-    "2026-11-05 09:45",
-    78.82
+    "2026-12-31 10:15",
+    324.65
    ],
-   "target": 71.51,
-   "fib1_50": 77.42,
-   "last_close": 76.82,
+   "target": 304.51,
+   "fib1_50": 320.8,
+   "last_close": 326.1,
+   "to_target_pct": -6.62
+  },
+  {
+   "symbol": "PIRAMALFIN",
+   "tf": "15m",
+   "status": "FALLING",
+   "reason": "heading to the target",
+   "top": [
+    "2026-12-18 13:45",
+    1854.8
+   ],
+   "r1": [
+    "2026-12-21 09:30",
+    1784.6
+   ],
+   "target": 1671.03,
+   "fib1_50": 1762.92,
+   "last_close": 1789.4,
+   "to_target_pct": -6.62
+  },
+  {
+   "symbol": "COFORGE",
+   "tf": "15m",
+   "status": "FALLING",
+   "reason": "heading to the target",
+   "top": [
+    "2026-12-23 09:15",
+    2352.0
+   ],
+   "r1": [
+    "2026-12-23 12:00",
+    2257.7
+   ],
+   "target": 2105.14,
+   "fib1_50": 2228.57,
+   "last_close": 2255.2,
+   "to_target_pct": -6.65
+  },
+  {
+   "symbol": "HYUNDAI",
+   "tf": "15m",
+   "status": "FALLING",
+   "reason": "heading to the target",
+   "top": [
+    "2026-12-30 12:00",
+    1840.1
+   ],
+   "r1": [
+    "2026-12-31 09:15",
+    1779.0
+   ],
+   "target": 1680.15,
+   "fib1_50": 1760.13,
+   "last_close": 1800.2,
+   "to_target_pct": -6.67
+  },
+  {
+   "symbol": "FRACTAL",
+   "tf": "15m",
+   "status": "FALLING",
+   "reason": "heading to the target",
+   "top": [
+    "2026-12-21 09:15",
+    872.5
+   ],
+   "r1": [
+    "2026-12-21 10:15",
+    839.45
+   ],
+   "target": 785.98,
+   "fib1_50": 829.24,
+   "last_close": 842.35,
+   "to_target_pct": -6.69
+  },
+  {
+   "symbol": "PERSISTENT",
+   "tf": "15m",
+   "status": "FALLING",
+   "reason": "heading to the target",
+   "top": [
+    "2026-12-30 15:00",
+    6283.0
+   ],
+   "r1": [
+    "2026-12-31 11:45",
+    6061.0
+   ],
+   "target": 5701.85,
+   "fib1_50": 5992.42,
+   "last_close": 6111.5,
+   "to_target_pct": -6.7
+  },
+  {
+   "symbol": "KEC",
+   "tf": "15m",
+   "status": "FALLING",
+   "reason": "heading to the target",
+   "top": [
+    "2026-12-11 09:30",
+    330.65
+   ],
+   "r1": [
+    "2026-12-11 11:45",
+    309.6
+   ],
+   "target": 275.55,
+   "fib1_50": 303.1,
+   "last_close": 295.35,
+   "to_target_pct": -6.71
+  },
+  {
+   "symbol": "CHOLAFIN",
+   "tf": "15m",
+   "status": "FALLING",
+   "reason": "heading to the target",
+   "top": [
+    "2026-12-30 10:00",
+    1764.2
+   ],
+   "r1": [
+    "2026-12-30 13:15",
+    1706.8
+   ],
+   "target": 1613.94,
+   "fib1_50": 1689.07,
+   "last_close": 1730.9,
+   "to_target_pct": -6.76
+  },
+  {
+   "symbol": "ABSLAMC",
+   "tf": "15m",
+   "status": "FALLING",
+   "reason": "heading to the target",
+   "top": [
+    "2026-12-30 09:45",
+    958.05
+   ],
+   "r1": [
+    "2026-12-30 12:30",
+    915.0
+   ],
+   "target": 845.35,
+   "fib1_50": 901.7,
+   "last_close": 907.05,
+   "to_target_pct": -6.8
+  },
+  {
+   "symbol": "HUDCO",
+   "tf": "15m",
+   "status": "FALLING",
+   "reason": "heading to the target",
+   "top": [
+    "2026-11-30 14:30",
+    163.0
+   ],
+   "r1": [
+    "2026-11-30 15:00",
+    153.31
+   ],
+   "target": 137.63,
+   "fib1_50": 150.32,
+   "last_close": 147.68,
+   "to_target_pct": -6.8
+  },
+  {
+   "symbol": "MEESHO",
+   "tf": "15m",
+   "status": "FALLING",
+   "reason": "heading to the target",
+   "top": [
+    "2026-12-30 15:15",
+    276.0
+   ],
+   "r1": [
+    "2026-12-31 12:15",
+    266.1
+   ],
+   "target": 250.08,
+   "fib1_50": 263.04,
+   "last_close": 268.4,
+   "to_target_pct": -6.82
+  },
+  {
+   "symbol": "SIGNATURE",
+   "tf": "15m",
+   "status": "FALLING",
+   "reason": "heading to the target",
+   "top": [
+    "2026-12-30 09:30",
+    813.9
+   ],
+   "r1": [
+    "2026-12-30 13:00",
+    784.55
+   ],
+   "target": 737.07,
+   "fib1_50": 775.48,
+   "last_close": 791.15,
+   "to_target_pct": -6.84
+  },
+  {
+   "symbol": "COHANCE",
+   "tf": "15m",
+   "status": "FALLING",
+   "reason": "heading to the target",
+   "top": [
+    "2026-12-24 09:15",
+    623.1
+   ],
+   "r1": [
+    "2026-12-24 09:30",
+    596.0
+   ],
+   "target": 552.16,
+   "fib1_50": 587.63,
+   "last_close": 593.1,
+   "to_target_pct": -6.9
+  },
+  {
+   "symbol": "CARBORUNIV",
+   "tf": "15m",
+   "status": "FALLING",
+   "reason": "heading to the target",
+   "top": [
+    "2026-12-30 10:15",
+    1041.3
+   ],
+   "r1": [
+    "2026-12-30 13:45",
+    1009.0
+   ],
+   "target": 956.74,
+   "fib1_50": 999.02,
+   "last_close": 1027.9,
    "to_target_pct": -6.92
   },
   {
-   "symbol": "J&KBANK",
+   "symbol": "GRSE",
    "tf": "15m",
    "status": "FALLING",
    "reason": "heading to the target",
    "top": [
-    "2026-12-24 13:45",
-    139.78
+    "2026-12-30 09:15",
+    2163.9
    ],
    "r1": [
-    "2026-12-28 10:00",
-    133.75
+    "2026-12-30 11:15",
+    2086.9
    ],
-   "target": 123.99,
-   "fib1_50": 131.89,
-   "last_close": 133.29,
-   "to_target_pct": -6.97
-  },
-  {
-   "symbol": "BIOCON",
-   "tf": "15m",
-   "status": "FALLING",
-   "reason": "heading to the target",
-   "top": [
-    "2026-12-31 09:15",
-    440.85
-   ],
-   "r1": [
-    "2026-12-31 11:30",
-    424.5
-   ],
-   "target": 398.05,
-   "fib1_50": 419.45,
-   "last_close": 428.1,
-   "to_target_pct": -7.02
-  },
-  {
-   "symbol": "AAVAS",
-   "tf": "15m",
-   "status": "FALLING",
-   "reason": "heading to the target",
-   "top": [
-    "2026-12-10 13:45",
-    1132.4
-   ],
-   "r1": [
-    "2026-12-11 10:45",
-    1092.6
-   ],
-   "target": 1028.21,
-   "fib1_50": 1080.31,
-   "last_close": 1106.0,
-   "to_target_pct": -7.03
+   "target": 1962.33,
+   "fib1_50": 2063.11,
+   "last_close": 2108.4,
+   "to_target_pct": -6.93
   },
   {
    "symbol": "AEGISLOG",
@@ -5219,26 +4861,152 @@
    ],
    "target": 1506.61,
    "fib1_50": 1569.3,
-   "last_close": 1620.5,
-   "to_target_pct": -7.03
+   "last_close": 1619.1,
+   "to_target_pct": -6.95
   },
   {
-   "symbol": "ZENSARTECH",
+   "symbol": "BAJFINANCE",
    "tf": "15m",
    "status": "FALLING",
    "reason": "heading to the target",
    "top": [
-    "2026-12-22 09:15",
-    572.5
+    "2026-12-30 09:45",
+    1114.1
    ],
    "r1": [
-    "2026-12-22 11:45",
-    551.15
+    "2026-12-30 13:30",
+    1078.5
    ],
-   "target": 516.61,
-   "fib1_50": 544.56,
-   "last_close": 555.75,
+   "target": 1020.91,
+   "fib1_50": 1067.5,
+   "last_close": 1097.5,
+   "to_target_pct": -6.98
+  },
+  {
+   "symbol": "SHRIPISTON",
+   "tf": "15m",
+   "status": "FALLING",
+   "reason": "heading to the target",
+   "top": [
+    "2026-12-30 09:30",
+    4838.9
+   ],
+   "r1": [
+    "2026-12-30 12:00",
+    4669.1
+   ],
+   "target": 4394.4,
+   "fib1_50": 4616.65,
+   "last_close": 4725.0,
+   "to_target_pct": -7.0
+  },
+  {
+   "symbol": "FIRSTCRY",
+   "tf": "15m",
+   "status": "FALLING",
+   "reason": "heading to the target",
+   "top": [
+    "2026-12-28 09:15",
+    180.47
+   ],
+   "r1": [
+    "2026-12-28 11:00",
+    170.1
+   ],
+   "target": 153.32,
+   "fib1_50": 166.9,
+   "last_close": 164.88,
+   "to_target_pct": -7.01
+  },
+  {
+   "symbol": "STLTECH",
+   "tf": "15m",
+   "status": "FALLING",
+   "reason": "heading to the target",
+   "top": [
+    "2026-12-28 09:15",
+    602.9
+   ],
+   "r1": [
+    "2026-12-28 12:30",
+    576.0
+   ],
+   "target": 532.48,
+   "fib1_50": 567.69,
+   "last_close": 572.6,
+   "to_target_pct": -7.01
+  },
+  {
+   "symbol": "RADICO",
+   "tf": "15m",
+   "status": "FALLING",
+   "reason": "heading to the target",
+   "top": [
+    "2026-12-17 12:00",
+    4448.3
+   ],
+   "r1": [
+    "2026-12-18 09:30",
+    4291.5
+   ],
+   "target": 4037.83,
+   "fib1_50": 4243.06,
+   "last_close": 4342.5,
+   "to_target_pct": -7.02
+  },
+  {
+   "symbol": "SUNDARMFIN",
+   "tf": "15m",
+   "status": "FALLING",
+   "reason": "heading to the target",
+   "top": [
+    "2026-11-30 15:00",
+    4437.2
+   ],
+   "r1": [
+    "2026-11-30 15:15",
+    4171.4
+   ],
+   "target": 3741.39,
+   "fib1_50": 4089.29,
+   "last_close": 4024.2,
+   "to_target_pct": -7.03
+  },
+  {
+   "symbol": "J&KBANK",
+   "tf": "15m",
+   "status": "FALLING",
+   "reason": "heading to the target",
+   "top": [
+    "2026-12-24 13:45",
+    139.78
+   ],
+   "r1": [
+    "2026-12-28 10:00",
+    133.75
+   ],
+   "target": 123.99,
+   "fib1_50": 131.89,
+   "last_close": 133.39,
    "to_target_pct": -7.04
+  },
+  {
+   "symbol": "RBLBANK",
+   "tf": "15m",
+   "status": "FALLING",
+   "reason": "heading to the target",
+   "top": [
+    "2026-12-30 09:15",
+    417.15
+   ],
+   "r1": [
+    "2026-12-30 13:00",
+    402.9
+   ],
+   "target": 379.85,
+   "fib1_50": 398.5,
+   "last_close": 408.75,
+   "to_target_pct": -7.07
   },
   {
    "symbol": "TECHNOE",
@@ -5255,25 +5023,7 @@
    ],
    "target": 837.82,
    "fib1_50": 926.23,
-   "last_close": 901.35,
-   "to_target_pct": -7.05
-  },
-  {
-   "symbol": "ABBOTINDIA",
-   "tf": "15m",
-   "status": "FALLING",
-   "reason": "heading to the target",
-   "top": [
-    "2026-12-15 13:30",
-    27765.0
-   ],
-   "r1": [
-    "2026-12-16 09:45",
-    26870.0
-   ],
-   "target": 25422.07,
-   "fib1_50": 26593.53,
-   "last_close": 27355.0,
+   "last_close": 901.55,
    "to_target_pct": -7.07
   },
   {
@@ -5291,62 +5041,62 @@
    ],
    "target": 250.55,
    "fib1_50": 266.12,
-   "last_close": 269.65,
-   "to_target_pct": -7.08
+   "last_close": 269.75,
+   "to_target_pct": -7.12
   },
   {
-   "symbol": "CARBORUNIV",
+   "symbol": "ZENSARTECH",
    "tf": "15m",
    "status": "FALLING",
    "reason": "heading to the target",
    "top": [
-    "2026-12-11 09:15",
-    1184.5
+    "2026-12-22 09:15",
+    572.5
    ],
    "r1": [
-    "2026-12-11 12:00",
-    1096.0
+    "2026-12-22 11:45",
+    551.15
    ],
-   "target": 952.82,
-   "fib1_50": 1068.66,
-   "last_close": 1025.5,
-   "to_target_pct": -7.09
+   "target": 516.61,
+   "fib1_50": 544.56,
+   "last_close": 556.2,
+   "to_target_pct": -7.12
   },
   {
-   "symbol": "MEDANTA",
+   "symbol": "NHPC",
    "tf": "15m",
    "status": "FALLING",
    "reason": "heading to the target",
    "top": [
-    "2026-12-30 09:15",
-    1644.0
+    "2026-11-05 09:15",
+    83.34
    ],
    "r1": [
-    "2026-12-30 11:15",
-    1587.0
+    "2026-11-05 09:45",
+    78.82
    ],
-   "target": 1494.79,
-   "fib1_50": 1569.39,
-   "last_close": 1609.0,
-   "to_target_pct": -7.1
+   "target": 71.51,
+   "fib1_50": 77.42,
+   "last_close": 77.0,
+   "to_target_pct": -7.13
   },
   {
-   "symbol": "RBLBANK",
+   "symbol": "MOTILALOFS",
    "tf": "15m",
    "status": "FALLING",
    "reason": "heading to the target",
    "top": [
-    "2026-12-30 09:15",
-    417.15
+    "2026-12-30 09:45",
+    1358.2
    ],
    "r1": [
-    "2026-12-30 13:00",
-    402.9
+    "2026-12-30 13:30",
+    1318.9
    ],
-   "target": 379.85,
-   "fib1_50": 398.5,
-   "last_close": 408.9,
-   "to_target_pct": -7.11
+   "target": 1255.32,
+   "fib1_50": 1306.76,
+   "last_close": 1352.0,
+   "to_target_pct": -7.15
   },
   {
    "symbol": "ADANIGREEN",
@@ -5363,44 +5113,8 @@
    ],
    "target": 977.27,
    "fib1_50": 1038.14,
-   "last_close": 1052.2,
-   "to_target_pct": -7.12
-  },
-  {
-   "symbol": "WOCKPHARMA",
-   "tf": "15m",
-   "status": "FALLING",
-   "reason": "heading to the target",
-   "top": [
-    "2026-12-07 11:45",
-    2595.9
-   ],
-   "r1": [
-    "2026-12-08 09:15",
-    2386.0
-   ],
-   "target": 2046.42,
-   "fib1_50": 2321.16,
-   "last_close": 2203.8,
-   "to_target_pct": -7.14
-  },
-  {
-   "symbol": "GABRIEL",
-   "tf": "15m",
-   "status": "FALLING",
-   "reason": "heading to the target",
-   "top": [
-    "2026-12-30 15:00",
-    1539.7
-   ],
-   "r1": [
-    "2026-12-31 09:15",
-    1493.1
-   ],
-   "target": 1417.71,
-   "fib1_50": 1478.71,
-   "last_close": 1527.0,
-   "to_target_pct": -7.16
+   "last_close": 1052.7,
+   "to_target_pct": -7.17
   },
   {
    "symbol": "PTCIL",
@@ -5417,8 +5131,62 @@
    ],
    "target": 23342.2,
    "fib1_50": 24651.1,
-   "last_close": 25150.0,
+   "last_close": 25145.0,
+   "to_target_pct": -7.17
+  },
+  {
+   "symbol": "BIOCON",
+   "tf": "15m",
+   "status": "FALLING",
+   "reason": "heading to the target",
+   "top": [
+    "2026-12-31 09:15",
+    440.85
+   ],
+   "r1": [
+    "2026-12-31 11:30",
+    424.5
+   ],
+   "target": 398.05,
+   "fib1_50": 419.45,
+   "last_close": 428.9,
    "to_target_pct": -7.19
+  },
+  {
+   "symbol": "ABBOTINDIA",
+   "tf": "15m",
+   "status": "FALLING",
+   "reason": "heading to the target",
+   "top": [
+    "2026-12-15 13:30",
+    27765.0
+   ],
+   "r1": [
+    "2026-12-16 09:45",
+    26870.0
+   ],
+   "target": 25422.07,
+   "fib1_50": 26593.53,
+   "last_close": 27395.0,
+   "to_target_pct": -7.2
+  },
+  {
+   "symbol": "MEDANTA",
+   "tf": "15m",
+   "status": "FALLING",
+   "reason": "heading to the target",
+   "top": [
+    "2026-12-30 09:15",
+    1644.0
+   ],
+   "r1": [
+    "2026-12-30 11:15",
+    1587.0
+   ],
+   "target": 1494.79,
+   "fib1_50": 1569.39,
+   "last_close": 1611.3,
+   "to_target_pct": -7.23
   },
   {
    "symbol": "UNOMINDA",
@@ -5435,44 +5203,134 @@
    ],
    "target": 1294.98,
    "fib1_50": 1365.79,
-   "last_close": 1397.3,
-   "to_target_pct": -7.32
+   "last_close": 1396.8,
+   "to_target_pct": -7.29
   },
   {
-   "symbol": "RAINBOW",
+   "symbol": "CARBORUNIV",
+   "tf": "15m",
+   "status": "FALLING",
+   "reason": "heading to the target",
+   "top": [
+    "2026-12-11 09:15",
+    1184.5
+   ],
+   "r1": [
+    "2026-12-11 12:00",
+    1096.0
+   ],
+   "target": 952.82,
+   "fib1_50": 1068.66,
+   "last_close": 1027.9,
+   "to_target_pct": -7.3
+  },
+  {
+   "symbol": "BEML",
+   "tf": "15m",
+   "status": "FALLING",
+   "reason": "heading to the target",
+   "top": [
+    "2026-12-30 11:45",
+    2452.6
+   ],
+   "r1": [
+    "2026-12-31 09:15",
+    2352.1
+   ],
+   "target": 2189.51,
+   "fib1_50": 2321.06,
+   "last_close": 2362.8,
+   "to_target_pct": -7.33
+  },
+  {
+   "symbol": "SYRMA",
+   "tf": "15m",
+   "status": "FALLING",
+   "reason": "heading to the target",
+   "top": [
+    "2026-12-10 09:15",
+    1740.0
+   ],
+   "r1": [
+    "2026-12-10 13:00",
+    1651.0
+   ],
+   "target": 1507.02,
+   "fib1_50": 1623.51,
+   "last_close": 1626.3,
+   "to_target_pct": -7.33
+  },
+  {
+   "symbol": "GABRIEL",
+   "tf": "15m",
+   "status": "FALLING",
+   "reason": "heading to the target",
+   "top": [
+    "2026-12-30 15:00",
+    1539.7
+   ],
+   "r1": [
+    "2026-12-31 09:15",
+    1493.1
+   ],
+   "target": 1417.71,
+   "fib1_50": 1478.71,
+   "last_close": 1530.2,
+   "to_target_pct": -7.35
+  },
+  {
+   "symbol": "AAVAS",
+   "tf": "15m",
+   "status": "FALLING",
+   "reason": "heading to the target",
+   "top": [
+    "2026-12-10 13:45",
+    1132.4
+   ],
+   "r1": [
+    "2026-12-11 10:45",
+    1092.6
+   ],
+   "target": 1028.21,
+   "fib1_50": 1080.31,
+   "last_close": 1110.0,
+   "to_target_pct": -7.37
+  },
+  {
+   "symbol": "EMCURE",
+   "tf": "15m",
+   "status": "FALLING",
+   "reason": "heading to the target",
+   "top": [
+    "2026-12-30 14:45",
+    2274.4
+   ],
+   "r1": [
+    "2026-12-31 12:15",
+    2180.0
+   ],
+   "target": 2027.28,
+   "fib1_50": 2150.84,
+   "last_close": 2190.2,
+   "to_target_pct": -7.44
+  },
+  {
+   "symbol": "JKCEMENT",
    "tf": "15m",
    "status": "FALLING",
    "reason": "heading to the target",
    "top": [
     "2026-12-30 09:15",
-    1325.0
+    5189.5
    ],
    "r1": [
     "2026-12-30 12:00",
-    1281.1
+    4963.0
    ],
-   "target": 1210.08,
-   "fib1_50": 1267.54,
-   "last_close": 1306.6,
-   "to_target_pct": -7.39
-  },
-  {
-   "symbol": "GLAXO",
-   "tf": "15m",
-   "status": "FALLING",
-   "reason": "heading to the target",
-   "top": [
-    "2026-12-29 13:15",
-    2976.1
-   ],
-   "r1": [
-    "2026-12-29 14:45",
-    2863.5
-   ],
-   "target": 2681.34,
-   "fib1_50": 2828.72,
-   "last_close": 2896.4,
-   "to_target_pct": -7.43
+   "target": 4596.57,
+   "fib1_50": 4893.03,
+   "last_close": 4966.0,
+   "to_target_pct": -7.44
   },
   {
    "symbol": "DIVISLAB",
@@ -5489,26 +5347,44 @@
    ],
    "target": 11978.63,
    "fib1_50": 12638.31,
-   "last_close": 12950.0,
-   "to_target_pct": -7.5
+   "last_close": 12943.0,
+   "to_target_pct": -7.45
   },
   {
-   "symbol": "SHYAMMETL",
+   "symbol": "WOCKPHARMA",
    "tf": "15m",
    "status": "FALLING",
    "reason": "heading to the target",
    "top": [
-    "2026-12-30 12:30",
-    1298.8
+    "2026-12-07 11:45",
+    2595.9
    ],
    "r1": [
-    "2026-12-30 15:15",
-    1245.4
+    "2026-12-08 09:15",
+    2386.0
    ],
-   "target": 1159.01,
-   "fib1_50": 1228.9,
-   "last_close": 1253.9,
-   "to_target_pct": -7.57
+   "target": 2046.42,
+   "fib1_50": 2321.16,
+   "last_close": 2212.7,
+   "to_target_pct": -7.51
+  },
+  {
+   "symbol": "GLAXO",
+   "tf": "15m",
+   "status": "FALLING",
+   "reason": "heading to the target",
+   "top": [
+    "2026-12-29 13:15",
+    2976.1
+   ],
+   "r1": [
+    "2026-12-29 14:45",
+    2863.5
+   ],
+   "target": 2681.34,
+   "fib1_50": 2828.72,
+   "last_close": 2900.0,
+   "to_target_pct": -7.54
   },
   {
    "symbol": "POONAWALLA",
@@ -5525,8 +5401,26 @@
    ],
    "target": 483.36,
    "fib1_50": 509.93,
-   "last_close": 523.0,
-   "to_target_pct": -7.58
+   "last_close": 522.75,
+   "to_target_pct": -7.54
+  },
+  {
+   "symbol": "SHYAMMETL",
+   "tf": "15m",
+   "status": "FALLING",
+   "reason": "heading to the target",
+   "top": [
+    "2026-12-30 12:30",
+    1298.8
+   ],
+   "r1": [
+    "2026-12-30 15:15",
+    1245.4
+   ],
+   "target": 1159.01,
+   "fib1_50": 1228.9,
+   "last_close": 1253.8,
+   "to_target_pct": -7.56
   },
   {
    "symbol": "INDHOTEL",
@@ -5543,25 +5437,43 @@
    ],
    "target": 849.76,
    "fib1_50": 890.2,
-   "last_close": 919.55,
+   "last_close": 919.6,
    "to_target_pct": -7.59
   },
   {
-   "symbol": "WOCKPHARMA",
+   "symbol": "HONASA",
+   "tf": "15m",
+   "status": "FALLING",
+   "reason": "heading to the target",
+   "top": [
+    "2026-12-31 09:15",
+    581.3
+   ],
+   "r1": [
+    "2026-12-31 09:45",
+    559.05
+   ],
+   "target": 523.05,
+   "fib1_50": 552.18,
+   "last_close": 566.05,
+   "to_target_pct": -7.6
+  },
+  {
+   "symbol": "RAINBOW",
    "tf": "15m",
    "status": "FALLING",
    "reason": "heading to the target",
    "top": [
     "2026-12-30 09:15",
-    2358.0
+    1325.0
    ],
    "r1": [
-    "2026-12-30 11:45",
-    2235.0
+    "2026-12-30 12:00",
+    1281.1
    ],
-   "target": 2036.01,
-   "fib1_50": 2197.01,
-   "last_close": 2203.8,
+   "target": 1210.08,
+   "fib1_50": 1267.54,
+   "last_close": 1309.7,
    "to_target_pct": -7.61
   },
   {
@@ -5579,116 +5491,8 @@
    ],
    "target": 3118.74,
    "fib1_50": 3276.07,
-   "last_close": 3378.6,
-   "to_target_pct": -7.69
-  },
-  {
-   "symbol": "NATCOPHARM",
-   "tf": "15m",
-   "status": "FALLING",
-   "reason": "heading to the target",
-   "top": [
-    "2026-12-23 09:30",
-    898.45
-   ],
-   "r1": [
-    "2026-12-23 12:15",
-    861.95
-   ],
-   "target": 802.9,
-   "fib1_50": 850.68,
-   "last_close": 870.0,
-   "to_target_pct": -7.71
-  },
-  {
-   "symbol": "PIRAMALFIN",
-   "tf": "15m",
-   "status": "FALLING",
-   "reason": "heading to the target",
-   "top": [
-    "2026-12-30 09:15",
-    1820.0
-   ],
-   "r1": [
-    "2026-12-30 13:00",
-    1750.1
-   ],
-   "target": 1637.02,
-   "fib1_50": 1728.51,
-   "last_close": 1774.7,
-   "to_target_pct": -7.76
-  },
-  {
-   "symbol": "CDSL",
-   "tf": "15m",
-   "status": "FALLING",
-   "reason": "heading to the target",
-   "top": [
-    "2026-12-30 09:45",
-    1360.3
-   ],
-   "r1": [
-    "2026-12-30 13:15",
-    1308.0
-   ],
-   "target": 1223.39,
-   "fib1_50": 1291.84,
-   "last_close": 1327.0,
-   "to_target_pct": -7.81
-  },
-  {
-   "symbol": "CROMPTON",
-   "tf": "15m",
-   "status": "FALLING",
-   "reason": "heading to the target",
-   "top": [
-    "2026-12-21 09:15",
-    228.64
-   ],
-   "r1": [
-    "2026-12-21 09:30",
-    216.0
-   ],
-   "target": 195.55,
-   "fib1_50": 212.1,
-   "last_close": 212.17,
-   "to_target_pct": -7.83
-  },
-  {
-   "symbol": "INOXINDIA",
-   "tf": "15m",
-   "status": "FALLING",
-   "reason": "heading to the target",
-   "top": [
-    "2026-12-21 13:15",
-    2782.0
-   ],
-   "r1": [
-    "2026-12-22 09:45",
-    2639.2
-   ],
-   "target": 2408.18,
-   "fib1_50": 2595.09,
-   "last_close": 2614.1,
-   "to_target_pct": -7.88
-  },
-  {
-   "symbol": "NAM-INDIA",
-   "tf": "15m",
-   "status": "FALLING",
-   "reason": "heading to the target",
-   "top": [
-    "2026-12-30 10:15",
-    998.0
-   ],
-   "r1": [
-    "2026-12-30 13:45",
-    960.2
-   ],
-   "target": 899.05,
-   "fib1_50": 948.52,
-   "last_close": 976.1,
-   "to_target_pct": -7.89
+   "last_close": 3382.4,
+   "to_target_pct": -7.8
   },
   {
    "symbol": "CLEANMAX",
@@ -5705,44 +5509,26 @@
    ],
    "target": 1187.12,
    "fib1_50": 1263.56,
-   "last_close": 1289.6,
-   "to_target_pct": -7.95
+   "last_close": 1288.6,
+   "to_target_pct": -7.88
   },
   {
-   "symbol": "SYRMA",
+   "symbol": "CROMPTON",
    "tf": "15m",
    "status": "FALLING",
    "reason": "heading to the target",
    "top": [
-    "2026-12-10 09:15",
-    1740.0
+    "2026-12-21 09:15",
+    228.64
    ],
    "r1": [
-    "2026-12-10 13:00",
-    1651.0
+    "2026-12-21 09:30",
+    216.0
    ],
-   "target": 1507.02,
-   "fib1_50": 1623.51,
-   "last_close": 1637.2,
-   "to_target_pct": -7.95
-  },
-  {
-   "symbol": "HONASA",
-   "tf": "15m",
-   "status": "FALLING",
-   "reason": "heading to the target",
-   "top": [
-    "2026-12-31 09:15",
-    581.3
-   ],
-   "r1": [
-    "2026-12-31 09:45",
-    559.05
-   ],
-   "target": 523.05,
-   "fib1_50": 552.18,
-   "last_close": 568.65,
-   "to_target_pct": -8.02
+   "target": 195.55,
+   "fib1_50": 212.1,
+   "last_close": 212.37,
+   "to_target_pct": -7.92
   },
   {
    "symbol": "DEVYANI",
@@ -5759,62 +5545,62 @@
    ],
    "target": 109.12,
    "fib1_50": 115.01,
-   "last_close": 118.65,
-   "to_target_pct": -8.03
+   "last_close": 118.5,
+   "to_target_pct": -7.92
   },
   {
-   "symbol": "TEJASNET",
+   "symbol": "NATCOPHARM",
    "tf": "15m",
    "status": "FALLING",
    "reason": "heading to the target",
    "top": [
-    "2026-12-31 09:15",
-    408.85
+    "2026-12-23 09:30",
+    898.45
    ],
    "r1": [
-    "2026-12-31 11:45",
-    391.6
+    "2026-12-23 12:15",
+    861.95
    ],
-   "target": 363.69,
-   "fib1_50": 386.27,
-   "last_close": 395.55,
-   "to_target_pct": -8.05
+   "target": 802.9,
+   "fib1_50": 850.68,
+   "last_close": 872.1,
+   "to_target_pct": -7.93
   },
   {
-   "symbol": "WELSPUNLIV",
-   "tf": "15m",
-   "status": "FALLING",
-   "reason": "heading to the target",
-   "top": [
-    "2026-12-30 10:15",
-    280.0
-   ],
-   "r1": [
-    "2026-12-30 14:00",
-    266.6
-   ],
-   "target": 244.92,
-   "fib1_50": 262.46,
-   "last_close": 266.35,
-   "to_target_pct": -8.05
-  },
-  {
-   "symbol": "JKCEMENT",
+   "symbol": "WOCKPHARMA",
    "tf": "15m",
    "status": "FALLING",
    "reason": "heading to the target",
    "top": [
     "2026-12-30 09:15",
-    5189.5
+    2358.0
    ],
    "r1": [
-    "2026-12-30 12:00",
-    4963.0
+    "2026-12-30 11:45",
+    2235.0
    ],
-   "target": 4596.57,
-   "fib1_50": 4893.03,
-   "last_close": 5000.0,
-   "to_target_pct": -8.07
+   "target": 2036.01,
+   "fib1_50": 2197.01,
+   "last_close": 2212.7,
+   "to_target_pct": -7.99
+  },
+  {
+   "symbol": "CDSL",
+   "tf": "15m",
+   "status": "FALLING",
+   "reason": "heading to the target",
+   "top": [
+    "2026-12-30 09:45",
+    1360.3
+   ],
+   "r1": [
+    "2026-12-30 13:15",
+    1308.0
+   ],
+   "target": 1223.39,
+   "fib1_50": 1291.84,
+   "last_close": 1329.7,
+   "to_target_pct": -8.0
   },
   {
    "symbol": "RBLBANK",
@@ -5831,44 +5617,26 @@
    ],
    "target": 375.76,
    "fib1_50": 400.1,
-   "last_close": 408.9,
-   "to_target_pct": -8.1
+   "last_close": 408.75,
+   "to_target_pct": -8.07
   },
   {
-   "symbol": "IPCALAB",
+   "symbol": "NAM-INDIA",
    "tf": "15m",
    "status": "FALLING",
    "reason": "heading to the target",
    "top": [
-    "2026-12-30 14:30",
-    1877.3
+    "2026-12-30 10:15",
+    998.0
    ],
    "r1": [
-    "2026-12-31 11:30",
-    1791.6
+    "2026-12-30 13:45",
+    960.2
    ],
-   "target": 1652.95,
-   "fib1_50": 1765.13,
-   "last_close": 1798.9,
-   "to_target_pct": -8.11
-  },
-  {
-   "symbol": "PINELABS",
-   "tf": "15m",
-   "status": "FALLING",
-   "reason": "heading to the target",
-   "top": [
-    "2026-12-23 12:45",
-    164.19
-   ],
-   "r1": [
-    "2026-12-24 09:15",
-    155.51
-   ],
-   "target": 141.47,
-   "fib1_50": 152.83,
-   "last_close": 154.05,
-   "to_target_pct": -8.17
+   "target": 899.05,
+   "fib1_50": 948.52,
+   "last_close": 978.45,
+   "to_target_pct": -8.12
   },
   {
    "symbol": "EMAMILTD",
@@ -5885,26 +5653,26 @@
    ],
    "target": 394.96,
    "fib1_50": 421.0,
-   "last_close": 430.15,
-   "to_target_pct": -8.18
+   "last_close": 430.1,
+   "to_target_pct": -8.17
   },
   {
-   "symbol": "ZFCVINDIA",
+   "symbol": "IPCALAB",
    "tf": "15m",
    "status": "FALLING",
    "reason": "heading to the target",
    "top": [
-    "2026-12-29 15:00",
-    2002.9
+    "2026-12-30 14:30",
+    1877.3
    ],
    "r1": [
-    "2026-12-30 11:00",
-    1916.0
+    "2026-12-31 11:30",
+    1791.6
    ],
-   "target": 1775.41,
-   "fib1_50": 1889.16,
-   "last_close": 1933.7,
-   "to_target_pct": -8.19
+   "target": 1652.95,
+   "fib1_50": 1765.13,
+   "last_close": 1800.0,
+   "to_target_pct": -8.17
   },
   {
    "symbol": "BALRAMCHIN",
@@ -5921,25 +5689,7 @@
    ],
    "target": 614.8,
    "fib1_50": 658.65,
-   "last_close": 669.8,
-   "to_target_pct": -8.21
-  },
-  {
-   "symbol": "ABB",
-   "tf": "15m",
-   "status": "FALLING",
-   "reason": "heading to the target",
-   "top": [
-    "2026-12-17 10:00",
-    7808.0
-   ],
-   "r1": [
-    "2026-12-17 13:00",
-    7447.5
-   ],
-   "target": 6864.28,
-   "fib1_50": 7336.14,
-   "last_close": 7480.5,
+   "last_close": 670.0,
    "to_target_pct": -8.24
   },
   {
@@ -5957,44 +5707,98 @@
    ],
    "target": 198.02,
    "fib1_50": 210.78,
-   "last_close": 215.79,
-   "to_target_pct": -8.24
+   "last_close": 215.83,
+   "to_target_pct": -8.25
   },
   {
-   "symbol": "AIAENG",
+   "symbol": "PINELABS",
    "tf": "15m",
    "status": "FALLING",
    "reason": "heading to the target",
    "top": [
-    "2026-12-29 15:15",
-    3170.0
+    "2026-12-23 12:45",
+    164.19
    ],
    "r1": [
-    "2026-12-30 11:45",
-    3042.0
+    "2026-12-24 09:15",
+    155.51
    ],
-   "target": 2834.92,
-   "fib1_50": 3002.46,
-   "last_close": 3091.5,
-   "to_target_pct": -8.3
+   "target": 141.47,
+   "fib1_50": 152.83,
+   "last_close": 154.23,
+   "to_target_pct": -8.27
   },
   {
-   "symbol": "COHANCE",
+   "symbol": "WELSPUNLIV",
    "tf": "15m",
    "status": "FALLING",
    "reason": "heading to the target",
    "top": [
-    "2026-12-30 10:30",
-    607.4
+    "2026-12-30 10:15",
+    280.0
    ],
    "r1": [
-    "2026-12-30 13:00",
-    582.85
+    "2026-12-30 14:00",
+    266.6
    ],
-   "target": 543.13,
-   "fib1_50": 575.27,
-   "last_close": 592.35,
+   "target": 244.92,
+   "fib1_50": 262.46,
+   "last_close": 267.0,
+   "to_target_pct": -8.27
+  },
+  {
+   "symbol": "ABB",
+   "tf": "15m",
+   "status": "FALLING",
+   "reason": "heading to the target",
+   "top": [
+    "2026-12-17 10:00",
+    7808.0
+   ],
+   "r1": [
+    "2026-12-17 13:00",
+    7447.5
+   ],
+   "target": 6864.28,
+   "fib1_50": 7336.14,
+   "last_close": 7484.0,
+   "to_target_pct": -8.28
+  },
+  {
+   "symbol": "ZFCVINDIA",
+   "tf": "15m",
+   "status": "FALLING",
+   "reason": "heading to the target",
+   "top": [
+    "2026-12-29 15:00",
+    2002.9
+   ],
+   "r1": [
+    "2026-12-30 11:00",
+    1916.0
+   ],
+   "target": 1775.41,
+   "fib1_50": 1889.16,
+   "last_close": 1936.4,
    "to_target_pct": -8.31
+  },
+  {
+   "symbol": "TEJASNET",
+   "tf": "15m",
+   "status": "FALLING",
+   "reason": "heading to the target",
+   "top": [
+    "2026-12-31 09:15",
+    408.85
+   ],
+   "r1": [
+    "2026-12-31 11:45",
+    391.6
+   ],
+   "target": 363.69,
+   "fib1_50": 386.27,
+   "last_close": 396.7,
+   "to_target_pct": -8.32
   },
   {
    "symbol": "GRAVITA",
@@ -6011,44 +5815,8 @@
    ],
    "target": 1231.9,
    "fib1_50": 1311.35,
-   "last_close": 1345.0,
-   "to_target_pct": -8.41
-  },
-  {
-   "symbol": "APTUS",
-   "tf": "15m",
-   "status": "FALLING",
-   "reason": "heading to the target",
-   "top": [
-    "2026-12-30 10:15",
-    166.58
-   ],
-   "r1": [
-    "2026-12-30 13:45",
-    159.52
-   ],
-   "target": 148.1,
-   "fib1_50": 157.34,
-   "last_close": 161.74,
-   "to_target_pct": -8.43
-  },
-  {
-   "symbol": "SAGILITY",
-   "tf": "15m",
-   "status": "FALLING",
-   "reason": "heading to the target",
-   "top": [
-    "2026-12-30 10:00",
-    40.84
-   ],
-   "r1": [
-    "2026-12-30 13:45",
-    39.25
-   ],
-   "target": 36.68,
-   "fib1_50": 38.76,
-   "last_close": 40.07,
-   "to_target_pct": -8.47
+   "last_close": 1344.3,
+   "to_target_pct": -8.36
   },
   {
    "symbol": "CRAFTSMAN",
@@ -6065,98 +5833,44 @@
    ],
    "target": 12721.23,
    "fib1_50": 13557.61,
-   "last_close": 13907.0,
-   "to_target_pct": -8.53
+   "last_close": 13890.0,
+   "to_target_pct": -8.41
   },
   {
-   "symbol": "MTARTECH",
+   "symbol": "COHANCE",
    "tf": "15m",
    "status": "FALLING",
    "reason": "heading to the target",
    "top": [
-    "2026-12-02 09:15",
-    7497.0
-   ],
-   "r1": [
-    "2026-12-02 09:30",
-    7075.0
-   ],
-   "target": 6392.29,
-   "fib1_50": 6944.64,
-   "last_close": 6988.5,
-   "to_target_pct": -8.53
-  },
-  {
-   "symbol": "SWIGGY",
-   "tf": "15m",
-   "status": "FALLING",
-   "reason": "heading to the target",
-   "top": [
-    "2026-12-16 14:30",
-    222.78
-   ],
-   "r1": [
-    "2026-12-17 10:30",
-    207.63
-   ],
-   "target": 183.12,
-   "fib1_50": 202.95,
-   "last_close": 200.35,
-   "to_target_pct": -8.6
-  },
-  {
-   "symbol": "JBMA",
-   "tf": "15m",
-   "status": "FALLING",
-   "reason": "heading to the target",
-   "top": [
-    "2026-12-24 09:15",
-    508.25
-   ],
-   "r1": [
-    "2026-12-24 10:15",
-    464.3
-   ],
-   "target": 393.2,
-   "fib1_50": 450.72,
-   "last_close": 430.3,
-   "to_target_pct": -8.62
-  },
-  {
-   "symbol": "KPRMILL",
-   "tf": "15m",
-   "status": "FALLING",
-   "reason": "heading to the target",
-   "top": [
-    "2026-12-30 14:45",
-    1255.8
-   ],
-   "r1": [
-    "2026-12-31 09:30",
-    1206.2
-   ],
-   "target": 1125.96,
-   "fib1_50": 1190.88,
-   "last_close": 1233.4,
-   "to_target_pct": -8.71
-  },
-  {
-   "symbol": "NAVA",
-   "tf": "15m",
-   "status": "FALLING",
-   "reason": "heading to the target",
-   "top": [
-    "2026-12-30 09:15",
-    528.95
+    "2026-12-30 10:30",
+    607.4
    ],
    "r1": [
     "2026-12-30 13:00",
-    505.35
+    582.85
    ],
-   "target": 467.17,
-   "fib1_50": 498.06,
-   "last_close": 512.15,
-   "to_target_pct": -8.78
+   "target": 543.13,
+   "fib1_50": 575.27,
+   "last_close": 593.1,
+   "to_target_pct": -8.42
+  },
+  {
+   "symbol": "INOXINDIA",
+   "tf": "15m",
+   "status": "FALLING",
+   "reason": "heading to the target",
+   "top": [
+    "2026-12-21 13:15",
+    2782.0
+   ],
+   "r1": [
+    "2026-12-22 09:45",
+    2639.2
+   ],
+   "target": 2408.18,
+   "fib1_50": 2595.09,
+   "last_close": 2630.9,
+   "to_target_pct": -8.47
   },
   {
    "symbol": "PWL",
@@ -6173,80 +5887,80 @@
    ],
    "target": 130.45,
    "fib1_50": 139.65,
-   "last_close": 143.06,
-   "to_target_pct": -8.82
+   "last_close": 142.6,
+   "to_target_pct": -8.52
   },
   {
-   "symbol": "FORTIS",
+   "symbol": "PIRAMALFIN",
    "tf": "15m",
    "status": "FALLING",
    "reason": "heading to the target",
    "top": [
-    "2026-12-30 09:30",
-    931.95
+    "2026-12-30 09:15",
+    1820.0
    ],
    "r1": [
-    "2026-12-30 12:15",
-    890.0
+    "2026-12-30 13:00",
+    1750.1
    ],
-   "target": 822.13,
-   "fib1_50": 877.04,
-   "last_close": 901.8,
-   "to_target_pct": -8.83
+   "target": 1637.02,
+   "fib1_50": 1728.51,
+   "last_close": 1789.4,
+   "to_target_pct": -8.52
   },
   {
-   "symbol": "PETRONET",
+   "symbol": "MTARTECH",
    "tf": "15m",
    "status": "FALLING",
    "reason": "heading to the target",
    "top": [
-    "2026-12-30 15:00",
-    346.9
+    "2026-12-02 09:15",
+    7497.0
    ],
    "r1": [
-    "2026-12-31 09:15",
-    331.3
+    "2026-12-02 09:30",
+    7075.0
    ],
-   "target": 306.06,
-   "fib1_50": 326.48,
-   "last_close": 335.7,
-   "to_target_pct": -8.83
+   "target": 6392.29,
+   "fib1_50": 6944.64,
+   "last_close": 6990.0,
+   "to_target_pct": -8.55
   },
   {
-   "symbol": "NUVOCO",
+   "symbol": "JBMA",
    "tf": "15m",
    "status": "FALLING",
    "reason": "heading to the target",
    "top": [
-    "2026-12-30 10:00",
-    349.0
+    "2026-12-24 09:15",
+    508.25
    ],
    "r1": [
-    "2026-12-30 13:30",
-    333.0
+    "2026-12-24 10:15",
+    464.3
    ],
-   "target": 307.12,
-   "fib1_50": 328.06,
-   "last_close": 337.0,
-   "to_target_pct": -8.87
+   "target": 393.2,
+   "fib1_50": 450.72,
+   "last_close": 430.15,
+   "to_target_pct": -8.59
   },
   {
-   "symbol": "ACE",
+   "symbol": "APTUS",
    "tf": "15m",
    "status": "FALLING",
    "reason": "heading to the target",
    "top": [
-    "2026-12-30 10:30",
-    1362.6
+    "2026-12-30 10:15",
+    166.58
    ],
    "r1": [
-    "2026-12-30 13:30",
-    1300.6
+    "2026-12-30 13:45",
+    159.52
    ],
-   "target": 1200.3,
-   "fib1_50": 1281.45,
-   "last_close": 1317.7,
-   "to_target_pct": -8.91
+   "target": 148.1,
+   "fib1_50": 157.34,
+   "last_close": 162.03,
+   "to_target_pct": -8.6
   },
   {
    "symbol": "WELCORP",
@@ -6263,25 +5977,79 @@
    ],
    "target": 2125.45,
    "fib1_50": 2262.63,
-   "last_close": 2334.0,
-   "to_target_pct": -8.94
+   "last_close": 2328.1,
+   "to_target_pct": -8.7
   },
   {
-   "symbol": "VIJAYA",
+   "symbol": "AIAENG",
    "tf": "15m",
    "status": "FALLING",
    "reason": "heading to the target",
    "top": [
-    "2026-12-24 15:15",
-    1619.0
+    "2026-12-29 15:15",
+    3170.0
    ],
    "r1": [
-    "2026-12-28 12:45",
-    1553.3
+    "2026-12-30 11:45",
+    3042.0
    ],
-   "target": 1447.01,
-   "fib1_50": 1533.01,
-   "last_close": 1589.3,
+   "target": 2834.92,
+   "fib1_50": 3002.46,
+   "last_close": 3105.7,
+   "to_target_pct": -8.72
+  },
+  {
+   "symbol": "SAGILITY",
+   "tf": "15m",
+   "status": "FALLING",
+   "reason": "heading to the target",
+   "top": [
+    "2026-12-30 10:00",
+    40.84
+   ],
+   "r1": [
+    "2026-12-30 13:45",
+    39.25
+   ],
+   "target": 36.68,
+   "fib1_50": 38.76,
+   "last_close": 40.22,
+   "to_target_pct": -8.81
+  },
+  {
+   "symbol": "PETRONET",
+   "tf": "15m",
+   "status": "FALLING",
+   "reason": "heading to the target",
+   "top": [
+    "2026-12-30 15:00",
+    346.9
+   ],
+   "r1": [
+    "2026-12-31 09:15",
+    331.3
+   ],
+   "target": 306.06,
+   "fib1_50": 326.48,
+   "last_close": 336.05,
+   "to_target_pct": -8.92
+  },
+  {
+   "symbol": "KPRMILL",
+   "tf": "15m",
+   "status": "FALLING",
+   "reason": "heading to the target",
+   "top": [
+    "2026-12-30 14:45",
+    1255.8
+   ],
+   "r1": [
+    "2026-12-31 09:30",
+    1206.2
+   ],
+   "target": 1125.96,
+   "fib1_50": 1190.88,
+   "last_close": 1236.7,
    "to_target_pct": -8.95
   },
   {
@@ -6299,8 +6067,62 @@
    ],
    "target": 3105.27,
    "fib1_50": 3338.38,
-   "last_close": 3412.2,
-   "to_target_pct": -9.0
+   "last_close": 3411.1,
+   "to_target_pct": -8.97
+  },
+  {
+   "symbol": "FORTIS",
+   "tf": "15m",
+   "status": "FALLING",
+   "reason": "heading to the target",
+   "top": [
+    "2026-12-30 09:30",
+    931.95
+   ],
+   "r1": [
+    "2026-12-30 12:15",
+    890.0
+   ],
+   "target": 822.13,
+   "fib1_50": 877.04,
+   "last_close": 903.7,
+   "to_target_pct": -9.03
+  },
+  {
+   "symbol": "NAVA",
+   "tf": "15m",
+   "status": "FALLING",
+   "reason": "heading to the target",
+   "top": [
+    "2026-12-30 09:15",
+    528.95
+   ],
+   "r1": [
+    "2026-12-30 13:00",
+    505.35
+   ],
+   "target": 467.17,
+   "fib1_50": 498.06,
+   "last_close": 513.65,
+   "to_target_pct": -9.05
+  },
+  {
+   "symbol": "ACE",
+   "tf": "15m",
+   "status": "FALLING",
+   "reason": "heading to the target",
+   "top": [
+    "2026-12-30 10:30",
+    1362.6
+   ],
+   "r1": [
+    "2026-12-30 13:30",
+    1300.6
+   ],
+   "target": 1200.3,
+   "fib1_50": 1281.45,
+   "last_close": 1321.0,
+   "to_target_pct": -9.14
   },
   {
    "symbol": "BALRAMCHIN",
@@ -6317,98 +6139,26 @@
    ],
    "target": 608.7,
    "fib1_50": 639.85,
-   "last_close": 669.8,
-   "to_target_pct": -9.12
+   "last_close": 670.0,
+   "to_target_pct": -9.15
   },
   {
-   "symbol": "GROWW",
+   "symbol": "NUVOCO",
    "tf": "15m",
    "status": "FALLING",
    "reason": "heading to the target",
    "top": [
-    "2026-12-30 09:15",
-    250.49
+    "2026-12-30 10:00",
+    349.0
    ],
    "r1": [
-    "2026-12-30 11:15",
-    240.15
+    "2026-12-30 13:30",
+    333.0
    ],
-   "target": 223.42,
-   "fib1_50": 236.96,
-   "last_close": 246.24,
-   "to_target_pct": -9.27
-  },
-  {
-   "symbol": "ABDL",
-   "tf": "15m",
-   "status": "FALLING",
-   "reason": "heading to the target",
-   "top": [
-    "2026-12-30 14:30",
-    866.8
-   ],
-   "r1": [
-    "2026-12-31 11:00",
-    825.2
-   ],
-   "target": 757.9,
-   "fib1_50": 812.35,
-   "last_close": 836.3,
-   "to_target_pct": -9.37
-  },
-  {
-   "symbol": "LENSKART",
-   "tf": "15m",
-   "status": "FALLING",
-   "reason": "heading to the target",
-   "top": [
-    "2026-11-23 09:15",
-    751.5
-   ],
-   "r1": [
-    "2026-11-23 12:45",
-    713.2
-   ],
-   "target": 651.24,
-   "fib1_50": 701.37,
-   "last_close": 719.05,
-   "to_target_pct": -9.43
-  },
-  {
-   "symbol": "AIIL",
-   "tf": "15m",
-   "status": "FALLING",
-   "reason": "heading to the target",
-   "top": [
-    "2026-12-21 12:30",
-    543.75
-   ],
-   "r1": [
-    "2026-12-22 10:00",
-    498.0
-   ],
-   "target": 423.99,
-   "fib1_50": 483.87,
-   "last_close": 469.55,
-   "to_target_pct": -9.7
-  },
-  {
-   "symbol": "TIMKEN",
-   "tf": "15m",
-   "status": "FALLING",
-   "reason": "heading to the target",
-   "top": [
-    "2026-12-30 09:15",
-    3322.9
-   ],
-   "r1": [
-    "2026-12-30 12:15",
-    3155.7
-   ],
-   "target": 2885.2,
-   "fib1_50": 3104.05,
-   "last_close": 3201.7,
-   "to_target_pct": -9.89
+   "target": 307.12,
+   "fib1_50": 328.06,
+   "last_close": 338.6,
+   "to_target_pct": -9.3
   },
   {
    "symbol": "SYRMA",
@@ -6425,26 +6175,134 @@
    ],
    "target": 1474.68,
    "fib1_50": 1586.59,
-   "last_close": 1637.2,
-   "to_target_pct": -9.93
+   "last_close": 1626.3,
+   "to_target_pct": -9.32
   },
   {
-   "symbol": "SCI",
+   "symbol": "GROWW",
    "tf": "15m",
    "status": "FALLING",
    "reason": "heading to the target",
    "top": [
-    "2026-12-22 15:15",
-    236.95
+    "2026-12-30 09:15",
+    250.49
    ],
    "r1": [
-    "2026-12-23 12:00",
-    219.24
+    "2026-12-30 11:15",
+    240.15
    ],
-   "target": 190.59,
-   "fib1_50": 213.77,
-   "last_close": 211.64,
-   "to_target_pct": -9.95
+   "target": 223.42,
+   "fib1_50": 236.96,
+   "last_close": 246.59,
+   "to_target_pct": -9.4
+  },
+  {
+   "symbol": "LENSKART",
+   "tf": "15m",
+   "status": "FALLING",
+   "reason": "heading to the target",
+   "top": [
+    "2026-11-23 09:15",
+    751.5
+   ],
+   "r1": [
+    "2026-11-23 12:45",
+    713.2
+   ],
+   "target": 651.24,
+   "fib1_50": 701.37,
+   "last_close": 718.8,
+   "to_target_pct": -9.4
+  },
+  {
+   "symbol": "VIJAYA",
+   "tf": "15m",
+   "status": "FALLING",
+   "reason": "heading to the target",
+   "top": [
+    "2026-12-24 15:15",
+    1619.0
+   ],
+   "r1": [
+    "2026-12-28 12:45",
+    1553.3
+   ],
+   "target": 1447.01,
+   "fib1_50": 1533.01,
+   "last_close": 1597.2,
+   "to_target_pct": -9.4
+  },
+  {
+   "symbol": "SWIGGY",
+   "tf": "15m",
+   "status": "FALLING",
+   "reason": "heading to the target",
+   "top": [
+    "2026-12-16 14:30",
+    222.78
+   ],
+   "r1": [
+    "2026-12-17 10:30",
+    207.63
+   ],
+   "target": 183.12,
+   "fib1_50": 202.95,
+   "last_close": 202.27,
+   "to_target_pct": -9.47
+  },
+  {
+   "symbol": "ABDL",
+   "tf": "15m",
+   "status": "FALLING",
+   "reason": "heading to the target",
+   "top": [
+    "2026-12-30 14:30",
+    866.8
+   ],
+   "r1": [
+    "2026-12-31 11:00",
+    825.2
+   ],
+   "target": 757.9,
+   "fib1_50": 812.35,
+   "last_close": 839.25,
+   "to_target_pct": -9.69
+  },
+  {
+   "symbol": "TIMKEN",
+   "tf": "15m",
+   "status": "FALLING",
+   "reason": "heading to the target",
+   "top": [
+    "2026-12-30 09:15",
+    3322.9
+   ],
+   "r1": [
+    "2026-12-30 12:15",
+    3155.7
+   ],
+   "target": 2885.2,
+   "fib1_50": 3104.05,
+   "last_close": 3205.9,
+   "to_target_pct": -10.0
+  },
+  {
+   "symbol": "AIIL",
+   "tf": "15m",
+   "status": "FALLING",
+   "reason": "heading to the target",
+   "top": [
+    "2026-12-21 12:30",
+    543.75
+   ],
+   "r1": [
+    "2026-12-22 10:00",
+    498.0
+   ],
+   "target": 423.99,
+   "fib1_50": 483.87,
+   "last_close": 472.0,
+   "to_target_pct": -10.17
   },
   {
    "symbol": "SANSERA",
@@ -6461,8 +6319,8 @@
    ],
    "target": 4789.51,
    "fib1_50": 5195.0,
-   "last_close": 5321.0,
-   "to_target_pct": -9.99
+   "last_close": 5335.0,
+   "to_target_pct": -10.22
   },
   {
    "symbol": "ONESOURCE",
@@ -6479,8 +6337,44 @@
    ],
    "target": 1215.92,
    "fib1_50": 1324.56,
-   "last_close": 1352.3,
-   "to_target_pct": -10.08
+   "last_close": 1354.6,
+   "to_target_pct": -10.24
+  },
+  {
+   "symbol": "SCI",
+   "tf": "15m",
+   "status": "FALLING",
+   "reason": "heading to the target",
+   "top": [
+    "2026-12-22 15:15",
+    236.95
+   ],
+   "r1": [
+    "2026-12-23 12:00",
+    219.24
+   ],
+   "target": 190.59,
+   "fib1_50": 213.77,
+   "last_close": 212.39,
+   "to_target_pct": -10.26
+  },
+  {
+   "symbol": "RRKABEL",
+   "tf": "15m",
+   "status": "FALLING",
+   "reason": "heading to the target",
+   "top": [
+    "2026-12-31 09:30",
+    1602.0
+   ],
+   "r1": [
+    "2026-12-31 12:15",
+    1527.5
+   ],
+   "target": 1406.97,
+   "fib1_50": 1504.49,
+   "last_close": 1569.2,
+   "to_target_pct": -10.34
   },
   {
    "symbol": "TEJASNET",
@@ -6497,80 +6391,8 @@
    ],
    "target": 355.64,
    "fib1_50": 387.97,
-   "last_close": 395.55,
-   "to_target_pct": -10.09
-  },
-  {
-   "symbol": "SIEMENS",
-   "tf": "15m",
-   "status": "FALLING",
-   "reason": "heading to the target",
-   "top": [
-    "2026-12-17 10:00",
-    4063.2
-   ],
-   "r1": [
-    "2026-12-17 12:15",
-    3788.6
-   ],
-   "target": 3344.35,
-   "fib1_50": 3703.78,
-   "last_close": 3726.4,
-   "to_target_pct": -10.25
-  },
-  {
-   "symbol": "GODREJIND",
-   "tf": "15m",
-   "status": "FALLING",
-   "reason": "heading to the target",
-   "top": [
-    "2026-11-13 14:15",
-    1177.6
-   ],
-   "r1": [
-    "2026-11-16 11:30",
-    1082.1
-   ],
-   "target": 927.6,
-   "fib1_50": 1052.6,
-   "last_close": 1034.0,
-   "to_target_pct": -10.29
-  },
-  {
-   "symbol": "TRITURBINE",
-   "tf": "15m",
-   "status": "FALLING",
-   "reason": "heading to the target",
-   "top": [
-    "2026-12-03 09:15",
-    503.6
-   ],
-   "r1": [
-    "2026-12-03 11:45",
-    470.5
-   ],
-   "target": 416.95,
-   "fib1_50": 460.28,
-   "last_close": 465.15,
-   "to_target_pct": -10.36
-  },
-  {
-   "symbol": "JIOFIN",
-   "tf": "15m",
-   "status": "FALLING",
-   "reason": "heading to the target",
-   "top": [
-    "2026-12-30 09:15",
-    204.79
-   ],
-   "r1": [
-    "2026-12-30 13:00",
-    194.42
-   ],
-   "target": 177.64,
-   "fib1_50": 191.22,
-   "last_close": 198.52,
-   "to_target_pct": -10.52
+   "last_close": 396.7,
+   "to_target_pct": -10.35
   },
   {
    "symbol": "EMCURE",
@@ -6587,44 +6409,62 @@
    ],
    "target": 1961.74,
    "fib1_50": 2160.17,
-   "last_close": 2193.5,
+   "last_close": 2190.2,
+   "to_target_pct": -10.43
+  },
+  {
+   "symbol": "SIEMENS",
+   "tf": "15m",
+   "status": "FALLING",
+   "reason": "heading to the target",
+   "top": [
+    "2026-12-17 10:00",
+    4063.2
+   ],
+   "r1": [
+    "2026-12-17 12:15",
+    3788.6
+   ],
+   "target": 3344.35,
+   "fib1_50": 3703.78,
+   "last_close": 3736.1,
+   "to_target_pct": -10.49
+  },
+  {
+   "symbol": "GODREJIND",
+   "tf": "15m",
+   "status": "FALLING",
+   "reason": "heading to the target",
+   "top": [
+    "2026-11-13 14:15",
+    1177.6
+   ],
+   "r1": [
+    "2026-11-16 11:30",
+    1082.1
+   ],
+   "target": 927.6,
+   "fib1_50": 1052.6,
+   "last_close": 1036.8,
+   "to_target_pct": -10.53
+  },
+  {
+   "symbol": "TRITURBINE",
+   "tf": "15m",
+   "status": "FALLING",
+   "reason": "heading to the target",
+   "top": [
+    "2026-12-03 09:15",
+    503.6
+   ],
+   "r1": [
+    "2026-12-03 11:45",
+    470.5
+   ],
+   "target": 416.95,
+   "fib1_50": 460.28,
+   "last_close": 466.25,
    "to_target_pct": -10.57
-  },
-  {
-   "symbol": "SJVN",
-   "tf": "15m",
-   "status": "FALLING",
-   "reason": "heading to the target",
-   "top": [
-    "2026-12-30 09:15",
-    61.73
-   ],
-   "r1": [
-    "2026-12-30 11:45",
-    57.7
-   ],
-   "target": 51.18,
-   "fib1_50": 56.46,
-   "last_close": 57.3,
-   "to_target_pct": -10.68
-  },
-  {
-   "symbol": "KIRLOSBROS",
-   "tf": "15m",
-   "status": "FALLING",
-   "reason": "heading to the target",
-   "top": [
-    "2026-12-30 09:15",
-    1705.0
-   ],
-   "r1": [
-    "2026-12-30 11:15",
-    1612.0
-   ],
-   "target": 1461.54,
-   "fib1_50": 1583.27,
-   "last_close": 1636.7,
-   "to_target_pct": -10.7
   },
   {
    "symbol": "HSCL",
@@ -6641,26 +6481,44 @@
    ],
    "target": 484.37,
    "fib1_50": 536.66,
-   "last_close": 543.25,
-   "to_target_pct": -10.84
+   "last_close": 543.15,
+   "to_target_pct": -10.82
   },
   {
-   "symbol": "ABDL",
+   "symbol": "SJVN",
    "tf": "15m",
    "status": "FALLING",
    "reason": "heading to the target",
    "top": [
-    "2026-12-09 09:15",
-    892.95
+    "2026-12-30 09:15",
+    61.73
    ],
    "r1": [
-    "2026-12-09 12:15",
-    836.5
+    "2026-12-30 11:45",
+    57.7
    ],
-   "target": 745.18,
-   "fib1_50": 819.06,
-   "last_close": 836.3,
-   "to_target_pct": -10.9
+   "target": 51.18,
+   "fib1_50": 56.46,
+   "last_close": 57.39,
+   "to_target_pct": -10.82
+  },
+  {
+   "symbol": "JIOFIN",
+   "tf": "15m",
+   "status": "FALLING",
+   "reason": "heading to the target",
+   "top": [
+    "2026-12-30 09:15",
+    204.79
+   ],
+   "r1": [
+    "2026-12-30 13:00",
+    194.42
+   ],
+   "target": 177.64,
+   "fib1_50": 191.22,
+   "last_close": 199.21,
+   "to_target_pct": -10.83
   },
   {
    "symbol": "CAPLIPOINT",
@@ -6677,44 +6535,26 @@
    ],
    "target": 1772.02,
    "fib1_50": 1927.91,
-   "last_close": 1991.8,
-   "to_target_pct": -11.03
+   "last_close": 1990.5,
+   "to_target_pct": -10.98
   },
   {
-   "symbol": "IRCON",
+   "symbol": "KIRLOSBROS",
    "tf": "15m",
    "status": "FALLING",
    "reason": "heading to the target",
    "top": [
     "2026-12-30 09:15",
-    107.62
+    1705.0
    ],
    "r1": [
-    "2026-12-30 12:00",
-    100.73
+    "2026-12-30 11:15",
+    1612.0
    ],
-   "target": 89.58,
-   "fib1_50": 98.6,
-   "last_close": 100.78,
-   "to_target_pct": -11.11
-  },
-  {
-   "symbol": "APTUS",
-   "tf": "15m",
-   "status": "FALLING",
-   "reason": "heading to the target",
-   "top": [
-    "2026-11-04 14:15",
-    208.21
-   ],
-   "r1": [
-    "2026-11-05 10:45",
-    183.55
-   ],
-   "target": 143.66,
-   "fib1_50": 175.93,
-   "last_close": 161.74,
-   "to_target_pct": -11.18
+   "target": 1461.54,
+   "fib1_50": 1583.27,
+   "last_close": 1642.4,
+   "to_target_pct": -11.01
   },
   {
    "symbol": "LENSKART",
@@ -6731,8 +6571,62 @@
    ],
    "target": 638.63,
    "fib1_50": 699.69,
-   "last_close": 719.05,
-   "to_target_pct": -11.18
+   "last_close": 718.8,
+   "to_target_pct": -11.15
+  },
+  {
+   "symbol": "ABDL",
+   "tf": "15m",
+   "status": "FALLING",
+   "reason": "heading to the target",
+   "top": [
+    "2026-12-09 09:15",
+    892.95
+   ],
+   "r1": [
+    "2026-12-09 12:15",
+    836.5
+   ],
+   "target": 745.18,
+   "fib1_50": 819.06,
+   "last_close": 839.25,
+   "to_target_pct": -11.21
+  },
+  {
+   "symbol": "IRCON",
+   "tf": "15m",
+   "status": "FALLING",
+   "reason": "heading to the target",
+   "top": [
+    "2026-12-30 09:15",
+    107.62
+   ],
+   "r1": [
+    "2026-12-30 12:00",
+    100.73
+   ],
+   "target": 89.58,
+   "fib1_50": 98.6,
+   "last_close": 101.0,
+   "to_target_pct": -11.3
+  },
+  {
+   "symbol": "APTUS",
+   "tf": "15m",
+   "status": "FALLING",
+   "reason": "heading to the target",
+   "top": [
+    "2026-11-04 14:15",
+    208.21
+   ],
+   "r1": [
+    "2026-11-05 10:45",
+    183.55
+   ],
+   "target": 143.66,
+   "fib1_50": 175.93,
+   "last_close": 162.03,
+   "to_target_pct": -11.34
   },
   {
    "symbol": "NATCOPHARM",
@@ -6749,62 +6643,8 @@
    ],
    "target": 771.85,
    "fib1_50": 836.25,
-   "last_close": 870.0,
-   "to_target_pct": -11.28
-  },
-  {
-   "symbol": "IKS",
-   "tf": "15m",
-   "status": "FALLING",
-   "reason": "heading to the target",
-   "top": [
-    "2026-12-29 09:15",
-    1538.8
-   ],
-   "r1": [
-    "2026-12-29 10:00",
-    1443.0
-   ],
-   "target": 1288.01,
-   "fib1_50": 1413.41,
-   "last_close": 1454.5,
-   "to_target_pct": -11.45
-  },
-  {
-   "symbol": "SCHNEIDER",
-   "tf": "15m",
-   "status": "FALLING",
-   "reason": "heading to the target",
-   "top": [
-    "2026-12-30 09:45",
-    1059.0
-   ],
-   "r1": [
-    "2026-12-30 12:45",
-    1006.5
-   ],
-   "target": 921.57,
-   "fib1_50": 990.28,
-   "last_close": 1042.3,
-   "to_target_pct": -11.58
-  },
-  {
-   "symbol": "CLEAN",
-   "tf": "15m",
-   "status": "FALLING",
-   "reason": "heading to the target",
-   "top": [
-    "2026-12-24 10:15",
-    667.95
-   ],
-   "r1": [
-    "2026-12-24 11:45",
-    617.0
-   ],
-   "target": 534.57,
-   "fib1_50": 601.26,
-   "last_close": 604.7,
-   "to_target_pct": -11.6
+   "last_close": 872.1,
+   "to_target_pct": -11.49
   },
   {
    "symbol": "LODHA",
@@ -6821,44 +6661,8 @@
    ],
    "target": 1065.64,
    "fib1_50": 1171.27,
-   "last_close": 1208.3,
-   "to_target_pct": -11.81
-  },
-  {
-   "symbol": "TENNIND",
-   "tf": "15m",
-   "status": "FALLING",
-   "reason": "heading to the target",
-   "top": [
-    "2026-12-28 15:15",
-    546.9
-   ],
-   "r1": [
-    "2026-12-29 09:15",
-    508.05
-   ],
-   "target": 445.2,
-   "fib1_50": 496.05,
-   "last_close": 505.35,
-   "to_target_pct": -11.9
-  },
-  {
-   "symbol": "ACC",
-   "tf": "15m",
-   "status": "FALLING",
-   "reason": "heading to the target",
-   "top": [
-    "2026-12-30 09:30",
-    1093.0
-   ],
-   "r1": [
-    "2026-12-30 13:00",
-    1022.1
-   ],
-   "target": 907.4,
-   "fib1_50": 1000.2,
-   "last_close": 1031.5,
-   "to_target_pct": -12.03
+   "last_close": 1206.4,
+   "to_target_pct": -11.67
   },
   {
    "symbol": "GALLANTT",
@@ -6875,8 +6679,80 @@
    ],
    "target": 457.42,
    "fib1_50": 503.03,
-   "last_close": 520.65,
-   "to_target_pct": -12.14
+   "last_close": 517.95,
+   "to_target_pct": -11.69
+  },
+  {
+   "symbol": "SCHNEIDER",
+   "tf": "15m",
+   "status": "FALLING",
+   "reason": "heading to the target",
+   "top": [
+    "2026-12-30 09:45",
+    1059.0
+   ],
+   "r1": [
+    "2026-12-30 12:45",
+    1006.5
+   ],
+   "target": 921.57,
+   "fib1_50": 990.28,
+   "last_close": 1044.6,
+   "to_target_pct": -11.78
+  },
+  {
+   "symbol": "IKS",
+   "tf": "15m",
+   "status": "FALLING",
+   "reason": "heading to the target",
+   "top": [
+    "2026-12-29 09:15",
+    1538.8
+   ],
+   "r1": [
+    "2026-12-29 10:00",
+    1443.0
+   ],
+   "target": 1288.01,
+   "fib1_50": 1413.41,
+   "last_close": 1462.0,
+   "to_target_pct": -11.9
+  },
+  {
+   "symbol": "CLEAN",
+   "tf": "15m",
+   "status": "FALLING",
+   "reason": "heading to the target",
+   "top": [
+    "2026-12-24 10:15",
+    667.95
+   ],
+   "r1": [
+    "2026-12-24 11:45",
+    617.0
+   ],
+   "target": 534.57,
+   "fib1_50": 601.26,
+   "last_close": 607.4,
+   "to_target_pct": -11.99
+  },
+  {
+   "symbol": "TENNIND",
+   "tf": "15m",
+   "status": "FALLING",
+   "reason": "heading to the target",
+   "top": [
+    "2026-12-28 15:15",
+    546.9
+   ],
+   "r1": [
+    "2026-12-29 09:15",
+    508.05
+   ],
+   "target": 445.2,
+   "fib1_50": 496.05,
+   "last_close": 506.6,
+   "to_target_pct": -12.12
   },
   {
    "symbol": "USHAMART",
@@ -6893,8 +6769,26 @@
    ],
    "target": 377.76,
    "fib1_50": 418.53,
-   "last_close": 430.8,
-   "to_target_pct": -12.31
+   "last_close": 429.95,
+   "to_target_pct": -12.14
+  },
+  {
+   "symbol": "ACC",
+   "tf": "15m",
+   "status": "FALLING",
+   "reason": "heading to the target",
+   "top": [
+    "2026-12-30 09:30",
+    1093.0
+   ],
+   "r1": [
+    "2026-12-30 13:00",
+    1022.1
+   ],
+   "target": 907.4,
+   "fib1_50": 1000.2,
+   "last_close": 1033.2,
+   "to_target_pct": -12.18
   },
   {
    "symbol": "AETHER",
@@ -6911,26 +6805,8 @@
    ],
    "target": 1840.5,
    "fib1_50": 2018.25,
-   "last_close": 2116.0,
-   "to_target_pct": -13.02
-  },
-  {
-   "symbol": "ASTERDM",
-   "tf": "15m",
-   "status": "FALLING",
-   "reason": "heading to the target",
-   "top": [
-    "2026-12-18 15:15",
-    900.65
-   ],
-   "r1": [
-    "2026-12-21 09:30",
-    838.3
-   ],
-   "target": 737.43,
-   "fib1_50": 819.04,
-   "last_close": 851.05,
-   "to_target_pct": -13.35
+   "last_close": 2102.9,
+   "to_target_pct": -12.48
   },
   {
    "symbol": "AJANTPHARM",
@@ -6951,40 +6827,22 @@
    "to_target_pct": -13.55
   },
   {
-   "symbol": "AFFLE",
+   "symbol": "ASTERDM",
    "tf": "15m",
    "status": "FALLING",
    "reason": "heading to the target",
    "top": [
-    "2026-12-30 09:15",
-    1609.7
+    "2026-12-18 15:15",
+    900.65
    ],
    "r1": [
-    "2026-12-30 12:45",
-    1500.0
+    "2026-12-21 09:30",
+    838.3
    ],
-   "target": 1322.53,
-   "fib1_50": 1466.11,
-   "last_close": 1533.3,
-   "to_target_pct": -13.75
-  },
-  {
-   "symbol": "DHOOTTRANS",
-   "tf": "15m",
-   "status": "FALLING",
-   "reason": "heading to the target",
-   "top": [
-    "2026-12-30 15:15",
-    1955.4
-   ],
-   "r1": [
-    "2026-12-31 11:30",
-    1811.0
-   ],
-   "target": 1577.39,
-   "fib1_50": 1766.39,
-   "last_close": 1830.0,
-   "to_target_pct": -13.8
+   "target": 737.43,
+   "fib1_50": 819.04,
+   "last_close": 854.7,
+   "to_target_pct": -13.72
   },
   {
    "symbol": "SUMICHEM",
@@ -7001,8 +6859,8 @@
    ],
    "target": 292.61,
    "fib1_50": 328.08,
-   "last_close": 339.65,
-   "to_target_pct": -13.85
+   "last_close": 339.55,
+   "to_target_pct": -13.82
   },
   {
    "symbol": "CUB",
@@ -7019,26 +6877,26 @@
    ],
    "target": 161.93,
    "fib1_50": 184.64,
-   "last_close": 188.46,
-   "to_target_pct": -14.08
+   "last_close": 188.96,
+   "to_target_pct": -14.3
   },
   {
-   "symbol": "NLCINDIA",
+   "symbol": "AFFLE",
    "tf": "15m",
    "status": "FALLING",
    "reason": "heading to the target",
    "top": [
     "2026-12-30 09:15",
-    220.33
+    1609.7
    ],
    "r1": [
-    "2026-12-30 12:15",
-    205.16
+    "2026-12-30 12:45",
+    1500.0
    ],
-   "target": 180.62,
-   "fib1_50": 200.47,
-   "last_close": 210.48,
-   "to_target_pct": -14.19
+   "target": 1322.53,
+   "fib1_50": 1466.11,
+   "last_close": 1544.0,
+   "to_target_pct": -14.34
   },
   {
    "symbol": "SAILIFE",
@@ -7055,8 +6913,8 @@
    ],
    "target": 1850.97,
    "fib1_50": 2084.08,
-   "last_close": 2159.0,
-   "to_target_pct": -14.27
+   "last_close": 2163.5,
+   "to_target_pct": -14.45
   },
   {
    "symbol": "CGCL",
@@ -7073,26 +6931,26 @@
    ],
    "target": 184.52,
    "fib1_50": 223.0,
-   "last_close": 215.79,
-   "to_target_pct": -14.49
+   "last_close": 215.83,
+   "to_target_pct": -14.51
   },
   {
-   "symbol": "OLECTRA",
+   "symbol": "NLCINDIA",
    "tf": "15m",
    "status": "FALLING",
    "reason": "heading to the target",
    "top": [
-    "2026-12-23 14:45",
-    1060.9
+    "2026-12-30 09:15",
+    220.33
    ],
    "r1": [
-    "2026-12-24 09:30",
-    967.0
+    "2026-12-30 12:15",
+    205.16
    ],
-   "target": 815.09,
-   "fib1_50": 937.99,
-   "last_close": 953.85,
-   "to_target_pct": -14.55
+   "target": 180.62,
+   "fib1_50": 200.47,
+   "last_close": 211.4,
+   "to_target_pct": -14.56
   },
   {
    "symbol": "AWL",
@@ -7109,8 +6967,26 @@
    ],
    "target": 130.96,
    "fib1_50": 154.18,
-   "last_close": 153.28,
-   "to_target_pct": -14.56
+   "last_close": 153.3,
+   "to_target_pct": -14.57
+  },
+  {
+   "symbol": "OLECTRA",
+   "tf": "15m",
+   "status": "FALLING",
+   "reason": "heading to the target",
+   "top": [
+    "2026-12-23 14:45",
+    1060.9
+   ],
+   "r1": [
+    "2026-12-24 09:30",
+    967.0
+   ],
+   "target": 815.09,
+   "fib1_50": 937.99,
+   "last_close": 955.25,
+   "to_target_pct": -14.67
   },
   {
    "symbol": "HEROMOTOCO",
@@ -7127,8 +7003,26 @@
    ],
    "target": 4503.41,
    "fib1_50": 5009.96,
-   "last_close": 5276.5,
-   "to_target_pct": -14.65
+   "last_close": 5282.5,
+   "to_target_pct": -14.75
+  },
+  {
+   "symbol": "DHOOTTRANS",
+   "tf": "15m",
+   "status": "FALLING",
+   "reason": "heading to the target",
+   "top": [
+    "2026-12-30 15:15",
+    1955.4
+   ],
+   "r1": [
+    "2026-12-31 11:30",
+    1811.0
+   ],
+   "target": 1577.39,
+   "fib1_50": 1766.39,
+   "last_close": 1854.2,
+   "to_target_pct": -14.93
   },
   {
    "symbol": "SOLARINDS",
@@ -7149,24 +7043,6 @@
    "to_target_pct": -15.09
   },
   {
-   "symbol": "TATATECH",
-   "tf": "15m",
-   "status": "FALLING",
-   "reason": "heading to the target",
-   "top": [
-    "2026-10-15 09:15",
-    806.15
-   ],
-   "r1": [
-    "2026-10-15 10:15",
-    707.8
-   ],
-   "target": 548.69,
-   "fib1_50": 677.42,
-   "last_close": 649.3,
-   "to_target_pct": -15.5
-  },
-  {
    "symbol": "BLS",
    "tf": "15m",
    "status": "FALLING",
@@ -7181,8 +7057,8 @@
    ],
    "target": 234.33,
    "fib1_50": 262.06,
-   "last_close": 277.56,
-   "to_target_pct": -15.58
+   "last_close": 278.23,
+   "to_target_pct": -15.78
   },
   {
    "symbol": "ECLERX",
@@ -7199,8 +7075,26 @@
    ],
    "target": 1375.01,
    "fib1_50": 1542.15,
-   "last_close": 1637.7,
-   "to_target_pct": -16.04
+   "last_close": 1632.8,
+   "to_target_pct": -15.79
+  },
+  {
+   "symbol": "TATATECH",
+   "tf": "15m",
+   "status": "FALLING",
+   "reason": "heading to the target",
+   "top": [
+    "2026-10-15 09:15",
+    806.15
+   ],
+   "r1": [
+    "2026-10-15 10:15",
+    707.8
+   ],
+   "target": 548.69,
+   "fib1_50": 677.42,
+   "last_close": 652.7,
+   "to_target_pct": -15.94
   },
   {
    "symbol": "CPPLUS",
@@ -7217,8 +7111,8 @@
    ],
    "target": 3839.42,
    "fib1_50": 4339.16,
-   "last_close": 4580.0,
-   "to_target_pct": -16.17
+   "last_close": 4573.9,
+   "to_target_pct": -16.06
   },
   {
    "symbol": "CLEAN",
@@ -7235,26 +7129,8 @@
    ],
    "target": 506.4,
    "fib1_50": 627.8,
-   "last_close": 604.7,
-   "to_target_pct": -16.26
-  },
-  {
-   "symbol": "TEGA",
-   "tf": "15m",
-   "status": "FALLING",
-   "reason": "heading to the target",
-   "top": [
-    "2026-12-29 11:00",
-    1488.1
-   ],
-   "r1": [
-    "2026-12-29 13:30",
-    1363.5
-   ],
-   "target": 1161.92,
-   "fib1_50": 1325.01,
-   "last_close": 1403.9,
-   "to_target_pct": -17.24
+   "last_close": 607.4,
+   "to_target_pct": -16.63
   },
   {
    "symbol": "YESBANK",
@@ -7271,8 +7147,8 @@
    ],
    "target": 17.37,
    "fib1_50": 19.68,
-   "last_close": 21.04,
-   "to_target_pct": -17.46
+   "last_close": 21.02,
+   "to_target_pct": -17.38
   },
   {
    "symbol": "NESTLEIND",
@@ -7293,6 +7169,24 @@
    "to_target_pct": -17.62
   },
   {
+   "symbol": "TEGA",
+   "tf": "15m",
+   "status": "FALLING",
+   "reason": "heading to the target",
+   "top": [
+    "2026-12-29 11:00",
+    1488.1
+   ],
+   "r1": [
+    "2026-12-29 13:30",
+    1363.5
+   ],
+   "target": 1161.92,
+   "fib1_50": 1325.01,
+   "last_close": 1413.7,
+   "to_target_pct": -17.81
+  },
+  {
    "symbol": "GALLANTT",
    "tf": "15m",
    "status": "FALLING",
@@ -7307,8 +7201,8 @@
    ],
    "target": 424.27,
    "fib1_50": 551.24,
-   "last_close": 520.65,
-   "to_target_pct": -18.51
+   "last_close": 517.95,
+   "to_target_pct": -18.09
   },
   {
    "symbol": "CARBORUNIV",
@@ -7325,8 +7219,8 @@
    ],
    "target": 834.38,
    "fib1_50": 1019.59,
-   "last_close": 1025.5,
-   "to_target_pct": -18.64
+   "last_close": 1027.9,
+   "to_target_pct": -18.83
   },
   {
    "symbol": "BLS",
@@ -7343,26 +7237,8 @@
    ],
    "target": 222.38,
    "fib1_50": 260.39,
-   "last_close": 277.56,
-   "to_target_pct": -19.88
-  },
-  {
-   "symbol": "AIAENG",
-   "tf": "15m",
-   "status": "FALLING",
-   "reason": "heading to the target",
-   "top": [
-    "2026-11-03 10:15",
-    3746.0
-   ],
-   "r1": [
-    "2026-11-03 13:45",
-    3258.0
-   ],
-   "target": 2468.51,
-   "fib1_50": 3107.26,
-   "last_close": 3091.5,
-   "to_target_pct": -20.15
+   "last_close": 278.23,
+   "to_target_pct": -20.07
   },
   {
    "symbol": "RUBICON",
@@ -7379,8 +7255,26 @@
    ],
    "target": 1675.7,
    "fib1_50": 1962.35,
-   "last_close": 2105.4,
-   "to_target_pct": -20.41
+   "last_close": 2107.7,
+   "to_target_pct": -20.5
+  },
+  {
+   "symbol": "AIAENG",
+   "tf": "15m",
+   "status": "FALLING",
+   "reason": "heading to the target",
+   "top": [
+    "2026-11-03 10:15",
+    3746.0
+   ],
+   "r1": [
+    "2026-11-03 13:45",
+    3258.0
+   ],
+   "target": 2468.51,
+   "fib1_50": 3107.26,
+   "last_close": 3105.7,
+   "to_target_pct": -20.52
   },
   {
    "symbol": "PHOENIXLTD",
@@ -7397,8 +7291,8 @@
    ],
    "target": 1852.66,
    "fib1_50": 2170.33,
-   "last_close": 2377.7,
-   "to_target_pct": -22.08
+   "last_close": 2369.6,
+   "to_target_pct": -21.82
   },
   {
    "symbol": "TBOTEK",
@@ -7415,26 +7309,8 @@
    ],
    "target": 1244.21,
    "fib1_50": 1446.31,
-   "last_close": 1627.0,
-   "to_target_pct": -23.53
-  },
-  {
-   "symbol": "NH",
-   "tf": "15m",
-   "status": "FALLING",
-   "reason": "heading to the target",
-   "top": [
-    "2026-12-18 15:15",
-    2123.0
-   ],
-   "r1": [
-    "2026-12-21 09:15",
-    1855.1
-   ],
-   "target": 1421.69,
-   "fib1_50": 1772.35,
-   "last_close": 2000.7,
-   "to_target_pct": -28.94
+   "last_close": 1623.5,
+   "to_target_pct": -23.36
   },
   {
    "symbol": "VOGL",
@@ -7451,8 +7327,26 @@
    ],
    "target": 16.72,
    "fib1_50": 23.04,
-   "last_close": 23.62,
-   "to_target_pct": -29.23
+   "last_close": 23.5,
+   "to_target_pct": -28.87
+  },
+  {
+   "symbol": "NH",
+   "tf": "15m",
+   "status": "FALLING",
+   "reason": "heading to the target",
+   "top": [
+    "2026-12-18 15:15",
+    2123.0
+   ],
+   "r1": [
+    "2026-12-21 09:15",
+    1855.1
+   ],
+   "target": 1421.69,
+   "fib1_50": 1772.35,
+   "last_close": 2014.0,
+   "to_target_pct": -29.41
   },
   {
    "symbol": "CUMMINSIND",
@@ -7469,8 +7363,8 @@
    ],
    "target": 2870.61,
    "fib1_50": 3811.05,
-   "last_close": 4205.9,
-   "to_target_pct": -31.75
+   "last_close": 4200.1,
+   "to_target_pct": -31.65
   },
   {
    "symbol": "CARTRADE",
@@ -7487,8 +7381,8 @@
    ],
    "target": 1326.32,
    "fib1_50": 2117.16,
-   "last_close": 2309.6,
-   "to_target_pct": -42.57
+   "last_close": 2312.1,
+   "to_target_pct": -42.64
   }
  ]
 }
