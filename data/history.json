@@ -1,5 +1,33 @@
 [
  {
+  "symbol": "CCL",
+  "tf": "15m",
+  "status": "SHORT",
+  "reason": "bounced from the target area to fib 2 0.618",
+  "top": [
+   "2026-12-17 13:00",
+   988.75
+  ],
+  "r1": [
+   "2026-12-18 09:30",
+   957.15
+  ],
+  "target": 906.03,
+  "fib1_50": 947.39,
+  "last_close": 924.8,
+  "l2": [
+   "2026-12-30 15:00",
+   908.45
+  ],
+  "short": 927.4,
+  "to_short_pct": 0.28,
+  "signal_date": "2026-12-31 10:30",
+  "bars_ago": 0,
+  "top_above_pct": 6.62,
+  "chart": "charts/15m_CCL_2026-12-17.png",
+  "found": "2026-12-31 10:46"
+ },
+ {
   "symbol": "ZFCVINDIA",
   "tf": "15m",
   "status": "SHORT",
