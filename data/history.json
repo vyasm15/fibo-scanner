@@ -1,5 +1,257 @@
 [
  {
+  "symbol": "POLYCAB",
+  "tf": "1H",
+  "status": "SHORT",
+  "reason": "bounced from the target area to fib 2 0.618",
+  "top": [
+   "2026-10-12 10:15",
+   8469.0
+  ],
+  "r1": [
+   "2026-10-14 09:15",
+   7844.0
+  ],
+  "target": 6832.87,
+  "fib1_50": 7650.94,
+  "last_close": 7485.0,
+  "l2": [
+   "2026-12-30 14:15",
+   6786.0
+  ],
+  "short": 7183.19,
+  "to_short_pct": -4.03,
+  "signal_date": "2026-12-31 09:15",
+  "bars_ago": 0,
+  "top_above_pct": 17.9,
+  "chart": "charts/1H_POLYCAB_2026-10-12.png",
+  "found": "2026-12-31 10:17"
+ },
+ {
+  "symbol": "HINDALCO",
+  "tf": "1H",
+  "status": "SHORT",
+  "reason": "bounced from the target area to fib 2 0.618",
+  "top": [
+   "2026-12-18 14:15",
+   939.95
+  ],
+  "r1": [
+   "2026-12-22 12:15",
+   913.45
+  ],
+  "target": 870.58,
+  "fib1_50": 905.26,
+  "last_close": 920.25,
+  "l2": [
+   "2026-12-30 14:15",
+   873.45
+  ],
+  "short": 889.14,
+  "to_short_pct": -3.38,
+  "signal_date": "2026-12-31 09:15",
+  "bars_ago": 0,
+  "top_above_pct": 5.71,
+  "chart": "charts/1H_HINDALCO_2026-12-18.png",
+  "found": "2026-12-31 10:17"
+ },
+ {
+  "symbol": "COALINDIA",
+  "tf": "1H",
+  "status": "SHORT",
+  "reason": "bounced from the target area to fib 2 0.618",
+  "top": [
+   "2026-12-01 14:15",
+   397.25
+  ],
+  "r1": [
+   "2026-12-03 12:15",
+   388.7
+  ],
+  "target": 374.87,
+  "fib1_50": 386.06,
+  "last_close": 382.45,
+  "l2": [
+   "2026-12-30 14:15",
+   376.0
+  ],
+  "short": 381.01,
+  "to_short_pct": -0.38,
+  "signal_date": "2026-12-31 09:15",
+  "bars_ago": 0,
+  "top_above_pct": 4.26,
+  "chart": "charts/1H_COALINDIA_2026-12-01.png",
+  "found": "2026-12-31 10:17"
+ },
+ {
+  "symbol": "CRISIL",
+  "tf": "1H",
+  "status": "SHORT",
+  "reason": "bounced from the target area to fib 2 0.618",
+  "top": [
+   "2026-12-17 10:15",
+   4061.9
+  ],
+  "r1": [
+   "2026-12-21 09:15",
+   3940.2
+  ],
+  "target": 3743.31,
+  "fib1_50": 3902.61,
+  "last_close": 3848.4,
+  "l2": [
+   "2026-12-30 14:15",
+   3769.0
+  ],
+  "short": 3838.12,
+  "to_short_pct": -0.27,
+  "signal_date": "2026-12-31 09:15",
+  "bars_ago": 0,
+  "top_above_pct": 5.83,
+  "chart": "charts/1H_CRISIL_2026-12-17.png",
+  "found": "2026-12-31 10:17"
+ },
+ {
+  "symbol": "ACUTAAS",
+  "tf": "1H",
+  "status": "SHORT",
+  "reason": "bounced from the target area to fib 2 0.618",
+  "top": [
+   "2026-12-23 13:15",
+   4568.0
+  ],
+  "r1": [
+   "2026-12-28 09:15",
+   4417.5
+  ],
+  "target": 4174.02,
+  "fib1_50": 4371.01,
+  "last_close": 4230.5,
+  "l2": [
+   "2026-12-30 14:15",
+   4162.3
+  ],
+  "short": 4258.05,
+  "to_short_pct": 0.65,
+  "signal_date": "2026-12-31 09:15",
+  "bars_ago": 0,
+  "top_above_pct": 7.28,
+  "chart": "charts/1H_ACUTAAS_2026-12-23.png",
+  "found": "2026-12-31 10:17"
+ },
+ {
+  "symbol": "TITAN",
+  "tf": "15m",
+  "status": "SHORT",
+  "reason": "bounced from the target area to fib 2 0.618",
+  "top": [
+   "2026-12-24 09:15",
+   4868.8
+  ],
+  "r1": [
+   "2026-12-24 10:45",
+   4791.3
+  ],
+  "target": 4665.92,
+  "fib1_50": 4767.36,
+  "last_close": 4728.8,
+  "l2": [
+   "2026-12-31 09:30",
+   4644.0
+  ],
+  "short": 4697.05,
+  "to_short_pct": -0.67,
+  "signal_date": "2026-12-31 10:00",
+  "bars_ago": 0,
+  "top_above_pct": 3.66,
+  "chart": "charts/15m_TITAN_2026-12-24.png",
+  "found": "2026-12-31 10:17"
+ },
+ {
+  "symbol": "KALYANKJIL",
+  "tf": "15m",
+  "status": "SHORT",
+  "reason": "bounced from the target area to fib 2 0.618",
+  "top": [
+   "2026-12-30 09:30",
+   731.85
+  ],
+  "r1": [
+   "2026-12-30 13:15",
+   717.2
+  ],
+  "target": 693.5,
+  "fib1_50": 712.67,
+  "last_close": 694.7,
+  "l2": [
+   "2026-12-31 09:30",
+   659.15
+  ],
+  "short": 676.31,
+  "to_short_pct": -2.65,
+  "signal_date": "2026-12-31 10:00",
+  "bars_ago": 0,
+  "top_above_pct": 8.21,
+  "chart": "charts/15m_KALYANKJIL_2026-12-30.png",
+  "found": "2026-12-31 10:16"
+ },
+ {
+  "symbol": "ATHERENERG",
+  "tf": "15m",
+  "status": "SHORT",
+  "reason": "bounced from the target area to fib 2 0.618",
+  "top": [
+   "2026-12-18 11:15",
+   2253.0
+  ],
+  "r1": [
+   "2026-12-18 14:00",
+   2165.0
+  ],
+  "target": 2022.63,
+  "fib1_50": 2137.82,
+  "last_close": 2080.4,
+  "l2": [
+   "2026-12-31 09:30",
+   2016.1
+  ],
+  "short": 2072.01,
+  "to_short_pct": -0.4,
+  "signal_date": "2026-12-31 10:00",
+  "bars_ago": 0,
+  "top_above_pct": 8.74,
+  "chart": "charts/15m_ATHERENERG_2026-12-18.png",
+  "found": "2026-12-31 10:16"
+ },
+ {
+  "symbol": "ASAHIINDIA",
+  "tf": "15m",
+  "status": "SHORT",
+  "reason": "bounced from the target area to fib 2 0.618",
+  "top": [
+   "2026-12-21 12:45",
+   1192.1
+  ],
+  "r1": [
+   "2026-12-22 09:45",
+   1163.2
+  ],
+  "target": 1116.45,
+  "fib1_50": 1154.27,
+  "last_close": 1137.6,
+  "l2": [
+   "2026-12-31 09:15",
+   1121.1
+  ],
+  "short": 1137.86,
+  "to_short_pct": 0.02,
+  "signal_date": "2026-12-31 10:00",
+  "bars_ago": 0,
+  "top_above_pct": 4.77,
+  "chart": "charts/15m_ASAHIINDIA_2026-12-21.png",
+  "found": "2026-12-31 10:16"
+ },
+ {
   "symbol": "SCHAEFFLER",
   "tf": "15m",
   "status": "SHORT",
