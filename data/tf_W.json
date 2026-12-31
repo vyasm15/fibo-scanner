@@ -1,7 +1,7 @@
 {
  "tf": "W",
- "updated": "2026-12-30 15:33 IST",
- "scanned": 494,
+ "updated": "2026-12-31 15:33 IST",
+ "scanned": 493,
  "signals": [],
  "watching": [
   {
@@ -5779,24 +5779,6 @@
    "to_target_pct": -242.47
   },
   {
-   "symbol": "HEGAM",
-   "tf": "W",
-   "status": "FALLING",
-   "reason": "heading to the target",
-   "top": [
-    "2018-10-15 00:00",
-    991.0
-   ],
-   "r1": [
-    "2019-01-28 00:00",
-    394.2
-   ],
-   "target": -571.3,
-   "fib1_50": 209.85,
-   "last_close": 323.25,
-   "to_target_pct": -276.74
-  },
-  {
    "symbol": "ADANIENT",
    "tf": "W",
    "status": "FALLING",
@@ -5849,24 +5831,6 @@
    "fib1_50": 88.05,
    "last_close": 59.38,
    "to_target_pct": -308.15
-  },
-  {
-   "symbol": "HEGAM",
-   "tf": "W",
-   "status": "FALLING",
-   "reason": "heading to the target",
-   "top": [
-    "2026-08-31 00:00",
-    753.9
-   ],
-   "r1": [
-    "2026-10-19 00:00",
-    191.71
-   ],
-   "target": -717.8,
-   "fib1_50": 18.05,
-   "last_close": 323.25,
-   "to_target_pct": -322.06
   },
   {
    "symbol": "VEDL",
