@@ -1,5 +1,61 @@
 [
  {
+  "symbol": "ZFCVINDIA",
+  "tf": "15m",
+  "status": "SHORT",
+  "reason": "bounced from the target area to fib 2 0.618",
+  "top": [
+   "2026-12-18 15:15",
+   2048.7
+  ],
+  "r1": [
+   "2026-12-21 12:45",
+   1990.0
+  ],
+  "target": 1895.04,
+  "fib1_50": 1971.87,
+  "last_close": 1922.9,
+  "l2": [
+   "2026-12-31 09:15",
+   1899.0
+  ],
+  "short": 1934.33,
+  "to_short_pct": 0.59,
+  "signal_date": "2026-12-31 10:15",
+  "bars_ago": 0,
+  "top_above_pct": 5.91,
+  "chart": "charts/15m_ZFCVINDIA_2026-12-18.png",
+  "found": "2026-12-31 10:31"
+ },
+ {
+  "symbol": "KPIL",
+  "tf": "15m",
+  "status": "SHORT",
+  "reason": "bounced from the target area to fib 2 0.618",
+  "top": [
+   "2026-12-18 15:00",
+   1346.0
+  ],
+  "r1": [
+   "2026-12-21 09:15",
+   1310.7
+  ],
+  "target": 1253.59,
+  "fib1_50": 1299.8,
+  "last_close": 1271.7,
+  "l2": [
+   "2026-12-31 09:15",
+   1255.6
+  ],
+  "short": 1276.93,
+  "to_short_pct": 0.41,
+  "signal_date": "2026-12-31 10:15",
+  "bars_ago": 0,
+  "top_above_pct": 5.41,
+  "chart": "charts/15m_KPIL_2026-12-18.png",
+  "found": "2026-12-31 10:31"
+ },
+ {
   "symbol": "POLYCAB",
   "tf": "1H",
   "status": "SHORT",
