@@ -1,5 +1,285 @@
 [
  {
+  "symbol": "TITAGARH",
+  "tf": "15m",
+  "status": "SHORT",
+  "reason": "bounced from the target area to fib 2 0.618",
+  "top": [
+   "2026-12-29 10:00",
+   716.6
+  ],
+  "r1": [
+   "2026-12-29 12:15",
+   706.0
+  ],
+  "target": 688.85,
+  "fib1_50": 702.73,
+  "last_close": 692.0,
+  "l2": [
+   "2026-12-30 15:00",
+   687.1
+  ],
+  "short": 694.06,
+  "to_short_pct": 0.3,
+  "signal_date": "2026-12-31 09:15",
+  "bars_ago": 0,
+  "top_above_pct": 3.25,
+  "chart": "charts/15m_TITAGARH_2026-12-29.png",
+  "found": "2026-12-31 09:32"
+ },
+ {
+  "symbol": "SYNGENE",
+  "tf": "15m",
+  "status": "SHORT",
+  "reason": "bounced from the target area to fib 2 0.618",
+  "top": [
+   "2026-12-29 10:45",
+   452.85
+  ],
+  "r1": [
+   "2026-12-29 12:00",
+   443.75
+  ],
+  "target": 429.03,
+  "fib1_50": 440.94,
+  "last_close": 435.55,
+  "l2": [
+   "2026-12-30 13:15",
+   431.0
+  ],
+  "short": 436.16,
+  "to_short_pct": 0.14,
+  "signal_date": "2026-12-31 09:15",
+  "bars_ago": 0,
+  "top_above_pct": 3.83,
+  "chart": "charts/15m_SYNGENE_2026-12-29.png",
+  "found": "2026-12-31 09:32"
+ },
+ {
+  "symbol": "RELIANCE",
+  "tf": "15m",
+  "status": "SHORT",
+  "reason": "bounced from the target area to fib 2 0.618",
+  "top": [
+   "2026-12-28 10:15",
+   1237.7
+  ],
+  "r1": [
+   "2026-12-28 12:00",
+   1225.6
+  ],
+  "target": 1206.02,
+  "fib1_50": 1221.86,
+  "last_close": 1220.1,
+  "l2": [
+   "2026-12-30 15:00",
+   1201.0
+  ],
+  "short": 1209.66,
+  "to_short_pct": -0.86,
+  "signal_date": "2026-12-31 09:15",
+  "bars_ago": 0,
+  "top_above_pct": 2.32,
+  "chart": "charts/15m_RELIANCE_2026-12-28.png",
+  "found": "2026-12-31 09:32"
+ },
+ {
+  "symbol": "HOMEFIRST",
+  "tf": "15m",
+  "status": "SHORT",
+  "reason": "bounced from the target area to fib 2 0.618",
+  "top": [
+   "2026-12-24 13:00",
+   972.9
+  ],
+  "r1": [
+   "2026-12-28 09:15",
+   945.4
+  ],
+  "target": 900.91,
+  "fib1_50": 936.91,
+  "last_close": 902.55,
+  "l2": [
+   "2026-12-30 15:00",
+   894.4
+  ],
+  "short": 912.93,
+  "to_short_pct": 1.15,
+  "signal_date": "2026-12-31 09:15",
+  "bars_ago": 0,
+  "top_above_pct": 6.57,
+  "chart": "charts/15m_HOMEFIRST_2026-12-24.png",
+  "found": "2026-12-31 09:32"
+ },
+ {
+  "symbol": "HINDZINC",
+  "tf": "15m",
+  "status": "SHORT",
+  "reason": "bounced from the target area to fib 2 0.618",
+  "top": [
+   "2026-12-18 15:15",
+   546.5
+  ],
+  "r1": [
+   "2026-12-21 12:30",
+   534.05
+  ],
+  "target": 513.91,
+  "fib1_50": 530.2,
+  "last_close": 531.65,
+  "l2": [
+   "2026-12-30 15:00",
+   512.65
+  ],
+  "short": 520.64,
+  "to_short_pct": -2.07,
+  "signal_date": "2026-12-31 09:15",
+  "bars_ago": 0,
+  "top_above_pct": 4.97,
+  "chart": "charts/15m_HINDZINC_2026-12-18.png",
+  "found": "2026-12-31 09:32"
+ },
+ {
+  "symbol": "GESHIP",
+  "tf": "15m",
+  "status": "SHORT",
+  "reason": "bounced from the target area to fib 2 0.618",
+  "top": [
+   "2026-12-14 15:15",
+   1650.0
+  ],
+  "r1": [
+   "2026-12-15 10:45",
+   1589.1
+  ],
+  "target": 1490.58,
+  "fib1_50": 1570.29,
+  "last_close": 1541.9,
+  "l2": [
+   "2026-12-30 15:00",
+   1493.8
+  ],
+  "short": 1530.66,
+  "to_short_pct": -0.73,
+  "signal_date": "2026-12-31 09:15",
+  "bars_ago": 0,
+  "top_above_pct": 7.8,
+  "chart": "charts/15m_GESHIP_2026-12-14.png",
+  "found": "2026-12-31 09:32"
+ },
+ {
+  "symbol": "GODFRYPHLP",
+  "tf": "15m",
+  "status": "SHORT",
+  "reason": "bounced from the target area to fib 2 0.618",
+  "top": [
+   "2026-12-23 09:45",
+   1668.7
+  ],
+  "r1": [
+   "2026-12-23 12:30",
+   1618.3
+  ],
+  "target": 1536.76,
+  "fib1_50": 1602.73,
+  "last_close": 1555.8,
+  "l2": [
+   "2026-12-30 15:00",
+   1531.2
+  ],
+  "short": 1563.65,
+  "to_short_pct": 0.5,
+  "signal_date": "2026-12-31 09:15",
+  "bars_ago": 0,
+  "top_above_pct": 6.72,
+  "chart": "charts/15m_GODFRYPHLP_2026-12-23.png",
+  "found": "2026-12-31 09:32"
+ },
+ {
+  "symbol": "COALINDIA",
+  "tf": "15m",
+  "status": "SHORT",
+  "reason": "bounced from the target area to fib 2 0.618",
+  "top": [
+   "2026-12-18 15:15",
+   391.15
+  ],
+  "r1": [
+   "2026-12-21 10:30",
+   385.7
+  ],
+  "target": 376.88,
+  "fib1_50": 384.02,
+  "last_close": 382.8,
+  "l2": [
+   "2026-12-30 15:00",
+   376.0
+  ],
+  "short": 379.58,
+  "to_short_pct": -0.84,
+  "signal_date": "2026-12-31 09:15",
+  "bars_ago": 0,
+  "top_above_pct": 3.05,
+  "chart": "charts/15m_COALINDIA_2026-12-18.png",
+  "found": "2026-12-31 09:32"
+ },
+ {
+  "symbol": "CCL",
+  "tf": "15m",
+  "status": "SHORT",
+  "reason": "bounced from the target area to fib 2 0.618",
+  "top": [
+   "2026-12-28 15:15",
+   948.3
+  ],
+  "r1": [
+   "2026-12-29 09:15",
+   933.05
+  ],
+  "target": 908.38,
+  "fib1_50": 928.34,
+  "last_close": 914.5,
+  "l2": [
+   "2026-12-30 15:00",
+   908.45
+  ],
+  "short": 917.85,
+  "to_short_pct": 0.37,
+  "signal_date": "2026-12-31 09:15",
+  "bars_ago": 0,
+  "top_above_pct": 3.32,
+  "chart": "charts/15m_CCL_2026-12-28.png",
+  "found": "2026-12-31 09:31"
+ },
+ {
+  "symbol": "ADANIPOWER",
+  "tf": "15m",
+  "status": "SHORT",
+  "reason": "bounced from the target area to fib 2 0.618",
+  "top": [
+   "2026-12-24 09:30",
+   195.48
+  ],
+  "r1": [
+   "2026-12-24 12:30",
+   190.12
+  ],
+  "target": 181.45,
+  "fib1_50": 188.46,
+  "last_close": 183.88,
+  "l2": [
+   "2026-12-30 15:00",
+   181.81
+  ],
+  "short": 185.04,
+  "to_short_pct": 0.63,
+  "signal_date": "2026-12-31 09:15",
+  "bars_ago": 0,
+  "top_above_pct": 5.64,
+  "chart": "charts/15m_ADANIPOWER_2026-12-24.png",
+  "found": "2026-12-31 09:31"
+ },
+ {
   "symbol": "APLAPOLLO",
   "tf": "1H",
   "status": "SHORT",
