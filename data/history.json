@@ -1,5 +1,33 @@
 [
  {
+  "symbol": "BERGEPAINT",
+  "tf": "15m",
+  "status": "SHORT",
+  "reason": "bounced from the target area to fib 2 0.618",
+  "top": [
+   "2026-12-16 14:00",
+   459.2
+  ],
+  "r1": [
+   "2026-12-17 11:30",
+   441.45
+  ],
+  "target": 412.73,
+  "fib1_50": 435.97,
+  "last_close": 422.3,
+  "l2": [
+   "2026-12-30 15:00",
+   412.8
+  ],
+  "short": 423.75,
+  "to_short_pct": 0.34,
+  "signal_date": "2027-01-01 09:45",
+  "bars_ago": 0,
+  "top_above_pct": 8.37,
+  "chart": "charts/15m_BERGEPAINT_2026-12-16.png",
+  "found": "2027-01-01 10:01"
+ },
+ {
   "symbol": "ABREL",
   "tf": "1H",
   "status": "SHORT",
