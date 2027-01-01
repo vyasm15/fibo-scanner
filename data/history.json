@@ -1,5 +1,33 @@
 [
  {
+  "symbol": "DELHIVERY",
+  "tf": "15m",
+  "status": "SHORT",
+  "reason": "bounced from the target area to fib 2 0.618",
+  "top": [
+   "2026-12-24 10:30",
+   466.55
+  ],
+  "r1": [
+   "2026-12-24 14:00",
+   459.5
+  ],
+  "target": 448.09,
+  "fib1_50": 457.32,
+  "last_close": 449.9,
+  "l2": [
+   "2027-01-01 09:45",
+   447.2
+  ],
+  "short": 451.77,
+  "to_short_pct": 0.41,
+  "signal_date": "2027-01-01 10:15",
+  "bars_ago": 0,
+  "top_above_pct": 3.27,
+  "chart": "charts/15m_DELHIVERY_2026-12-24.png",
+  "found": "2027-01-01 10:31"
+ },
+ {
   "symbol": "WIPRO",
   "tf": "1H",
   "status": "SHORT",
