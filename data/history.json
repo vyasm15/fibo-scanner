@@ -1,5 +1,89 @@
 [
  {
+  "symbol": "TCS",
+  "tf": "15m",
+  "status": "SHORT",
+  "reason": "bounced from the target area to fib 2 0.618",
+  "top": [
+   "2026-12-31 15:15",
+   2518.3
+  ],
+  "r1": [
+   "2027-01-01 09:15",
+   2505.0
+  ],
+  "target": 2483.48,
+  "fib1_50": 2500.89,
+  "last_close": 2496.7,
+  "l2": [
+   "2027-01-01 14:00",
+   2486.9
+  ],
+  "short": 2494.31,
+  "to_short_pct": -0.1,
+  "signal_date": "2027-01-01 14:30",
+  "bars_ago": 0,
+  "top_above_pct": 0.96,
+  "chart": "charts/15m_TCS_2026-12-31.png",
+  "found": "2027-01-01 14:46"
+ },
+ {
+  "symbol": "ONGC",
+  "tf": "15m",
+  "status": "SHORT",
+  "reason": "bounced from the target area to fib 2 0.618",
+  "top": [
+   "2027-01-01 12:30",
+   217.4
+  ],
+  "r1": [
+   "2027-01-01 13:45",
+   216.87
+  ],
+  "target": 216.01,
+  "fib1_50": 216.71,
+  "last_close": 217.35,
+  "l2": [
+   "2027-01-01 14:00",
+   216.87
+  ],
+  "short": 217.0,
+  "to_short_pct": -0.16,
+  "signal_date": "2027-01-01 14:30",
+  "bars_ago": 0,
+  "top_above_pct": 0.19,
+  "chart": "charts/15m_ONGC_2027-01-01.png",
+  "found": "2027-01-01 14:46"
+ },
+ {
+  "symbol": "ITC",
+  "tf": "15m",
+  "status": "SHORT",
+  "reason": "bounced from the target area to fib 2 0.618",
+  "top": [
+   "2027-01-01 13:30",
+   298.8
+  ],
+  "r1": [
+   "2027-01-01 13:45",
+   298.5
+  ],
+  "target": 298.01,
+  "fib1_50": 298.41,
+  "last_close": 298.6,
+  "l2": [
+   "2027-01-01 14:00",
+   298.5
+  ],
+  "short": 298.57,
+  "to_short_pct": -0.01,
+  "signal_date": "2027-01-01 14:30",
+  "bars_ago": 0,
+  "top_above_pct": 0.08,
+  "chart": "charts/15m_ITC_2027-01-01.png",
+  "found": "2027-01-01 14:46"
+ },
+ {
   "symbol": "CUB",
   "tf": "15m",
   "status": "SHORT",
