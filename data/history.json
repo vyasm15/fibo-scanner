@@ -1,5 +1,117 @@
 [
  {
+  "symbol": "WIPRO",
+  "tf": "1H",
+  "status": "SHORT",
+  "reason": "bounced from the target area to fib 2 0.618",
+  "top": [
+   "2026-12-09 13:15",
+   205.15
+  ],
+  "r1": [
+   "2026-12-11 09:15",
+   195.6
+  ],
+  "target": 180.15,
+  "fib1_50": 192.65,
+  "last_close": 184.84,
+  "l2": [
+   "2026-12-28 09:15",
+   181.03
+  ],
+  "short": 186.72,
+  "to_short_pct": 1.02,
+  "signal_date": "2027-01-01 09:15",
+  "bars_ago": 0,
+  "top_above_pct": 9.87,
+  "chart": "charts/1H_WIPRO_2026-12-09.png",
+  "found": "2027-01-01 10:17"
+ },
+ {
+  "symbol": "KPIL",
+  "tf": "1H",
+  "status": "SHORT",
+  "reason": "bounced from the target area to fib 2 0.618",
+  "top": [
+   "2026-11-05 09:15",
+   1384.9
+  ],
+  "r1": [
+   "2026-11-06 09:15",
+   1333.9
+  ],
+  "target": 1251.39,
+  "fib1_50": 1318.15,
+  "last_close": 1258.6,
+  "l2": [
+   "2026-12-31 09:15",
+   1255.6
+  ],
+  "short": 1286.11,
+  "to_short_pct": 2.19,
+  "signal_date": "2027-01-01 09:15",
+  "bars_ago": 0,
+  "top_above_pct": 7.68,
+  "chart": "charts/1H_KPIL_2026-11-05.png",
+  "found": "2027-01-01 10:17"
+ },
+ {
+  "symbol": "CCL",
+  "tf": "1H",
+  "status": "SHORT",
+  "reason": "bounced from the target area to fib 2 0.618",
+  "top": [
+   "2026-12-08 10:15",
+   1017.05
+  ],
+  "r1": [
+   "2026-12-09 13:15",
+   975.2
+  ],
+  "target": 907.5,
+  "fib1_50": 962.27,
+  "last_close": 930.2,
+  "l2": [
+   "2026-12-30 14:15",
+   908.45
+  ],
+  "short": 934.08,
+  "to_short_pct": 0.42,
+  "signal_date": "2027-01-01 09:15",
+  "bars_ago": 0,
+  "top_above_pct": 8.88,
+  "chart": "charts/1H_CCL_2026-12-08.png",
+  "found": "2027-01-01 10:17"
+ },
+ {
+  "symbol": "RITES",
+  "tf": "15m",
+  "status": "SHORT",
+  "reason": "bounced from the target area to fib 2 0.618",
+  "top": [
+   "2026-12-04 15:00",
+   188.93
+  ],
+  "r1": [
+   "2026-12-07 12:30",
+   182.84
+  ],
+  "target": 172.99,
+  "fib1_50": 180.96,
+  "last_close": 176.19,
+  "l2": [
+   "2026-12-31 11:30",
+   173.29
+  ],
+  "short": 176.98,
+  "to_short_pct": 0.45,
+  "signal_date": "2027-01-01 10:00",
+  "bars_ago": 0,
+  "top_above_pct": 6.75,
+  "chart": "charts/15m_RITES_2026-12-04.png",
+  "found": "2027-01-01 10:16"
+ },
+ {
   "symbol": "BERGEPAINT",
   "tf": "15m",
   "status": "SHORT",
