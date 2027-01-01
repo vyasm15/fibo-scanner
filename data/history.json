@@ -1,5 +1,33 @@
 [
  {
+  "symbol": "BEL",
+  "tf": "15m",
+  "status": "SHORT",
+  "reason": "bounced from the target area to fib 2 0.618",
+  "top": [
+   "2027-01-01 11:30",
+   405.05
+  ],
+  "r1": [
+   "2027-01-01 11:45",
+   404.0
+  ],
+  "target": 402.3,
+  "fib1_50": 403.68,
+  "last_close": 404.55,
+  "l2": [
+   "2027-01-01 12:00",
+   404.0
+  ],
+  "short": 404.25,
+  "to_short_pct": -0.07,
+  "signal_date": "2027-01-01 12:30",
+  "bars_ago": 0,
+  "top_above_pct": 0.2,
+  "chart": "charts/15m_BEL_2027-01-01.png",
+  "found": "2027-01-01 12:46"
+ },
+ {
   "symbol": "DELHIVERY",
   "tf": "15m",
   "status": "SHORT",
